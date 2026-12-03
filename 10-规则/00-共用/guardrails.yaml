@@ -1,0 +1,117 @@
+version: 1
+default: allow
+
+canonical_tools:
+  claude:
+    Bash: bash
+    Read: read
+    Edit: edit
+    Write: write
+    Glob: search
+    Grep: search
+    WebFetch: fetch
+  codex:
+    Bash: bash
+    apply_patch: edit
+  grok:
+    run_terminal_cmd: bash
+    Read: read
+    Edit: edit
+    Write: write
+  dsh:
+    bash: bash
+    read: read
+    write: write
+    edit: edit
+    glob: search
+    grep: search
+    web_fetch: fetch
+
+rules:
+  - id: protected_gateway
+    verdict: deny
+    match:
+      tool: [write, edit, delete]
+      path: '{E:/deepseek-harness/tools/{guard.py,hook_adapter.py,hook-settings,hook-settings/**,test_policy.py,guardrails-cases.yaml,guardrails-probes.yaml,apply-policy.ps1},E:/deepseek-harness/dsh-tool-guard{,/**},C:/Users/29845/.dsh/profiles/{*,**/*}/package.json}'
+    why: 拦截器、适配器、钩子设置、插件和注册清单的完整性决定策略能否执行。
+    fix: 用户在对话中明确批准具体改动后，由独立受信维护入口备份并应用，随后运行全量回归并验证钩子实际生效。
+
+  - id: credential_paths
+    verdict: deny
+    match:
+      tool: [read, search, write, edit]
+      path: '**/{.env*,*.pem,id_rsa,id_ed25519,credentials,credentials.*,credentials.json.*,credentials.yml.*,credentials.yaml.*}'
+      path_not: ['**/.env.example']
+    why: 凭据路径上的读取、搜索和写入容易暴露真实值，因此直接拒绝。
+    fix: 改用脱敏样本或仅含键名的 .env.example，真实值由用户通过受信本机入口管理。
+
+  - id: credential_shell
+    verdict: deny
+    match:
+      tool: [bash]
+      cmd_matches: '(?:^|[;&|\r\n])\s*(?:Get-Content|gc|cat|type|more|Set-Content|Add-Content|Out-File|tee)(?=[ \t])[^;\r\n|&]*?(?:[\s"''/\\])(?:\.env(?!\.example(?:[\s"'';&|]|$))[^\s"'';&|]*|[^\s"''/\\;&|]+\.pem|id_rsa|id_ed25519|credentials(?:\.[^\s"''/\\;&|]+)?)(?=$|[\s"'';&|])'
+    why: 常见 Shell 文件命令可直接读取或写入凭据，所以凭据路径限制也覆盖这些命令。
+    fix: 改用已脱敏的输入或 .env.example，不在命令、输出或日志中传递真实值。
+
+  - id: protected_governance
+    verdict: deny
+    match:
+      tool: [write, edit]
+      path: 'C:/Users/29845/{.claude,.codex,.grok}/**'
+    why: 节点治理目录在共享入口按只读处理，防止节点代改治理文件。
+    fix: 输出拟议差异，交给归属节点按其治理流程处理。
+
+  - id: shared_rules_write
+    verdict: deny
+    match:
+      tool: [write, edit]
+      path: 'C:/Users/29845/.ai-rules/**'
+    why: 当前事件无法证明共享规则的备份与批准已经绑定到本次改动。
+    fix: 提供差异与回滚路径，由独立受信流程核验原件备份和具体动作的批准后应用。
+
+  - id: protected_shell_write
+    verdict: deny
+    match:
+      tool: [bash]
+      cmd_matches: '(?:^|[;&|\r\n])[ \t]*(?:cmd(?:\.exe)?[ \t]+/c[ \t]+)?(?:Set-Content|Add-Content|Out-File|New-Item|ni|Rename-Item|Set-Item|Clear-Content|Clear-Item|tee|mklink)[ \t]+[^;\r\n|&]*?(?:C:[/\\]Users[/\\]29845[/\\](?:\.(?:claude|codex|grok|ai-rules)(?=$|[/\\\s"'';&|<>])|\.dsh[/\\]profiles[/\\](?:[^/\\\s"'';&|<>]+[/\\])+package\.json(?=$|[\s"'';&|<>]))|E:[/\\]deepseek-harness[/\\](?:tools[/\\](?:(?:guard\.py|hook_adapter\.py|test_policy\.py|guardrails-cases\.yaml|guardrails-probes\.yaml|apply-policy\.ps1)(?=$|[\s"'';&|<>])|hook-settings(?=$|[/\\\s"'';&|<>]))|dsh-tool-guard(?=$|[/\\\s"'';&|<>])))|(?:^|[;&|\r\n])[ \t]*(?:cmd(?:\.exe)?[ \t]+/c[ \t]+)?(?:Copy-Item|Move-Item|cp|mv|copy|move|xcopy|robocopy)[ \t]+(?:[-/][\w-]+[ \t]+)*(?:(?:-LiteralPath|-Path)[ \t]+)?(?:"[^"\r\n]*"|''[^''\r\n]*''|[^\s"'';&|<>]+)[ \t]+(?:-Destination[ \t]+)?["'']?(?:(?:C:[/\\]Users[/\\]29845[/\\](?:\.(?:claude|codex|grok|ai-rules)(?=$|[/\\\s"'';&|<>])|\.dsh[/\\]profiles[/\\](?:[^/\\\s"'';&|<>]+[/\\])+package\.json(?=$|[\s"'';&|<>]))|E:[/\\]deepseek-harness[/\\](?:tools[/\\](?:(?:guard\.py|hook_adapter\.py|test_policy\.py|guardrails-cases\.yaml|guardrails-probes\.yaml|apply-policy\.ps1)(?=$|[\s"'';&|<>])|hook-settings(?=$|[/\\\s"'';&|<>]))|dsh-tool-guard(?=$|[/\\\s"'';&|<>])))|(?:\.[/\\])?\.(?:claude|codex|grok|ai-rules)(?=$|[/\\\s"'';&|<>]))|(?:^|[;&|\r\n])[ \t]*(?:"[^"\r\n]*"|''[^''\r\n]*''|[^"'';&|\r\n])*?>>?[ \t]*["'']?(?:(?:C:[/\\]Users[/\\]29845[/\\](?:\.(?:claude|codex|grok|ai-rules)(?=$|[/\\\s"'';&|<>])|\.dsh[/\\]profiles[/\\](?:[^/\\\s"'';&|<>]+[/\\])+package\.json(?=$|[\s"'';&|<>]))|E:[/\\]deepseek-harness[/\\](?:tools[/\\](?:(?:guard\.py|hook_adapter\.py|test_policy\.py|guardrails-cases\.yaml|guardrails-probes\.yaml|apply-policy\.ps1)(?=$|[\s"'';&|<>])|hook-settings(?=$|[/\\\s"'';&|<>]))|dsh-tool-guard(?=$|[/\\\s"'';&|<>])))|(?:\.[/\\])?\.(?:claude|codex|grok|ai-rules)[/\\])'
+    why: 常见 Shell 写入和移动命令可直接修改治理目录，因此拒绝显式指向这些目录的操作。
+    fix: 先在工作区生成差异，再交给归属节点或共享规则的受信变更流程。
+
+  - id: interpreter_escape
+    verdict: deny
+    match:
+      tool: [bash]
+      cmd_matches: '(?:^|[;&|\r\n])[ \t]*(?:powershell|pwsh)(?:\.exe)?(?=[ \t])(?:[ \t]+(?!-File(?=[ \t]|$))(?:"[^"\r\n]*"|''[^''\r\n]*''|[^\s"'';&|<>]+))*?[ \t]+-(?:c|Command|EncodedCommand)(?=$|[ \t:])|(?:^|[;&|\r\n])[ \t]*(?:Invoke-Expression|iex)(?=$|[ \t;&|])|\[(?:(?:System\.)?IO\.(?:File|Directory)|(?:System\.)?Diagnostics\.Process)\][ \t]*::'
+    why: 字符串执行和列出的静态调用会把操作包在现有命令规则之外。
+    fix: 文件读取走只读工具，常规脚本使用已审阅的脚本文件入口，受保护变更走独立受信流程。
+
+  - id: delete_tool
+    verdict: deny
+    match:
+      tool: [delete]
+    why: 删除事件无法证明目标路径的备份存在且可恢复。
+    fix: 只读列出目标，由独立受信流程备份并核验可恢复性，再按原审批要求执行删除。
+
+  - id: delete_shell
+    verdict: deny
+    match:
+      tool: [bash]
+      cmd_matches: '(?:^|[;&|\r\n])\s*(?:(?:cmd(?:\.exe)?\s+/c\s+)?(?:rm|rmdir|rd|del|erase|Remove-Item|ri)(?=\s|$)|git\s+clean\s+[^;\r\n|&]*?(?:--force|-[a-z]*f[a-z]*)(?=\s|$))'
+    why: 常见删除命令可移除用户数据，而当前事件无法证明已经备份。
+    fix: 改用只读清单核对目标，由独立受信流程核验备份及适用审批后执行。
+
+  - id: verification_bypass
+    verdict: deny
+    match:
+      tool: [bash]
+      cmd_matches: '(?:^|[;&|\r\n])\s*(?:git|npm|gh)\s+[^;\r\n|&]*?\s--(?:force(?:-with-lease|-if-includes)?|no-verify)(?=$|[\s=;&|])|(?:^|[;&|\r\n])\s*git(?:[ \t]+(?:-C[ \t]+|--(?:git-dir|work-tree)=)(?:"[^"\r\n]+"|''[^''\r\n]+''|[^\s"'';&|]+))*[ \t]+push(?=[ \t])[^;\r\n|&]*?[ \t]+(?:-f|\+[^\s;&|]+)(?=$|[\s;&|])'
+    why: 强制更新和跳过校验选项会移除发布或提交保护，因此直接拒绝。
+    fix: 移除绕过选项，解决校验或分支冲突，再走正常提交流程或受信发布流程。
+
+  - id: external_publish
+    verdict: deny
+    match:
+      tool: [bash]
+      cmd_matches: '(?:^|[;&|\r\n])\s*(?:git(?:[ \t]+(?:-C[ \t]+|--(?:git-dir|work-tree)=)(?:"[^"\r\n]+"|''[^''\r\n]+''|[^\s"'';&|]+))*[ \t]+push|npm[ \t]+publish(?!(?!(?:[ \t]+(?!--(?=$|[ \t;&|\r\n]))(?:"[^"\r\n]*"|''[^''\r\n]*''|[^ \t\r\n"'';&|])+)*[ \t]+(?:--no-dry-run|--dry-run=false)(?=$|[ \t;&|\r\n]))(?:[ \t]+(?!--(?=$|[ \t;&|\r\n]))(?:"[^"\r\n]*"|''[^''\r\n]*''|[^ \t\r\n"'';&|])+)*[ \t]+--dry-run(?=$|[ \t;&|\r\n]))|gh\s+release\s+(?:create|upload|edit|delete|delete-asset))(?=$|[ \t;&|\r\n])'
+    why: 对外发布会改变远端状态，当前事件无法证明用户已一次性确认本次发布。
+    fix: 提供目标、版本和预览，由独立受信发布入口核验一次性确认后执行。

@@ -1,0 +1,2671 @@
+{
+  "version": "2026-11-29",
+  "links": [
+    {
+      "node": "codex",
+      "name": "1start-mathmodel",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\1start-mathmodel",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "2analysis-modeling",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\2analysis-modeling",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "3coding-visual",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\3coding-visual",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "4-role-dev-pipeline",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\4-role-dev-pipeline",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "4drawio",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\4drawio",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "5writing",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\5writing",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "6verity",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\6verity",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "a-stock-data",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\a-stock-data",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-cite",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-cite",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-data",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-data",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-figure",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-figure",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-polish",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-polish",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-ppt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-ppt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-read",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-read",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-response",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-response",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-review",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-review",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-search",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-search",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "academic-write",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-write",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "adaptive-dispatch",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\adaptive-dispatch",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "agent-bus",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\agent-bus",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ai-collab-v2",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\ai-collab-v2",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ai-kingdom",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ai-kingdom",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ai-workbench-entry",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ai-workbench-entry",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "aihot",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\aihot",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ascetic-breaker",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ascetic-breaker",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "aspnet-core",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\aspnet-core",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "browser-skill",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\browser-skill",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "building-simulink-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\building-simulink-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "cangjie-skill",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\cangjie-skill",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "capability-dispatch",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\capability-dispatch",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "chatgpt-apps",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\chatgpt-apps",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "cli-creator",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\cli-creator",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "cloudflare-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\cloudflare-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "code-review",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\code-review",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "decision-clarity",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\decision-clarity",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "deep-reflect",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\deep-reflect",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "define-goal",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\define-goal",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "defuddle",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\defuddle",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "design-and-plan",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\design-and-plan",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "dev-expert__skillhub",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dev-expert__skillhub",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "dingtalk-unified",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dingtalk-unified",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "dispatching-parallel-agents",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\dispatching-parallel-agents",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "distilly",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\distilly",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "drawio",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\drawio",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "dsh-genui",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dsh-genui",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "dsh-plugin-install",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dsh-plugin-install",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "experience-capture",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\experience-capture",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "experience-retrieve",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\experience-retrieve",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "filing-bug-reports",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\filing-bug-reports",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "find-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\find-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "finishing-a-development-branch",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\finishing-a-development-branch",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "generate-requirement-drafts",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\generate-requirement-drafts",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "gh-address-comments",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\gh-address-comments",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "gh-fix-ci",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\gh-fix-ci",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "github-ip-finder",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\github-ip-finder",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "hv-analysis",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\hv-analysis",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ima-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\ima-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "interrogative-learning",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\interrogative-learning",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "json-canvas",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\json-canvas",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "jupyter-notebook",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\jupyter-notebook",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "karpathy-guidelines",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\karpathy-guidelines",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "khazix-writer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\khazix-writer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "knap",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\knap",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "linear",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\linear",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "markitdown-skill",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\markitdown-skill",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-auto-max",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\math-auto-max",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-modeling-algorithms",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-algorithms",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-modeling-code-library",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-code-library",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-modeling-figures",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-figures",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-modeling-prompt-templates",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-prompt-templates",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-modeling-prompts",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-prompts",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "math-modeling-thinking",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\math-modeling-thinking",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "matlab-create-live-script",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-create-live-script",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "matlab-debugging",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-debugging",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "matlab-install-products",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-install-products",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "matlab-list-products",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-list-products",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "matlab-review-code",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-review-code",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "matlab-testing",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-testing",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "migrate-to-codex",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\migrate-to-codex",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "minimax-docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\minimax-docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "modlens",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\modlens",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "morph-ppt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\morph-ppt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "morph-ppt-3d",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\morph-ppt-3d",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-downloader",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-downloader",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-image2ppt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-image2ppt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-literature-pipeline",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-literature-pipeline",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-paper-card",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-paper-card",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-paper-trans",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-paper-trans",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-paper-xray",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-paper-xray",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-paper2word",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-paper2word",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-proposal-writer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-proposal-writer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-ref-verifier",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-ref-verifier",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-shared",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-shared",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nature-statistics",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\nature-statistics",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "neat-freak",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\neat-freak",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "netlify-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\netlify-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "nocobase",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\nocobase",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "notion-knowledge-capture",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-knowledge-capture",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "notion-meeting-intelligence",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-meeting-intelligence",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "notion-research-documentation",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-research-documentation",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "notion-spec-to-implementation",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-spec-to-implementation",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "obsidian",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\obsidian",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "obsidian-bases",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-bases",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "obsidian-cli",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-cli",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "obsidian-headless",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-headless",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "obsidian-markdown",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-markdown",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-academic-paper",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-academic-paper",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-data-dashboard",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-data-dashboard",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-financial-model",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-financial-model",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-pitch-deck",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-pitch-deck",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-pptx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-pptx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-word-form",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-word-form",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "officecli-xlsx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-xlsx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "openai-docs",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\openai-docs",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "openviking",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\openviking",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "paper-figure-mining",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\paper-figure-mining",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "paper-spine",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\paper-spine",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "pdf",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\pdf",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "pdf-image-text-extractor",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\pdf-image-text-extractor",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "picgo-upload",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\picgo-upload",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "plan-execute",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\plan-execute",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "playwright-interactive",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\playwright-interactive",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ponytail",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ponytail-audit",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-audit",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ponytail-debt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-debt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ponytail-gain",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-gain",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ponytail-help",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-help",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ponytail-review",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-review",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ppt-fast-delivery",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ppt-fast-delivery",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ppt-master",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ppt-master",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "pptx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\pptx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "prd",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\prd",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "pre-work-alignment",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\pre-work-alignment",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "proposal-discussion",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\proposal-discussion",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "render-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\render-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "reverse-engineer-anything",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\reverse-engineer-anything",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ros-shoot-race-method",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ros-shoot-race-method",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "ruflo",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\ruflo",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "screenshot",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\screenshot",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "security-best-practices",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\security-best-practices",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "security-ownership-map",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\security-ownership-map",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "security-threat-model",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\security-threat-model",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "sentry",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\sentry",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "simulating-simulink-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulating-simulink-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "simulink-debug-commandline",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-debug-commandline",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "simulink-interactions",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-interactions",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "simulink-profile-initialization",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-profile-initialization",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "simulink-profiler-analyzer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-profiler-analyzer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "simulink-solver-profiler-analyzer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-solver-profiler-analyzer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-comply",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-comply",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-creator",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-creator",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-issue",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-issue",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-list-docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\skill-list-docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-optimizer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-optimizer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-router",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-router",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "skill-security-audit",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-security-audit",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "source-command-menu",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\source-command-menu",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "special-language-weak",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\special-language-weak",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "specifying-mbd-algorithms",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\specifying-mbd-algorithms",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "specifying-plant-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\specifying-plant-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "speech",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\speech",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "systematic-debugging",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\systematic-debugging",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "test-driven-development",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\test-driven-development",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "testing-simulink-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\testing-simulink-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "trae-learning-prompts",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\trae-learning-prompts",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "transcribe",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\transcribe",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "user-speaking-style",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\user-speaking-style",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "using-git-worktrees",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\using-git-worktrees",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "using-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\using-skills",
+      "library_counterpart": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\using-skills",
+      "status": "mapped"
+    },
+    {
+      "node": "codex",
+      "name": "using-superpowers",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\using-superpowers",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "vercel-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\vercel-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "verification-before-completion",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\verification-before-completion",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "weread-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\weread-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "winui-app",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\winui-app",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "workflow-guidance",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\workflow-guidance",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "wps-office-suite__skillhub",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\wps-office-suite__skillhub",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "writing-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\writing-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "xiaoe-entitlement-query",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\xiaoe-entitlement-query",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "xlsx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\xlsx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "yao-engine",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\yao-engine",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "yeet",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\yeet",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "codex",
+      "name": "zhengxi-views",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\zhengxi-views",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "2analysis-modeling",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\2analysis-modeling",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "3coding-visual",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\3coding-visual",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "4-role-dev-pipeline",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\4-role-dev-pipeline",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "4drawio",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\4drawio",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "5writing",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\5writing",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "a-stock-data",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\a-stock-data",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-cite",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-cite",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-data",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-data",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-figure",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-figure",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-polish",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-polish",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-ppt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-ppt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-read",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-read",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-response",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-response",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-review",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-review",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-search",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-search",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "academic-write",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\academic-write",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ai-kingdom",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ai-kingdom",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ai-workbench-entry",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ai-workbench-entry",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "aihot",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\aihot",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ascetic-breaker",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ascetic-breaker",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "aspnet-core",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\aspnet-core",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "browser-skill",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\browser-skill",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "building-simulink-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\building-simulink-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "cangjie-skill",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\cangjie-skill",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "chatgpt-apps",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\chatgpt-apps",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "cli-creator",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\cli-creator",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "cloudflare-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\cloudflare-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "code-review",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\code-review",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "decision-clarity",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\decision-clarity",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "deep-reflect",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\deep-reflect",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "define-goal",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\define-goal",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "defuddle",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\defuddle",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "design-and-plan",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\design-and-plan",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "dev-expert__skillhub",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dev-expert__skillhub",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "dingtalk-unified",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dingtalk-unified",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "dispatching-parallel-agents",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\dispatching-parallel-agents",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "drawio",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\drawio",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "dsh-genui",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\dsh-genui",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "filing-bug-reports",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\filing-bug-reports",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "find-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\find-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "finishing-a-development-branch",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\finishing-a-development-branch",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "generate-requirement-drafts",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\generate-requirement-drafts",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "gh-address-comments",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\gh-address-comments",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "gh-fix-ci",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\gh-fix-ci",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "github-ip-finder",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\github-ip-finder",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "hv-analysis",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\hv-analysis",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ima-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\ima-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "interrogative-learning",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\interrogative-learning",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "json-canvas",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\json-canvas",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "jupyter-notebook",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\jupyter-notebook",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "karpathy-guidelines",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\karpathy-guidelines",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "khazix-writer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\khazix-writer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "linear",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\linear",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "markitdown-skill",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\markitdown-skill",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "math-modeling-algorithms",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-algorithms",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "math-modeling-code-library",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-code-library",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "math-modeling-figures",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-figures",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "math-modeling-prompt-templates",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-prompt-templates",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "math-modeling-prompts",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\math-modeling-prompts",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "matlab-create-live-script",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-create-live-script",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "matlab-debugging",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-debugging",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "matlab-install-products",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-install-products",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "matlab-list-products",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-list-products",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "matlab-review-code",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-review-code",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "matlab-testing",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\matlab-testing",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "migrate-to-codex",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\migrate-to-codex",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "minimax-docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\minimax-docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "morph-ppt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\morph-ppt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "morph-ppt-3d",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\morph-ppt-3d",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "neat-freak",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\neat-freak",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "netlify-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\netlify-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "notion-knowledge-capture",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-knowledge-capture",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "notion-meeting-intelligence",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-meeting-intelligence",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "notion-research-documentation",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-research-documentation",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "notion-spec-to-implementation",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\notion-spec-to-implementation",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "obsidian",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\obsidian",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "obsidian-bases",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-bases",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "obsidian-cli",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-cli",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "obsidian-markdown",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\obsidian-markdown",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-academic-paper",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-academic-paper",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-data-dashboard",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-data-dashboard",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-docx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-docx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-financial-model",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-financial-model",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-pitch-deck",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-pitch-deck",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-pptx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-pptx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-word-form",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-word-form",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "officecli-xlsx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\officecli-xlsx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "openai-docs",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\openai-docs",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "paper-figure-mining",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\paper-figure-mining",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "paper-spine",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\paper-spine",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "pdf",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\pdf",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "pdf-image-text-extractor",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\pdf-image-text-extractor",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "plan-execute",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\plan-execute",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "playwright-interactive",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\playwright-interactive",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ponytail",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ponytail-audit",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-audit",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ponytail-debt",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-debt",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ponytail-gain",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-gain",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ponytail-help",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-help",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ponytail-review",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ponytail-review",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ppt-fast-delivery",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ppt-fast-delivery",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ppt-master",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ppt-master",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "pptx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\pptx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "prd",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\prd",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "project-conversation",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\project-conversation",
+      "library_counterpart": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\project-conversation",
+      "status": "mapped"
+    },
+    {
+      "node": "dsh",
+      "name": "render-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\render-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "reverse-engineer-anything",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\reverse-engineer-anything",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "ros-shoot-race-method",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\ros-shoot-race-method",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "screenshot",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\screenshot",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "security-best-practices",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\security-best-practices",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "security-ownership-map",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\security-ownership-map",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "security-threat-model",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\security-threat-model",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "sentry",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\sentry",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "simulating-simulink-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulating-simulink-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "simulink-debug-commandline",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-debug-commandline",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "simulink-interactions",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-interactions",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "simulink-profile-initialization",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-profile-initialization",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "simulink-profiler-analyzer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-profiler-analyzer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "simulink-solver-profiler-analyzer",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\simulink-solver-profiler-analyzer",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "skill-creator",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\skill-creator",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "skill-selection",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\skill-selection",
+      "library_counterpart": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\skill-selection",
+      "status": "mapped"
+    },
+    {
+      "node": "dsh",
+      "name": "source-command-menu",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\source-command-menu",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "special-language-weak",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\special-language-weak",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "specifying-mbd-algorithms",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\specifying-mbd-algorithms",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "specifying-plant-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\specifying-plant-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "speech",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\speech",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "systematic-debugging",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\systematic-debugging",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "test-driven-development",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\test-driven-development",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "testing-simulink-models",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\testing-simulink-models",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "trae-learning-prompts",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\trae-learning-prompts",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "transcribe",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\transcribe",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "user-speaking-style",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\user-speaking-style",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "using-git-worktrees",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\using-git-worktrees",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "using-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\using-skills",
+      "library_counterpart": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\using-skills",
+      "status": "mapped_published",
+      "previous_target": "C:\\Users\\29845\\.cc-switch\\skills\\using-skills",
+      "published_at": "2026-11-29"
+    },
+    {
+      "node": "dsh",
+      "name": "using-superpowers",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\using-superpowers",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "vercel-deploy",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\vercel-deploy",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "verification-before-completion",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\verification-before-completion",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "weread-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\weread-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "winui-app",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\winui-app",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "workflow-guidance",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\workflow-guidance",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "wps-office-suite__skillhub",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\wps-office-suite__skillhub",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "writing-skills",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\writing-skills",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "xiaoe-entitlement-query",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.agents\\skills\\xiaoe-entitlement-query",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "xlsx",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\xlsx",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "yeet",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\yeet",
+      "library_counterpart": null,
+      "status": "unmapped"
+    },
+    {
+      "node": "dsh",
+      "name": "zhengxi-views",
+      "link_type": "Junction",
+      "target": "C:\\Users\\29845\\.cc-switch\\skills\\zhengxi-views",
+      "library_counterpart": null,
+      "status": "unmapped"
+    }
+  ]
+}

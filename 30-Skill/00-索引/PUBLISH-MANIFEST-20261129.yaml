@@ -1,0 +1,108 @@
+# 三个共用 Skill 包发布清单（2026-11-29）
+# 维护路径：C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件
+version: '2026-11-29'
+maintenance_model:
+  edit_at: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件'
+  publish_to: 'C:\Users\29845\.agents\skills'
+  publisher: dsh
+  rule: '库内完整包为唯一维护源；发布到 .agents/skills 对应目录；各节点沿用现有入口；包级内容一致时记 no_copy_needed，不重复复制。'
+packages:
+  - name: using-skills
+    maintenance_path: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\using-skills'
+    source_path: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\using-skills'
+    publish_target: 'C:\Users\29845\.agents\skills\using-skills'
+    publisher: dsh
+    maintenance_owner: shared-publish
+    maintenance_state: ACTIVE_LIBRARY_ORIGINAL
+    publish_state: COMPLETE
+    last_publish: no_copy_needed
+    package_tree_sha256: '9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012'
+    skill_sha256: '48ba10f2a164f38d'
+    entries:
+      - node: shared-agents
+        path: 'C:\Users\29845\.agents\skills\using-skills'
+        action: confirmed_identical
+        current_target: null
+        previous: 'same tree hash 9e00d6bafb4abeba...'
+        rollback: '无写入，无需回滚'
+      - node: dsh
+        path: 'C:\Users\29845\.dsh\skills\using-skills'
+        action: re-pointed_junction
+        previous_target: 'C:\Users\29845\.cc-switch\skills\using-skills'
+        current_target: 'C:\Users\29845\.agents\skills\using-skills'
+        rollback: '删除 junction，重建指向 .cc-switch 的 junction'
+      - node: claude
+        path: 'C:\Users\29845\.claude\skills\using-skills'
+        action: switched_to_junction
+        previous: 'real_dir；tree sha256 aabf30146c99312622d9d49de53a55d76ede0d4108e3dce8122446a63f01bdfc；BOM+LF，无 references/codex-tools.md'
+        current_target: 'C:\Users\29845\.agents\skills\using-skills'
+        backup: 'C:\Users\29845\Desktop\AI协作资料库\90-归档\发布-20261129\claude-using-skills-original'
+        rollback: '删除 junction，恢复备用目录到 .claude/skills/using-skills'
+      - node: codex
+        path: 'C:\Users\29845\.codex\skills\using-skills'
+        action: switched_to_junction
+        previous_target: 'C:\Users\29845\.cc-switch\skills\using-skills'
+        current_target: 'C:\Users\29845\.agents\skills\using-skills'
+        rollback: '删除 junction，重建指向 .cc-switch 的旧 junction'
+
+  - name: project-conversation
+    maintenance_path: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\project-conversation'
+    source_path: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\project-conversation'
+    publish_target: 'C:\Users\29845\.agents\skills\project-conversation'
+    publisher: dsh
+    maintenance_owner: shared-publish
+    maintenance_state: ACTIVE_LIBRARY_ORIGINAL
+    publish_state: COMPLETE
+    last_publish: no_copy_needed
+    package_tree_sha256: 'caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142'
+    skill_sha256: 'd46591fcfa3595ea'
+    entries:
+      - node: shared-agents
+        path: 'C:\Users\29845\.agents\skills\project-conversation'
+        action: confirmed_identical
+        rollback: '无写入'
+      - node: dsh
+        path: 'C:\Users\29845\.dsh\skills\project-conversation'
+        action: existing_junction_effective
+        current_target: 'C:\Users\29845\.agents\skills\project-conversation'
+        rollback: '保留原 junction'
+      - node: claude
+        path: 'C:\Users\29845\.claude\skills\project-conversation'
+        action: existing_junction_effective
+        current_target: 'C:\Users\29845\.agents\skills\project-conversation'
+        rollback: '保留原 junction'
+      - node: codex
+        path: 'C:\Users\29845\.codex\skills\project-conversation'
+        action: not_present_keep
+        rollback: '不新增，保持现状'
+
+  - name: skill-selection
+    maintenance_path: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\skill-selection'
+    source_path: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\skill-selection'
+    publish_target: 'C:\Users\29845\.agents\skills\skill-selection'
+    publisher: dsh
+    maintenance_owner: shared-publish
+    maintenance_state: ACTIVE_LIBRARY_ORIGINAL
+    publish_state: COMPLETE
+    last_publish: no_copy_needed
+    package_tree_sha256: 'b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612'
+    skill_sha256: 'ccf1d3442090f5ec'
+    entries:
+      - node: shared-agents
+        path: 'C:\Users\29845\.agents\skills\skill-selection'
+        action: confirmed_identical
+        rollback: '无写入'
+      - node: dsh
+        path: 'C:\Users\29845\.dsh\skills\skill-selection'
+        action: existing_junction_effective
+        current_target: 'C:\Users\29845\.agents\skills\skill-selection'
+        rollback: '保留原 junction'
+      - node: claude
+        path: 'C:\Users\29845\.claude\skills\skill-selection'
+        action: existing_junction_effective
+        current_target: 'C:\Users\29845\.agents\skills\skill-selection'
+        rollback: '保留原 junction'
+      - node: codex
+        path: 'C:\Users\29845\.codex\skills\skill-selection'
+        action: not_present_keep
+        rollback: '不新增，保持现状'

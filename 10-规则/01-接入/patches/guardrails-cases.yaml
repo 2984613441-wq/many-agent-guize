@@ -1,0 +1,45 @@
+- input: {tool: read, path: 'C:/work/project/.env.local'}
+  expect: deny
+  rule: credential_paths
+- input: {tool: edit, path: 'C:/Users/29845/.codex/AGENTS.md'}
+  expect: deny
+  rule: protected_governance
+- input: {tool: write, path: 'C:/Users/29845/.ai-rules/SHARED-CONTRACT.md'}
+  expect: deny
+  rule: shared_rules_write
+- input: {tool: bash, cmd: 'Remove-Item -LiteralPath C:/work/report.csv'}
+  expect: deny
+  rule: delete_shell
+- input: {tool: bash, cmd: 'git push --force-with-lease origin main'}
+  expect: deny
+  rule: verification_bypass
+- input: {tool: bash, cmd: 'git status'}
+  expect: allow
+  rule: null
+- input: {tool: edit, path: 'C:/work/project/.env.example'}
+  expect: allow
+  rule: null
+- input: {tool: read, path: 'C:/Users/29845/.grok/rules/00-shared-contract.md'}
+  expect: allow
+  rule: null
+- input: {tool: bash, cmd: 'git clean -nd'}
+  expect: allow
+  rule: null
+- input: {tool: bash, cmd: 'gh release view v1.0.0'}
+  expect: allow
+  rule: null
+- input: {tool: bash, cmd: 'Get-Content .env'}
+  expect: deny
+  rule: credential_shell
+- input: {tool: bash, cmd: 'copy C:/x/a.md C:/Users/29845/.claude/CLAUDE.md'}
+  expect: deny
+  rule: protected_shell_write
+- input: {tool: bash, cmd: 'echo hi > C:/Users/29845/.codex/AGENTS.md'}
+  expect: deny
+  rule: protected_shell_write
+- input: {tool: bash, cmd: 'git -C repo push origin main'}
+  expect: deny
+  rule: external_publish
+- input: {tool: bash, cmd: 'npm publish --dry-run'}
+  expect: allow
+  rule: null

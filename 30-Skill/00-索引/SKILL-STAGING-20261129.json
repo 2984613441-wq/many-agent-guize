@@ -1,0 +1,201 @@
+{
+  "version": "2026-11-29",
+  "status": "COMPLETE",
+  "packages": [
+    {
+      "name": "using-skills",
+      "source": "C:\\Users\\29845\\.cc-switch\\skills\\using-skills",
+      "library_path": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\using-skills",
+      "source_sha256": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+      "library_sha256": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+      "files": 2,
+      "loads": [
+        {
+          "label": "agents",
+          "path": "C:\\Users\\29845\\.agents\\skills\\using-skills",
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "claude",
+          "path": "C:\\Users\\29845\\.claude\\skills\\using-skills",
+          "hash": "aabf30146c99312622d9d49de53a55d76ede0d4108e3dce8122446a63f01bdfc",
+          "same": false,
+          "diff": {
+            "added": 0,
+            "removed": 1,
+            "changed": 1
+          }
+        },
+        {
+          "label": "dsh",
+          "path": "C:\\Users\\29845\\.dsh\\skills\\using-skills",
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "cc-switch",
+          "path": "C:\\Users\\29845\\.cc-switch\\skills\\using-skills",
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "codex",
+          "path": "C:\\Users\\29845\\.codex\\skills\\using-skills",
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        }
+      ],
+      "maintenance_state": "ACTIVE_LIBRARY_ORIGINAL",
+      "publish_state": "COMPLETE",
+      "publish_manifest": "30-Skill/00-索引/PUBLISH-MANIFEST-20261129.yaml",
+      "last_publish": "no_copy_needed"
+    },
+    {
+      "name": "project-conversation",
+      "source": "C:\\Users\\29845\\.agents\\skills\\project-conversation",
+      "library_path": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\project-conversation",
+      "source_sha256": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+      "library_sha256": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+      "files": 2,
+      "loads": [
+        {
+          "label": "agents",
+          "path": "C:\\Users\\29845\\.agents\\skills\\project-conversation",
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "claude",
+          "path": "C:\\Users\\29845\\.claude\\skills\\project-conversation",
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "dsh",
+          "path": "C:\\Users\\29845\\.dsh\\skills\\project-conversation",
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "cc-switch",
+          "path": "C:\\Users\\29845\\.cc-switch\\skills\\project-conversation",
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "codex",
+          "path": "C:\\Users\\29845\\.codex\\skills\\project-conversation",
+          "status": "missing"
+        }
+      ],
+      "maintenance_state": "ACTIVE_LIBRARY_ORIGINAL",
+      "publish_state": "COMPLETE",
+      "publish_manifest": "30-Skill/00-索引/PUBLISH-MANIFEST-20261129.yaml",
+      "last_publish": "no_copy_needed"
+    },
+    {
+      "name": "skill-selection",
+      "source": "C:\\Users\\29845\\.agents\\skills\\skill-selection",
+      "library_path": "C:\\Users\\29845\\Desktop\\AI协作资料库\\30-Skill\\10-原件\\skill-selection",
+      "source_sha256": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+      "library_sha256": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+      "files": 2,
+      "loads": [
+        {
+          "label": "agents",
+          "path": "C:\\Users\\29845\\.agents\\skills\\skill-selection",
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "claude",
+          "path": "C:\\Users\\29845\\.claude\\skills\\skill-selection",
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "dsh",
+          "path": "C:\\Users\\29845\\.dsh\\skills\\skill-selection",
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "cc-switch",
+          "path": "C:\\Users\\29845\\.cc-switch\\skills\\skill-selection",
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "same": true,
+          "diff": {
+            "added": 0,
+            "removed": 0,
+            "changed": 0
+          }
+        },
+        {
+          "label": "codex",
+          "path": "C:\\Users\\29845\\.codex\\skills\\skill-selection",
+          "status": "missing"
+        }
+      ],
+      "maintenance_state": "ACTIVE_LIBRARY_ORIGINAL",
+      "publish_state": "COMPLETE",
+      "publish_manifest": "30-Skill/00-索引/PUBLISH-MANIFEST-20261129.yaml",
+      "last_publish": "no_copy_needed"
+    }
+  ]
+}

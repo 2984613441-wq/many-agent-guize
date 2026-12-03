@@ -1,0 +1,76 @@
+# 共享契约 §3 交接字段；每个写入范围一个 owner。
+version: 2026-11-29
+items:
+  - task: "DSH 横幅版本常量修正"
+    owner: dsh
+    state: done_implemented_unverified
+    done:
+      - "dsh-own-collab/lib/context.js VERSION v2.0-dsh.2 -> v2.0-dsh.3"
+      - "README/INSTALL/DETAIL 同步版本号"
+    next:
+      - "下一次新 DSH 会话确认横幅显示 v2.0-dsh.3"
+    blocked: []
+    evidence:
+      - "E:\\deepseek-harness\\dsh-own-collab\\lib\\context.js:8"
+      - "backups/20261129-150000/ 下 4 个 .bak"
+
+  - task: "Claude 用户级薄入口评估"
+    owner: claude
+    state: pending_user_decision
+    done:
+      - "评估 @C:\\Users\\29845\\CLAUDE.md 方案、双载与项目 AGENTS.md 影响"
+    next:
+      - "用户批准后新建 C:\\Users\\29845\\.claude\\CLAUDE.md（一行 @import）"
+      - "新会话用 /context all 核对用户级入口、被导入正文、项目规则"
+    blocked:
+      - "Claude 会话 Read/Bash/WebFetch/Write 被 deny，版本/官方页/目标文件无法 live 核实"
+      - "C1 未落地，未开新 Claude 会话；/context all 加载证据待批准后补"
+    evidence:
+      - "17-Claude配置回执.md"
+      - "18-配置优化结果.md §三"
+
+  - task: "Claude settings 明文 token 与 deny 复核"
+    owner: claude
+    state: pending_user_decision
+    done:
+      - "DSH 直读 settings.json：deny 24 条；env.ANTHROPIC_AUTH_TOKEN 为明文（未输出值）"
+    next:
+      - "把 token 移到环境变量/凭据管理器；逐条复核 deny"
+    blocked:
+      - "需用户批准配置改动；token 值不在交接中出现"
+    evidence:
+      - "18-配置优化结果.md §四"
+
+  - task: "Codex AGENTS.md 字节预算"
+    owner: codex
+    state: done_no_change
+    done:
+      - "全局 6597 B + 项目 16073 B = 22670 B / 32768 B = 69.2%"
+    next: []
+    blocked: []
+    evidence:
+      - "18-配置优化结果.md §五"
+
+  - task: "Grok 项目 trust / permission"
+    owner: grok
+    state: pending_user_decision
+    done:
+      - "grok inspect: projectTrusted=false, projectRoot=null, projectInstructions 仅两条 global rules"
+    next:
+      - "对 E:\\deepseek-harness 授予 trust；再核对项目 AGENTS.md 是否进入 projectInstructions"
+    blocked:
+      - "trust 变更需用户批准；grok --help 未列出独立 trust 子命令"
+    evidence:
+      - "18-配置优化结果.md §七"
+
+  - task: "DSH 当前 GUI profile 与能力注入器"
+    owner: dsh
+    state: pending_user_decision
+    done:
+      - "当前 GUI PID 34532 指向 profiles/desktop；desktop bundles 无 dsh-capability-injector；web 有且 3080 在听"
+    next:
+      - "按 N-1=web profile 决定是否切换；否则维持 desktop"
+    blocked:
+      - "切换运行面会影响 injector/modlens/genui，需用户确认"
+    evidence:
+      - "18-配置优化结果.md §六"

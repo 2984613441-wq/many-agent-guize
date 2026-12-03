@@ -1,0 +1,53 @@
+version: '2026-11-29'
+items:
+  - id: shared-rules
+    source: 'C:\Users\29845\Desktop\AI协作资料库\10-规则\00-共用'
+    target: 'C:\Users\29845\.ai-rules'
+    mode: junction
+    owner: dsh
+    status: active
+  - id: grok-rules
+    source: 'C:\Users\29845\Desktop\AI协作资料库\10-规则\10-节点\grok\rules'
+    target: 'C:\Users\29845\.grok\rules'
+    mode: junction
+    owner: grok
+    status: pending_grok
+  - id: skill-using-skills
+    source: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\using-skills'
+    publish_target: 'C:\Users\29845\.agents\skills\using-skills'
+    targets:
+      agents: {path: 'C:\Users\29845\.agents\skills\using-skills', status: confirmed_identical}
+      dsh: {path: 'C:\Users\29845\.dsh\skills\using-skills', status: active, old_target: 'C:\Users\29845\.cc-switch\skills\using-skills', new_target: 'C:\Users\29845\.agents\skills\using-skills'}
+      claude: {path: 'C:\Users\29845\.claude\skills\using-skills', status: active, target: 'C:\Users\29845\.agents\skills\using-skills', backup: '90-归档/发布-20261129/claude-using-skills-original'}
+      codex: {path: 'C:\Users\29845\.codex\skills\using-skills', status: active, target: 'C:\Users\29845\.agents\skills\using-skills', old_target: 'C:\Users\29845\.cc-switch\skills\using-skills'}
+    maintenance_state: ACTIVE_LIBRARY_ORIGINAL
+    publish_state: COMPLETE
+    last_publish: no_copy_needed
+    publisher: dsh
+    owner: dsh
+  - id: skill-project-conversation
+    source: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\project-conversation'
+    targets:
+      agents: {path: 'C:\Users\29845\.agents\skills\project-conversation', status: confirmed_identical}
+      dsh: {path: 'C:\Users\29845\.dsh\skills\project-conversation', status: existing_junction, target: 'C:\Users\29845\.agents\skills\project-conversation'}
+      claude: {path: 'C:\Users\29845\.claude\skills\project-conversation', status: existing_junction, target: 'C:\Users\29845\.agents\skills\project-conversation'}
+      codex: {path: 'C:\Users\29845\.codex\skills\project-conversation', status: missing_keep}
+    maintenance_state: ACTIVE_LIBRARY_ORIGINAL
+    publish_state: COMPLETE
+    owner: dsh
+  - id: skill-skill-selection
+    source: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件\skill-selection'
+    targets:
+      agents: {path: 'C:\Users\29845\.agents\skills\skill-selection', status: confirmed_identical}
+      dsh: {path: 'C:\Users\29845\.dsh\skills\skill-selection', status: existing_junction, target: 'C:\Users\29845\.agents\skills\skill-selection'}
+      claude: {path: 'C:\Users\29845\.claude\skills\skill-selection', status: existing_junction, target: 'C:\Users\29845\.agents\skills\skill-selection'}
+      codex: {path: 'C:\Users\29845\.codex\skills\skill-selection', status: missing_keep}
+    maintenance_state: ACTIVE_LIBRARY_ORIGINAL
+    publish_state: COMPLETE
+    owner: dsh
+  - id: config-claude-template
+    source: 'C:\Users\29845\Desktop\AI协作资料库\20-配置\模板\claude'
+    target: 'C:\Users\29845\.claude\settings.json'
+    mode: template_only
+    owner: claude
+    status: template_only

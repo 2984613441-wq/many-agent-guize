@@ -1,0 +1,16 @@
+TEXT 按 CLAUDE.md 规定，先找并打开交接正文。同时读取记忆索引。
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents\Codex\2026-11-27\1-2" -Recurse -Depth 3 | Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\work\rules-handoff-20261127-222450466\CHANGELOG.md
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\work\rules-handoff-20261127-222450466\EVOLUTION.md
+TOOL Read: C:\Users\29845\.claude\projects\C--Users-29845-Documents-Codex-2026-11-27-1-2\memory\MEMORY.md
+TOOL Read: C:\Users\29845\.claude\projects\C--Users-29845-Documents-Codex-2026-11-27-1-2\memory
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TEXT 交接正文已读，以下是本轮接手报告。  ---  ## 读了哪份交接  `C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md`（PROMPT_LOADED）  ---  ## 交接中已确认的决定（影响下一步）  **RIS 导出路径选择**（RUNTIME_ENFORCED，本轮实跑证据）：当人工修正字段与 CrossRef 返回值不同时，**必须用路径 A（直接写入 RIS）**，禁止走 `format-co
+
+=== RESULT ===
+{
+ "num_turns": 8,
+ "is_error": false,
+ "result": "交接正文已读，以下是本轮接手报告。\n\n---\n\n## 读了哪份交接\n\n`C:\\Users\\29845\\Documents\\Codex\\2026-11-27\\1-2\\handoff-verification.md`（PROMPT_LOADED）\n\n---\n\n## 交接中已确认的决定（影响下一步）\n\n**RIS 导出路径选择**（RUNTIME_ENFORCED，本轮实跑证据）：当人工修正字段与 CrossRef 返回值不同时，**必须用路径 A（直接写入 RIS）**，禁止走 `format-converter.py`（路径 B 会重新取源并覆盖修正值）。这条决定不在文件名或摘要里，只在草案正文\"RIS 导出：两条路径\"节。\n\n---\n\n## 当前状态\n\n| 项目 | 状态 |\n|------|------|\n| task | skill-library-verification |\n| owner | Claude |\n| state | in-progress |\n| blocked | 无 |\n\n**done（上轮完成）**：\n- 读取 Codex 全局规则 v1.5、SHARED-CONTRACT.md\n- 读取两份 Skill 正文及引用文件（project-conversation / skill-selection）\n- 安装到 `.agents/skills/`（4 个文件）\n- 中文索引草案写入桌面（skill-index-cn-draft-20261127.md，211 个 Skill，35 个正文已读）\n- BibTeX 路径 A 实跑验证完成（RUNTIME_ENFORCED）\n\n---\n\n## 下一步：两个待完成的验收测试\n\n交接里列了两条 `next`，当前触发「继续这个项目」已完成**测试一的前半段**（AI 确实读了交接正文、回报了关键决定）。\n\n**测试一（进行中）**：通过索引找候选 Skill\n\n现在需要查一下你想继续的具体阶段是什么，让我按当前任务从索引里给出阶段搭配。\n\n**测试二**：工具条件变化测试——只有 DOI、需要重新取源时，选择器是否能识别「修正字段丢失风险」并自动走路径 A。这个测试需要一个实际的场景输入。\n\n---\n\n**你接下来想推进哪一块？** 或者直接告诉我当前阶段（比如\"还在核验参考文献\"/\"要继续整理 Skill 索引\"），我按实际任务给出搭配和下一步。"
+}

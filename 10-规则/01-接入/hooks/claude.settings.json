@@ -1,0 +1,17 @@
+{
+  "_comment": "Merge into ~/.claude/settings.json. Deny 走 JSON decision（不用 exit 2，便于带 reason）。装完在 Claude 里确认 PreToolUse 出现在 /hooks 列表。",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/29845/AppData/Local/Programs/DeepSeek Harness/resources/runtime/primary-runtime/dependencies/python/python.exe\" -B \"E:/deepseek-harness/tools/hook_adapter.py\" --node claude",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

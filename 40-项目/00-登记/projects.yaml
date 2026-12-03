@@ -1,0 +1,14 @@
+version: '2026-11-29'
+projects:
+  - id: ai-collab-library
+    name: 'AI 协作资料库集中管理'
+    workspace: 'E:\deepseek-harness'
+    owner: dsh
+    status: active
+    stages:
+      - id: config-optimization-20261129
+        task: '配置盘点与首批集中管理'
+        registry: '50-交接/00-登记/handoffs.yaml'
+        handoff_count: 8
+        updated_at: '2026-11-29'
+        source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'

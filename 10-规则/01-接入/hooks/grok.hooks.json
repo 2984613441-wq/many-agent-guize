@@ -1,0 +1,17 @@
+{
+  "_comment": "放到 ~/.grok/hooks/guardrails.json。Grok 认 Claude 形状；deny 用 {\"decision\":\"deny\",\"reason\":...}。",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/29845/AppData/Local/Programs/DeepSeek Harness/resources/runtime/primary-runtime/dependencies/python/python.exe\" -B \"E:/deepseek-harness/tools/hook_adapter.py\" --node grok",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

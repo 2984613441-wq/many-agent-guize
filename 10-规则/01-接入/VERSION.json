@@ -1,0 +1,93 @@
+{
+  "guardrails_version": "1.3",
+  "engine_version": "1.4（路径别名归一，已安装）",
+  "contract_version": "1.2（新增 §12 时效 / §13 git 纪律）",
+  "contract": {
+    "path": "C:\\Users\\29845\\.ai-rules\\SHARED-CONTRACT.md",
+    "sha256": "02FD44039291B732",
+    "bytes": 14784,
+    "headings": 14,
+    "sections_appended": ["12. 时效（Freshness）", "13. git 纪律"],
+    "installed_at": "2026-12-03T12:58:20+08:00",
+    "backup": "E:\\deepseek-harness\\rules\\backups\\SHARED-CONTRACT.md.bak-20261203-125820",
+    "previous_sha256": "4030E344718FFB19",
+    "previous_bytes": 11113
+  },
+  "policy_sha256": "4BA4454D5357098413EF414172EA949E4F8400344D21FC40FF36852DC060DA1A",
+  "policy_bytes": 7704,
+  "rules": 11,
+  "rule_ids": [
+    "protected_gateway",
+    "credential_paths",
+    "credential_shell",
+    "protected_governance",
+    "shared_rules_write",
+    "protected_shell_write",
+    "interpreter_escape",
+    "delete_tool",
+    "delete_shell",
+    "verification_bypass",
+    "external_publish"
+  ],
+  "updated_at": "2026-12-03T13:05:00+08:00",
+  "updated_by": "用户经受信入口安装契约（apply-contract.ps1）；助理按 §12.1 同轮回写本文件",
+  "regression": {
+    "author_cases": "15/15",
+    "assistant_probes": "18/18",
+    "v12_cases": "33/33",
+    "v13_cases": "37/37",
+    "patch_engine_suite": "103/103",
+    "patch_alias_probes": "7/7"
+  },
+  "nodes": {
+    "dsh": {
+      "status": "enabled",
+      "hook": "tools/pre-execute",
+      "installed_at": "2026-12-03T09:24:49+08:00",
+      "verified": "git push denied (external_publish); interpreter_escape 与 protected_shell_write 实测生效"
+    },
+    "claude": {"status": "not_installed", "hook": "PreToolUse", "config": "hooks/claude.settings.json"},
+    "codex":  {"status": "not_installed", "hook": "PreToolUse（须 /hooks 信任）", "config": "hooks/codex.hooks.json"},
+    "grok":   {"status": "not_installed", "hook": "PreToolUse", "config": "hooks/grok.hooks.json"}
+  },
+  "git": {
+    "status": "initialized",
+    "installed_at": "2026-12-03T13:10:00+08:00",
+    "remote": "https://github.com/2984613441-wq/many-agent-guize.git",
+    "repos": [
+      {
+        "root": "C:\\Users\\29845\\Desktop\\AI协作资料库",
+        "branch": "main",
+        "gitignore": "467 B（排除 .env/凭据/会话历史/node_modules/备份导出）",
+        "pre_commit": "5 套回归（15+18+33+37+6），失败即拒提交",
+        "commits": "见 git log"
+      },
+      {
+        "root": "E:\\deepseek-harness\\skill-library",
+        "branch": "main",
+        "gitignore": "已写入",
+        "pre_commit": "同上",
+        "commits": 0
+      }
+    ],
+    "hook_verified": "正例 exit 0（103/103 + 插件 6/6）；负例 exit 1（用例路径错误时被拒并给出原因）",
+    "note": "推送由用户执行：agent 侧 git push 被 external_publish 规则拒绝（设计本意）"
+  },
+  "known_gaps": [
+    {
+      "id": "alias-path",
+      "desc": "经 junction 真实路径写入可绕过 shared_rules_write / protected_gateway",
+      "status": "已修（引擎 v1.4 补丁把两侧路径都归一到 realpath），待执行 apply-guard-patch.ps1 安装"
+    },
+    {
+      "id": "arbitrary-exec",
+      "desc": "任意程序执行（python -c、脚本内部、动态求值、符号链接目标）无法靠命令文本判定",
+      "status": "接受的残余风险，见 guardrails-coverage-boundary.md"
+    },
+    {
+      "id": "contract-is-prompt",
+      "desc": "§12/§13 属提示层，没有钩子强制；仅 §13.4 的回归要求可通过 pre-commit 钩子变成硬检查",
+      "status": "已知，待决定是否安装 pre-commit"
+    }
+  ]
+}

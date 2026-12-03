@@ -1,0 +1,3614 @@
+{
+  "version": "2026-11-29",
+  "roots": {
+    "agents": "C:\\Users\\29845\\.agents\\skills",
+    "claude": "C:\\Users\\29845\\.claude\\skills",
+    "ccswitch": "C:\\Users\\29845\\.cc-switch\\skills",
+    "dsh": "C:\\Users\\29845\\.dsh\\skills"
+  },
+  "counts": {
+    "same": 131,
+    "different": 67,
+    "single": 2
+  },
+  "packages": [
+    {
+      "name": "1start-mathmodel",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "8d17482b1233299f9b84c5d9360dff2e3ed77647517d9c2787e72b8ca2c9b7d9",
+          "files": 6
+        },
+        "claude": {
+          "hash": "8d17482b1233299f9b84c5d9360dff2e3ed77647517d9c2787e72b8ca2c9b7d9",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "8d17482b1233299f9b84c5d9360dff2e3ed77647517d9c2787e72b8ca2c9b7d9",
+          "files": 6
+        },
+        "dsh": {
+          "hash": "8d17482b1233299f9b84c5d9360dff2e3ed77647517d9c2787e72b8ca2c9b7d9",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "2analysis-modeling",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "27dae8e9c7bd697bedb5b6bc13bcc2f44f389a13a997a0727ec5dd205925c62d",
+          "files": 2
+        },
+        "claude": {
+          "hash": "3b9877b9ed4c0cfaa5df217cad5eb2ea66aa295796465ea34d70f7e0822afeb9",
+          "files": 4
+        },
+        "ccswitch": {
+          "hash": "d3ce560bb3e7bfeedc16d11322978bfac6d8111ef4f5e938b7bde7f4df48d94a",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "3coding-visual",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "d9210f156e0f1a9fb36923371920a1fdf9289ef5b670cc15eb38590c5873972d",
+          "files": 2
+        },
+        "claude": {
+          "hash": "d95532aded4339224725f02f8e1abd2c010a7e09a27d7c5884835aeaaf8cb54f",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "cdbd64fc6ce20b21d1d733a57725bd8f4c96d60af2c612a41d380b2ee641b0f3",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "4-role-dev-pipeline",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "af47a8a643dbccbe14d57fc687eb9b555dd30514124a84dd049ec768c40dd678",
+          "files": 2
+        },
+        "claude": {
+          "hash": "85c52a3b8086208e6d497b3edcf0bad55353e4320effe54497e3ad92595d27fa",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "af47a8a643dbccbe14d57fc687eb9b555dd30514124a84dd049ec768c40dd678",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "4drawio",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "229321d3c6911f182baf63885887d5f14d12be41fbc48510b2a79a781f3dc9f2",
+          "files": 2
+        },
+        "claude": {
+          "hash": "e45d0ee3d0d15093d1fba5e7513bc7e24dfe83faba39cd4be81d510eec02e2a0",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "9e1ffe7e3378ed1723590068c61b6aeda3dea5f3f2979f7254c99720d1e9d6ef",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "5writing",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "c9180cff6053b9f745d3f3359ce4719320d7c5a46912e73b86a95b008d420eef",
+          "files": 27
+        },
+        "claude": {
+          "hash": "c245040ee7bcd6d7a3c522e32f077028a5921f0a24042d3b8e81d67c4aa76a17",
+          "files": 237
+        },
+        "ccswitch": {
+          "hash": "c757c07416c16ce1c24e12e1fc5028afb0a457e3f7283da709769a4b0f55b449",
+          "files": 27
+        }
+      }
+    },
+    {
+      "name": "6verity",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "3018cd43d5b2650531f41ddb5512dcc777fa8ba2dd3405a39df6296d743d5810",
+          "files": 17
+        },
+        "claude": {
+          "hash": "459fa17fdef5c8c9ccfd504d2fd8445cff81f9172433aa1cc845a859f72f4203",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "3018cd43d5b2650531f41ddb5512dcc777fa8ba2dd3405a39df6296d743d5810",
+          "files": 17
+        },
+        "dsh": {
+          "hash": "3018cd43d5b2650531f41ddb5512dcc777fa8ba2dd3405a39df6296d743d5810",
+          "files": 17
+        }
+      }
+    },
+    {
+      "name": "_experimental",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "702135af7d0071f18842400adf83b7df5ab9806a5a0f98766f36c0fd1e72fc3f",
+          "files": 2
+        },
+        "claude": {
+          "hash": "702135af7d0071f18842400adf83b7df5ab9806a5a0f98766f36c0fd1e72fc3f",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "_references",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "5a766ef0ac2e4009aa8829f30b0c1b9f8360ac04da46299c483d4ad2295c3aae",
+          "files": 18
+        },
+        "claude": {
+          "hash": "397f587182fad266906a57cef15b600589961dcd340a2481cb2434464836b33f",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "5a766ef0ac2e4009aa8829f30b0c1b9f8360ac04da46299c483d4ad2295c3aae",
+          "files": 18
+        },
+        "dsh": {
+          "hash": "5a766ef0ac2e4009aa8829f30b0c1b9f8360ac04da46299c483d4ad2295c3aae",
+          "files": 18
+        }
+      }
+    },
+    {
+      "name": "_shadow",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ebacc35dc242a5da4f7843441a55468ac8e32e66164cb9078ddb9eed2c9bd4c8",
+          "files": 13
+        },
+        "claude": {
+          "hash": "a39cb383908290cdaa8bd28b40d9467da57bbaf724b8f016a0e1e4a5a632ea62",
+          "files": 13
+        }
+      }
+    },
+    {
+      "name": "_shared",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "4892e2289e1de0b9de798d0b58ad93d8c83ea0fe2d614817209e98961ac5949e",
+          "files": 6
+        },
+        "claude": {
+          "hash": "cd1364bacf50e4604ebe6aea35dcfd50821540b9d48642284fe37fd16f1082ef",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "a-stock-data",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "37e3d61ec2e9dd6afaa963043a08bc5247117dc21f846ad1f3e217546bc5f360",
+          "files": 2
+        },
+        "claude": {
+          "hash": "37e3d61ec2e9dd6afaa963043a08bc5247117dc21f846ad1f3e217546bc5f360",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "academic-cite",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a3d2b2a6107b63cda79fb2c9b671165c5bae8c5e4c8c56bf92b27ad13eb3aa17",
+          "files": 12
+        },
+        "claude": {
+          "hash": "a3d2b2a6107b63cda79fb2c9b671165c5bae8c5e4c8c56bf92b27ad13eb3aa17",
+          "files": 12
+        },
+        "ccswitch": {
+          "hash": "a3d2b2a6107b63cda79fb2c9b671165c5bae8c5e4c8c56bf92b27ad13eb3aa17",
+          "files": 12
+        }
+      }
+    },
+    {
+      "name": "academic-data",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "7a909b0a12ff97a506f8bce6817626c6a0b282fb28f087ae5857d4357d2d8259",
+          "files": 13
+        },
+        "claude": {
+          "hash": "7a909b0a12ff97a506f8bce6817626c6a0b282fb28f087ae5857d4357d2d8259",
+          "files": 13
+        },
+        "ccswitch": {
+          "hash": "7a909b0a12ff97a506f8bce6817626c6a0b282fb28f087ae5857d4357d2d8259",
+          "files": 13
+        }
+      }
+    },
+    {
+      "name": "academic-figure",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "d0e2f44be32ce7035653e16d07cd329a8dafd41c2d68000dc0f87c019f618f16",
+          "files": 111
+        },
+        "claude": {
+          "hash": "d0e2f44be32ce7035653e16d07cd329a8dafd41c2d68000dc0f87c019f618f16",
+          "files": 111
+        },
+        "ccswitch": {
+          "hash": "d0e2f44be32ce7035653e16d07cd329a8dafd41c2d68000dc0f87c019f618f16",
+          "files": 111
+        }
+      }
+    },
+    {
+      "name": "academic-polish",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "bed83b50e307e168f24923aa6a7c6c01c5207974bdf67bc0957e72fbdae9ccf1",
+          "files": 29
+        },
+        "claude": {
+          "hash": "bed83b50e307e168f24923aa6a7c6c01c5207974bdf67bc0957e72fbdae9ccf1",
+          "files": 29
+        },
+        "ccswitch": {
+          "hash": "bed83b50e307e168f24923aa6a7c6c01c5207974bdf67bc0957e72fbdae9ccf1",
+          "files": 29
+        }
+      }
+    },
+    {
+      "name": "academic-ppt",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0a47d32fc0b56e5bad88c5694b41dfdc258b17d799c0ed63f595268e751eef96",
+          "files": 16
+        },
+        "claude": {
+          "hash": "0a47d32fc0b56e5bad88c5694b41dfdc258b17d799c0ed63f595268e751eef96",
+          "files": 16
+        },
+        "ccswitch": {
+          "hash": "0a47d32fc0b56e5bad88c5694b41dfdc258b17d799c0ed63f595268e751eef96",
+          "files": 16
+        }
+      }
+    },
+    {
+      "name": "academic-read",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "baa56a62a973095033659bc60d1337c8650eb77556a54dd21f5bdd6f89decb97",
+          "files": 15
+        },
+        "claude": {
+          "hash": "baa56a62a973095033659bc60d1337c8650eb77556a54dd21f5bdd6f89decb97",
+          "files": 15
+        },
+        "ccswitch": {
+          "hash": "baa56a62a973095033659bc60d1337c8650eb77556a54dd21f5bdd6f89decb97",
+          "files": 15
+        }
+      }
+    },
+    {
+      "name": "academic-response",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0295b5b5aa3cb2ea4659fae4292e47a06b63ed61bf9de2897dfc2680c998bb28",
+          "files": 24
+        },
+        "claude": {
+          "hash": "0295b5b5aa3cb2ea4659fae4292e47a06b63ed61bf9de2897dfc2680c998bb28",
+          "files": 24
+        },
+        "ccswitch": {
+          "hash": "0295b5b5aa3cb2ea4659fae4292e47a06b63ed61bf9de2897dfc2680c998bb28",
+          "files": 24
+        }
+      }
+    },
+    {
+      "name": "academic-review",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "86346ba99ccd0ff1755b74ea7070720a0f8874bae1ccb0c2130c27c7fd3895bc",
+          "files": 17
+        },
+        "claude": {
+          "hash": "86346ba99ccd0ff1755b74ea7070720a0f8874bae1ccb0c2130c27c7fd3895bc",
+          "files": 17
+        },
+        "ccswitch": {
+          "hash": "86346ba99ccd0ff1755b74ea7070720a0f8874bae1ccb0c2130c27c7fd3895bc",
+          "files": 17
+        }
+      }
+    },
+    {
+      "name": "academic-search",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "62768a2934585c704571b6e8a63259386fe683d7345e53912e02204b8f322b42",
+          "files": 49
+        },
+        "claude": {
+          "hash": "62768a2934585c704571b6e8a63259386fe683d7345e53912e02204b8f322b42",
+          "files": 49
+        },
+        "ccswitch": {
+          "hash": "62768a2934585c704571b6e8a63259386fe683d7345e53912e02204b8f322b42",
+          "files": 49
+        }
+      }
+    },
+    {
+      "name": "academic-skills",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "10957de1680c70c681ccaea4f718a74f6451513f81d364886042677832c39c0c",
+          "files": 229
+        },
+        "claude": {
+          "hash": "dc848b2979335d9a318d9dea98f001e7d9f47ea3f719be554ba1ce78083a3d1b",
+          "files": 229
+        }
+      }
+    },
+    {
+      "name": "academic-write",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "dc819fb5eaa1767d200bd57ae6e329e2b9b61508a30d239f0ca6b063ddc75e0b",
+          "files": 65
+        },
+        "claude": {
+          "hash": "dc819fb5eaa1767d200bd57ae6e329e2b9b61508a30d239f0ca6b063ddc75e0b",
+          "files": 65
+        },
+        "ccswitch": {
+          "hash": "dc819fb5eaa1767d200bd57ae6e329e2b9b61508a30d239f0ca6b063ddc75e0b",
+          "files": 65
+        }
+      }
+    },
+    {
+      "name": "adaptive-dispatch",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ff2cf05eb6323fb8d20567cf13f2ac9e73908f4387fb0b83eb22659f85e6c93d",
+          "files": 1
+        },
+        "claude": {
+          "hash": "15e17a72dbd48f1e3f8e31b7f9d88c3647fd6234af4cb05a8b9a9b2c0baee539",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "15e17a72dbd48f1e3f8e31b7f9d88c3647fd6234af4cb05a8b9a9b2c0baee539",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "15e17a72dbd48f1e3f8e31b7f9d88c3647fd6234af4cb05a8b9a9b2c0baee539",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "agent-bus",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "b5720af32defd68f933e3dec43c26b614c351b861daed467d9f7f0060ba384e7",
+          "files": 4
+        },
+        "claude": {
+          "hash": "8b2ac9b161d74d77770928af5b9987448583b5da4c913493dc543a1c3f96d7bd",
+          "files": 4
+        },
+        "ccswitch": {
+          "hash": "8b2ac9b161d74d77770928af5b9987448583b5da4c913493dc543a1c3f96d7bd",
+          "files": 4
+        },
+        "dsh": {
+          "hash": "8b2ac9b161d74d77770928af5b9987448583b5da4c913493dc543a1c3f96d7bd",
+          "files": 4
+        }
+      }
+    },
+    {
+      "name": "ai-collab-v2",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "b9ff4e10ab2304f521c7f222830a3363fa8a55b180c2aea4b6e3abc8e4050cf9",
+          "files": 1
+        },
+        "claude": {
+          "hash": "b9ff4e10ab2304f521c7f222830a3363fa8a55b180c2aea4b6e3abc8e4050cf9",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "b9ff4e10ab2304f521c7f222830a3363fa8a55b180c2aea4b6e3abc8e4050cf9",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ai-kingdom",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "2b31bba028135769d963f21d4161424ff741c389bf75b71c376c0d62f3f219c1",
+          "files": 11
+        },
+        "claude": {
+          "hash": "ad430c73a8088e3775d123e8f6c1e125a7dab5df731c6905ec27b33239f5529b",
+          "files": 11
+        },
+        "ccswitch": {
+          "hash": "7c92f02876ba9c6ca76162fe5fbcc17881f55faa13c19f74ef8b33fffcf3832b",
+          "files": 10
+        }
+      }
+    },
+    {
+      "name": "ai-workbench-entry",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "d1d2a130b5effdef868202496a097f0551a95dfa1b4aa83c871a108ac5a81e94",
+          "files": 5
+        },
+        "claude": {
+          "hash": "d1d2a130b5effdef868202496a097f0551a95dfa1b4aa83c871a108ac5a81e94",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "d1d2a130b5effdef868202496a097f0551a95dfa1b4aa83c871a108ac5a81e94",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "aihot",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "be9a2ffa0edb7c518dccc10cfa81404b41f1888999ba746c209a1b2e13ddc334",
+          "files": 1
+        },
+        "claude": {
+          "hash": "0c1f1e8278782a781b45124cfb7ab9738dbf28d5d3bf700406d944bd5ab3ca7d",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "0c1f1e8278782a781b45124cfb7ab9738dbf28d5d3bf700406d944bd5ab3ca7d",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ascetic-breaker",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "dc8eeab33d41ae86d4226d2a5f7c39a88afb95d0cd2fee3ff28c1fdbae9d9a1f",
+          "files": 10
+        },
+        "claude": {
+          "hash": "15e56eda362fe0f2d176e50c7734b71b61ef52f8ad49661d1bdc35e531ef96dc",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "15e56eda362fe0f2d176e50c7734b71b61ef52f8ad49661d1bdc35e531ef96dc",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "aspnet-core",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a5bc96dffd53354f0db5fd94d86462e88e004236def33efc4336029a9e4aab37",
+          "files": 17
+        },
+        "claude": {
+          "hash": "a5bc96dffd53354f0db5fd94d86462e88e004236def33efc4336029a9e4aab37",
+          "files": 17
+        },
+        "ccswitch": {
+          "hash": "a5bc96dffd53354f0db5fd94d86462e88e004236def33efc4336029a9e4aab37",
+          "files": 17
+        }
+      }
+    },
+    {
+      "name": "browser-skill",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "f69fa42440c6ed6b8889c085fb57f60adb0e4b7ae98b2e646fc8be91b6e65854",
+          "files": 4
+        },
+        "claude": {
+          "hash": "f69fa42440c6ed6b8889c085fb57f60adb0e4b7ae98b2e646fc8be91b6e65854",
+          "files": 4
+        }
+      }
+    },
+    {
+      "name": "building-simulink-models",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "87d38293a1d40dff4ffd107cf49a94372f765d99e2e128412310d1919c69c278",
+          "files": 5
+        },
+        "claude": {
+          "hash": "87d38293a1d40dff4ffd107cf49a94372f765d99e2e128412310d1919c69c278",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "87d38293a1d40dff4ffd107cf49a94372f765d99e2e128412310d1919c69c278",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "cangjie-skill",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "fec5fc623822a630f41d89cd371a514282067017b273b7f08d456de578955bba",
+          "files": 33
+        },
+        "claude": {
+          "hash": "e7ce4156823122696c7918f22f917f2ea314b93739ff54534ba87e485b480265",
+          "files": 33
+        },
+        "ccswitch": {
+          "hash": "e7ce4156823122696c7918f22f917f2ea314b93739ff54534ba87e485b480265",
+          "files": 33
+        }
+      }
+    },
+    {
+      "name": "capability-dispatch",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "fa3c997868e0f16b3f38a3fccc7ad6587282bb2270a4447c8b87a2445ac7c63b",
+          "files": 2
+        },
+        "claude": {
+          "hash": "10011f7a23fda8cfaa841e8404d2eb4f4feed84670db846a1dcaaaf1bf35c8fc",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "10011f7a23fda8cfaa841e8404d2eb4f4feed84670db846a1dcaaaf1bf35c8fc",
+          "files": 2
+        },
+        "dsh": {
+          "hash": "10011f7a23fda8cfaa841e8404d2eb4f4feed84670db846a1dcaaaf1bf35c8fc",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "chatgpt-apps",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "1648e96435c42055820fc3de72785082ed5eec71afebf24ce483824c7dbf6d9d",
+          "files": 11
+        },
+        "claude": {
+          "hash": "1648e96435c42055820fc3de72785082ed5eec71afebf24ce483824c7dbf6d9d",
+          "files": 11
+        },
+        "ccswitch": {
+          "hash": "1648e96435c42055820fc3de72785082ed5eec71afebf24ce483824c7dbf6d9d",
+          "files": 11
+        }
+      }
+    },
+    {
+      "name": "cli-creator",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0bce9f792f640a924faaf2f499df6e64d438bc21fc7f797f4a1e09cf8b402faa",
+          "files": 4
+        },
+        "claude": {
+          "hash": "0bce9f792f640a924faaf2f499df6e64d438bc21fc7f797f4a1e09cf8b402faa",
+          "files": 4
+        },
+        "ccswitch": {
+          "hash": "0bce9f792f640a924faaf2f499df6e64d438bc21fc7f797f4a1e09cf8b402faa",
+          "files": 4
+        }
+      }
+    },
+    {
+      "name": "cloudflare-deploy",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "183995b51a2e899370de1f8421dddaa797ff8eda7c0bc7b77601c74a3dbdb0f5",
+          "files": 312
+        },
+        "claude": {
+          "hash": "183995b51a2e899370de1f8421dddaa797ff8eda7c0bc7b77601c74a3dbdb0f5",
+          "files": 312
+        },
+        "ccswitch": {
+          "hash": "183995b51a2e899370de1f8421dddaa797ff8eda7c0bc7b77601c74a3dbdb0f5",
+          "files": 312
+        }
+      }
+    },
+    {
+      "name": "code-review",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "20e8f86f8fc93091ec45132c43fd6164dd37286e950bcdeaecfcb47e94646993",
+          "files": 5
+        },
+        "claude": {
+          "hash": "64bdfcb3ac0295508340b754ae45f55bf446f99d4f631a009c497c77059f77c7",
+          "files": 4
+        },
+        "ccswitch": {
+          "hash": "64bdfcb3ac0295508340b754ae45f55bf446f99d4f631a009c497c77059f77c7",
+          "files": 4
+        }
+      }
+    },
+    {
+      "name": "decision-clarity",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "4d81bcf952116de88bb6cb9ded13c86b8cac6643960eec9b319d1c2c1129e886",
+          "files": 9
+        },
+        "claude": {
+          "hash": "4d81bcf952116de88bb6cb9ded13c86b8cac6643960eec9b319d1c2c1129e886",
+          "files": 9
+        },
+        "ccswitch": {
+          "hash": "4d81bcf952116de88bb6cb9ded13c86b8cac6643960eec9b319d1c2c1129e886",
+          "files": 9
+        }
+      }
+    },
+    {
+      "name": "deep-reflect",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "2f81962e1c1313c8b949fe65cb0e9b2259d9b9c8f2583590c6a9b9b8245e8fa3",
+          "files": 1
+        },
+        "claude": {
+          "hash": "13de91999fddd7ddebb38b1056b7d0c19250318bec837090efc408e25bd98620",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "13de91999fddd7ddebb38b1056b7d0c19250318bec837090efc408e25bd98620",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "define-goal",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0718219ded86bd2c462b6e279b610770fca2509457a65a487bb1fe5c763e33de",
+          "files": 3
+        },
+        "claude": {
+          "hash": "0718219ded86bd2c462b6e279b610770fca2509457a65a487bb1fe5c763e33de",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "0718219ded86bd2c462b6e279b610770fca2509457a65a487bb1fe5c763e33de",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "defuddle",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "313d68caf8c3b00be085771254d984d45aed69471531cfe22d0ee47155fb600d",
+          "files": 1
+        },
+        "claude": {
+          "hash": "313d68caf8c3b00be085771254d984d45aed69471531cfe22d0ee47155fb600d",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "313d68caf8c3b00be085771254d984d45aed69471531cfe22d0ee47155fb600d",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "design-and-plan",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "c3b345f8418d8ef849637774e2af1076d428e5ac549b6109dd8d1b8888ff02dc",
+          "files": 9
+        },
+        "claude": {
+          "hash": "c3b345f8418d8ef849637774e2af1076d428e5ac549b6109dd8d1b8888ff02dc",
+          "files": 9
+        },
+        "ccswitch": {
+          "hash": "c3b345f8418d8ef849637774e2af1076d428e5ac549b6109dd8d1b8888ff02dc",
+          "files": 9
+        }
+      }
+    },
+    {
+      "name": "dev-expert__skillhub",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "50a4ac682726c9a676d834f31b4857c1ead6764e2de022ddaccc82ed3985231a",
+          "files": 87
+        },
+        "claude": {
+          "hash": "50a4ac682726c9a676d834f31b4857c1ead6764e2de022ddaccc82ed3985231a",
+          "files": 87
+        }
+      }
+    },
+    {
+      "name": "dingtalk-unified",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "9a5020c84ab0ea9ff22b03bb8fac35b430690dbad83ee3c66ec7d3f9503bab50",
+          "files": 41
+        },
+        "claude": {
+          "hash": "9a5020c84ab0ea9ff22b03bb8fac35b430690dbad83ee3c66ec7d3f9503bab50",
+          "files": 41
+        }
+      }
+    },
+    {
+      "name": "dispatching-parallel-agents",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "9f91491fb5859ef9bc43cdca243c86fff13f24926e60ee4e2500a83f93d017de",
+          "files": 1
+        },
+        "claude": {
+          "hash": "9f91491fb5859ef9bc43cdca243c86fff13f24926e60ee4e2500a83f93d017de",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "9f91491fb5859ef9bc43cdca243c86fff13f24926e60ee4e2500a83f93d017de",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "distilly",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "12667ade9f7b864eb1d7f0a57a567b6a8ed1ab066146d17309d3410b0621c88b",
+          "files": 142
+        },
+        "claude": {
+          "hash": "12667ade9f7b864eb1d7f0a57a567b6a8ed1ab066146d17309d3410b0621c88b",
+          "files": 142
+        },
+        "dsh": {
+          "hash": "12667ade9f7b864eb1d7f0a57a567b6a8ed1ab066146d17309d3410b0621c88b",
+          "files": 142
+        }
+      }
+    },
+    {
+      "name": "docx",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "5da708cb6dd070717e32ee857da4c22ff09c5f65a48f1430c4a1cda920c9a731",
+          "files": 69
+        },
+        "claude": {
+          "hash": "8a4179fdd40d5634049a35bd6d76a838472a54a0637da1f75b20ea3bd3e14aab",
+          "files": 69
+        },
+        "ccswitch": {
+          "hash": "8a4179fdd40d5634049a35bd6d76a838472a54a0637da1f75b20ea3bd3e14aab",
+          "files": 69
+        }
+      }
+    },
+    {
+      "name": "drawio",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "3584ec165e1d8c6c046703413d8ac264f9947de13ed2df34f0e07fca34f22a81",
+          "files": 1
+        },
+        "claude": {
+          "hash": "192e240adda1e11a5844b44c021836c699b72b5fba52837ee19f1a1e8d6641a4",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "192e240adda1e11a5844b44c021836c699b72b5fba52837ee19f1a1e8d6641a4",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "dsh-genui",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "ad7b126f762ccb4be94f970118eb32d338521eaa76604a55a458853ab0a0cc3a",
+          "files": 1
+        },
+        "claude": {
+          "hash": "ad7b126f762ccb4be94f970118eb32d338521eaa76604a55a458853ab0a0cc3a",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "dsh-plugin-install",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "bfc739d55c5956fcda1e56306c14a7d5e4fe861a3e8b6d3d46406a0211cf8e12",
+          "files": 1
+        },
+        "claude": {
+          "hash": "bfc739d55c5956fcda1e56306c14a7d5e4fe861a3e8b6d3d46406a0211cf8e12",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "bfc739d55c5956fcda1e56306c14a7d5e4fe861a3e8b6d3d46406a0211cf8e12",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "experience-capture",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "1a9f8cbcce7bf5d5f8a459bfcd026ea76c8552bd8aa5eed7e2e73b79eea2b338",
+          "files": 3
+        },
+        "claude": {
+          "hash": "0453072c90950f4563a5807cda1cefa13cfc4ce4c65e5c5b0aee23095f891074",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "0453072c90950f4563a5807cda1cefa13cfc4ce4c65e5c5b0aee23095f891074",
+          "files": 3
+        },
+        "dsh": {
+          "hash": "0453072c90950f4563a5807cda1cefa13cfc4ce4c65e5c5b0aee23095f891074",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "experience-retrieve",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "f1bb23832fda9a1c0eb80fa08478eae47929b4d58ff75205bab5cefb89720979",
+          "files": 1
+        },
+        "claude": {
+          "hash": "c16ac4386b1d9c704a211688980e3056422e9a6cc11aadf7deb21c61d12f8b8e",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "c16ac4386b1d9c704a211688980e3056422e9a6cc11aadf7deb21c61d12f8b8e",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "c16ac4386b1d9c704a211688980e3056422e9a6cc11aadf7deb21c61d12f8b8e",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "filing-bug-reports",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "54b3b535914570a472e5574481027c5aca3956d058597c7df8387c3e815e0a5c",
+          "files": 3
+        },
+        "claude": {
+          "hash": "54b3b535914570a472e5574481027c5aca3956d058597c7df8387c3e815e0a5c",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "54b3b535914570a472e5574481027c5aca3956d058597c7df8387c3e815e0a5c",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "find-skills",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "d37879a9764e75ee60683d2e729a842584cc33a5ee33d4c9e96ae6a64fb3eb70",
+          "files": 1
+        },
+        "claude": {
+          "hash": "d37879a9764e75ee60683d2e729a842584cc33a5ee33d4c9e96ae6a64fb3eb70",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "d37879a9764e75ee60683d2e729a842584cc33a5ee33d4c9e96ae6a64fb3eb70",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "finishing-a-development-branch",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "17c828c0aeffb8bcc0d3701fe4f3dcd55f8ee327e219ca00c3fc2b8604e5f4c2",
+          "files": 1
+        },
+        "claude": {
+          "hash": "518be8e8da3d65ad9433f126525ff4d6a3ffe4e267f8366cf110dd481155a000",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "aff8a89d7c4f4ee8403a24941c247762491b69ba42e149cf37bb0f1e96e8f1da",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "generate-requirement-drafts",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "4a905c8df0a0ac5f27d11459e476ea303962d6e9114562d87061c0503d5cdf55",
+          "files": 6
+        },
+        "claude": {
+          "hash": "4a905c8df0a0ac5f27d11459e476ea303962d6e9114562d87061c0503d5cdf55",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "4a905c8df0a0ac5f27d11459e476ea303962d6e9114562d87061c0503d5cdf55",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "gh-address-comments",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "97a3fa3d52957e5c43e12a20c04cbfdb6a6f99318d0264e26e05e8fc02946156",
+          "files": 6
+        },
+        "claude": {
+          "hash": "97a3fa3d52957e5c43e12a20c04cbfdb6a6f99318d0264e26e05e8fc02946156",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "97a3fa3d52957e5c43e12a20c04cbfdb6a6f99318d0264e26e05e8fc02946156",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "gh-fix-ci",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "3d9081c3fa4e9d774be923233841c58e30d7480a746c32513b339b75ec36e5ec",
+          "files": 6
+        },
+        "claude": {
+          "hash": "3d9081c3fa4e9d774be923233841c58e30d7480a746c32513b339b75ec36e5ec",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "3d9081c3fa4e9d774be923233841c58e30d7480a746c32513b339b75ec36e5ec",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "github-ip-finder",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "fa0e48e931e14d00d4c0876d921b9363b90c98905a543d95153cf1341ed5bfa9",
+          "files": 1
+        },
+        "claude": {
+          "hash": "fa0e48e931e14d00d4c0876d921b9363b90c98905a543d95153cf1341ed5bfa9",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "fa0e48e931e14d00d4c0876d921b9363b90c98905a543d95153cf1341ed5bfa9",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "hv-analysis",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "1d6454d0b020a7cfa64537593fbc099384a2f642297ca85d97d40ba67abf9704",
+          "files": 3
+        },
+        "claude": {
+          "hash": "89abf670d6b1be899d677b4ce4070eb65e6505099b4252f9bca6a2886ca1fd5a",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "89abf670d6b1be899d677b4ce4070eb65e6505099b4252f9bca6a2886ca1fd5a",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "ima-skills",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "ff395b09c119a43a308e4e1bf92d33ea5dc4918f91f89de899258e8eb27ddf9d",
+          "files": 5
+        },
+        "claude": {
+          "hash": "ff395b09c119a43a308e4e1bf92d33ea5dc4918f91f89de899258e8eb27ddf9d",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "interrogative-learning",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "044debaaff191888a6a8bfb9b5ef6ec4789d1a6342a7014f474aaaba9fd01db1",
+          "files": 3
+        },
+        "claude": {
+          "hash": "044debaaff191888a6a8bfb9b5ef6ec4789d1a6342a7014f474aaaba9fd01db1",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "044debaaff191888a6a8bfb9b5ef6ec4789d1a6342a7014f474aaaba9fd01db1",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "json-canvas",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "0079dfe140323d09cb5739031bc2af819e081b540e4b98cb3556b837d034a6fb",
+          "files": 2
+        },
+        "claude": {
+          "hash": "af39d8435231803fdc6d32b3fd2fb6f176590e8faeeeeb5b271e25e329961e04",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "0079dfe140323d09cb5739031bc2af819e081b540e4b98cb3556b837d034a6fb",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "jupyter-notebook",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "af30bb99fead9e9d69960e28b5457903bd84e628b05d74ad6ec5ef2048f23205",
+          "files": 12
+        },
+        "claude": {
+          "hash": "af30bb99fead9e9d69960e28b5457903bd84e628b05d74ad6ec5ef2048f23205",
+          "files": 12
+        },
+        "ccswitch": {
+          "hash": "af30bb99fead9e9d69960e28b5457903bd84e628b05d74ad6ec5ef2048f23205",
+          "files": 12
+        }
+      }
+    },
+    {
+      "name": "karpathy-guidelines",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0ded8d80da41c0bb54672d2657a03a10b25ab25a64f1ea93f97bd2f8aafe0126",
+          "files": 1
+        },
+        "claude": {
+          "hash": "0ded8d80da41c0bb54672d2657a03a10b25ab25a64f1ea93f97bd2f8aafe0126",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "0ded8d80da41c0bb54672d2657a03a10b25ab25a64f1ea93f97bd2f8aafe0126",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "khazix-writer",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "fe963428d704af44011dcc544a00e3d85ee8b1961e7448ff392232eff7a26411",
+          "files": 3
+        },
+        "claude": {
+          "hash": "7946710e6059bc27470bebc282787ad6d64904739fd6d09ba57a5cd179c2688a",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "7946710e6059bc27470bebc282787ad6d64904739fd6d09ba57a5cd179c2688a",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "knap",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "607402bc37ae5d6b9eb3d1774f681eb626a8e30e167b38c4b797bc4693c27223",
+          "files": 1
+        },
+        "claude": {
+          "hash": "607402bc37ae5d6b9eb3d1774f681eb626a8e30e167b38c4b797bc4693c27223",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "607402bc37ae5d6b9eb3d1774f681eb626a8e30e167b38c4b797bc4693c27223",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "607402bc37ae5d6b9eb3d1774f681eb626a8e30e167b38c4b797bc4693c27223",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "linear",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "1b4663ec9066c18415b7a1beb8c86d43bd0b39849323f5b6cf940c9ef0ab6349",
+          "files": 5
+        },
+        "claude": {
+          "hash": "1b4663ec9066c18415b7a1beb8c86d43bd0b39849323f5b6cf940c9ef0ab6349",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "1b4663ec9066c18415b7a1beb8c86d43bd0b39849323f5b6cf940c9ef0ab6349",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "markitdown-skill",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "cfea6122bc24cfa4d9c0f2f771f5dd9a40871295a605c51d8d195b9e285b3fd7",
+          "files": 6
+        },
+        "claude": {
+          "hash": "cfea6122bc24cfa4d9c0f2f771f5dd9a40871295a605c51d8d195b9e285b3fd7",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "math-auto-max",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "d54923f6857e9f933752d842e71f199b24b97b21e013ffd3881e920bdc0a4447",
+          "files": 278
+        },
+        "claude": {
+          "hash": "d54923f6857e9f933752d842e71f199b24b97b21e013ffd3881e920bdc0a4447",
+          "files": 278
+        },
+        "dsh": {
+          "hash": "d54923f6857e9f933752d842e71f199b24b97b21e013ffd3881e920bdc0a4447",
+          "files": 278
+        }
+      }
+    },
+    {
+      "name": "math-modeling-algorithms",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "4a427216e8a1a2eebca33608f46df282ce1f40c3e40535910a0c67646a07a0c7",
+          "files": 1
+        },
+        "claude": {
+          "hash": "d6038f55e93b08c706a4dd48fa31b971c3af09952c6936c297da1c4e42160fd3",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "4a427216e8a1a2eebca33608f46df282ce1f40c3e40535910a0c67646a07a0c7",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "math-modeling-code-library",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ef25ac8a8981c5c798d74f2df16fb1e05c591ad628137a99a0efa7f370940325",
+          "files": 905
+        },
+        "claude": {
+          "hash": "7f98d1ad4a3150db414570a13163da1eb4ad49f8b0df1de777032c9914087585",
+          "files": 998
+        },
+        "ccswitch": {
+          "hash": "7f98d1ad4a3150db414570a13163da1eb4ad49f8b0df1de777032c9914087585",
+          "files": 998
+        }
+      }
+    },
+    {
+      "name": "math-modeling-figures",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "8745326016df73b3a186faa0642c5db4a81f5088f9b64af8520f88d5118fbe5b",
+          "files": 27
+        },
+        "claude": {
+          "hash": "303d1308ded822e5825828551150fc052e86da79800e6e3b4f7dbf431e12c812",
+          "files": 27
+        },
+        "ccswitch": {
+          "hash": "303d1308ded822e5825828551150fc052e86da79800e6e3b4f7dbf431e12c812",
+          "files": 27
+        }
+      }
+    },
+    {
+      "name": "math-modeling-prompt-templates",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "4216efbe79718649c45e970fce97f97dc511abfb9a2333b3fe020ad6cc1c8073",
+          "files": 19
+        },
+        "claude": {
+          "hash": "4216efbe79718649c45e970fce97f97dc511abfb9a2333b3fe020ad6cc1c8073",
+          "files": 19
+        },
+        "ccswitch": {
+          "hash": "4216efbe79718649c45e970fce97f97dc511abfb9a2333b3fe020ad6cc1c8073",
+          "files": 19
+        }
+      }
+    },
+    {
+      "name": "math-modeling-prompts",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "22e73332b0b9b0f938d13f2120a45514ddb27cb9026f758d4c731a2d3c7617a6",
+          "files": 1
+        },
+        "claude": {
+          "hash": "22e73332b0b9b0f938d13f2120a45514ddb27cb9026f758d4c731a2d3c7617a6",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "22e73332b0b9b0f938d13f2120a45514ddb27cb9026f758d4c731a2d3c7617a6",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "math-modeling-thinking",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "5fd46518a8a54c0c1b18e26098a991114392fe0393a014485b493064613aed1a",
+          "files": 1
+        },
+        "claude": {
+          "hash": "5fd46518a8a54c0c1b18e26098a991114392fe0393a014485b493064613aed1a",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "5fd46518a8a54c0c1b18e26098a991114392fe0393a014485b493064613aed1a",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "5fd46518a8a54c0c1b18e26098a991114392fe0393a014485b493064613aed1a",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "matlab-create-live-script",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "01522a3576a35600d488daf1c45863a1880b9af320710d29cc743543c94d1412",
+          "files": 2
+        },
+        "claude": {
+          "hash": "01522a3576a35600d488daf1c45863a1880b9af320710d29cc743543c94d1412",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "01522a3576a35600d488daf1c45863a1880b9af320710d29cc743543c94d1412",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "matlab-debugging",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "34e28b00cb66f5c1e6e6aa7de20294830746d9ad973a559c19dab1811dfc1c04",
+          "files": 6
+        },
+        "claude": {
+          "hash": "34e28b00cb66f5c1e6e6aa7de20294830746d9ad973a559c19dab1811dfc1c04",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "34e28b00cb66f5c1e6e6aa7de20294830746d9ad973a559c19dab1811dfc1c04",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "matlab-install-products",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "c283a1d38de2c4715d321cfcb766a81e90f0f069387c29ff500e93b050c3e653",
+          "files": 4
+        },
+        "claude": {
+          "hash": "c283a1d38de2c4715d321cfcb766a81e90f0f069387c29ff500e93b050c3e653",
+          "files": 4
+        },
+        "ccswitch": {
+          "hash": "c283a1d38de2c4715d321cfcb766a81e90f0f069387c29ff500e93b050c3e653",
+          "files": 4
+        }
+      }
+    },
+    {
+      "name": "matlab-list-products",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "71f6b19cb331fb3f8eafa1a8b1b0f8e491fe9249a52fef309b709009bdf6fe80",
+          "files": 3
+        },
+        "claude": {
+          "hash": "71f6b19cb331fb3f8eafa1a8b1b0f8e491fe9249a52fef309b709009bdf6fe80",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "71f6b19cb331fb3f8eafa1a8b1b0f8e491fe9249a52fef309b709009bdf6fe80",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "matlab-mcp-server",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "7c64468c0641176bc1d9d882ae7b17fa054a937e08e8cf31cec4ed4d2a5a5560",
+          "files": 1965
+        },
+        "claude": {
+          "hash": "7c64468c0641176bc1d9d882ae7b17fa054a937e08e8cf31cec4ed4d2a5a5560",
+          "files": 1965
+        }
+      }
+    },
+    {
+      "name": "matlab-review-code",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "cb9ce9331c5f35afa116f2cc4b18fac5ebf591b6b777ba836637d769252081de",
+          "files": 2
+        },
+        "claude": {
+          "hash": "cb9ce9331c5f35afa116f2cc4b18fac5ebf591b6b777ba836637d769252081de",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "cb9ce9331c5f35afa116f2cc4b18fac5ebf591b6b777ba836637d769252081de",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "matlab-testing",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "5ab164cdfbe6ef3cb58a7cfb72770a6f84e7588fdf28e61bbb7868354f8e4e35",
+          "files": 9
+        },
+        "claude": {
+          "hash": "5ab164cdfbe6ef3cb58a7cfb72770a6f84e7588fdf28e61bbb7868354f8e4e35",
+          "files": 9
+        },
+        "ccswitch": {
+          "hash": "5ab164cdfbe6ef3cb58a7cfb72770a6f84e7588fdf28e61bbb7868354f8e4e35",
+          "files": 9
+        }
+      }
+    },
+    {
+      "name": "migrate-to-codex",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "bdf2029708b8983b8fae28a10c053f0fc11bd65ff60e8f80f2ac02ff591e9fa9",
+          "files": 19
+        },
+        "claude": {
+          "hash": "bdf2029708b8983b8fae28a10c053f0fc11bd65ff60e8f80f2ac02ff591e9fa9",
+          "files": 19
+        },
+        "ccswitch": {
+          "hash": "bdf2029708b8983b8fae28a10c053f0fc11bd65ff60e8f80f2ac02ff591e9fa9",
+          "files": 19
+        }
+      }
+    },
+    {
+      "name": "minimax-docx",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "4c07f31f72fa06c22c7b84b25484f9765b861b7ed26e68cd5192e747352bb5d1",
+          "files": 77
+        },
+        "claude": {
+          "hash": "4c07f31f72fa06c22c7b84b25484f9765b861b7ed26e68cd5192e747352bb5d1",
+          "files": 77
+        }
+      }
+    },
+    {
+      "name": "modlens",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "125d3e502c05b39cd89c1863f0365e661351c8ebf86ffd2df8698303fa220734",
+          "files": 8
+        },
+        "claude": {
+          "hash": "125d3e502c05b39cd89c1863f0365e661351c8ebf86ffd2df8698303fa220734",
+          "files": 8
+        },
+        "dsh": {
+          "hash": "125d3e502c05b39cd89c1863f0365e661351c8ebf86ffd2df8698303fa220734",
+          "files": 8
+        }
+      }
+    },
+    {
+      "name": "morph-ppt",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "41dd67fb35663eee45d2d89bd7cf913f582dae86339c02ef955b419c971e31d3",
+          "files": 111
+        },
+        "claude": {
+          "hash": "41dd67fb35663eee45d2d89bd7cf913f582dae86339c02ef955b419c971e31d3",
+          "files": 111
+        },
+        "ccswitch": {
+          "hash": "d60622c40715e7f8c9b8076e1382fe50ed94bb24e4e3ab54f76087b1161fdec2",
+          "files": 111
+        }
+      }
+    },
+    {
+      "name": "morph-ppt-3d",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "a3e3001ba1466d93643974b76afa12321bd22157d90ce2eb32905b970638f44a",
+          "files": 1
+        },
+        "claude": {
+          "hash": "a3e3001ba1466d93643974b76afa12321bd22157d90ce2eb32905b970638f44a",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "f34efe93ef55fb3b6dbd977fa7e301071682a3c19fadecdad52f2cd669532e88",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "nature-downloader",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "bf1d7ee16b75c497e3e46866204ea8c12eb7718da932d3d9bd66ea4a54018c5e",
+          "files": 71
+        },
+        "claude": {
+          "hash": "3885ade13fd13e72ed998b573638ba0d6466d0084e07739543ed6a1af5cf39ab",
+          "files": 71
+        },
+        "ccswitch": {
+          "hash": "3885ade13fd13e72ed998b573638ba0d6466d0084e07739543ed6a1af5cf39ab",
+          "files": 71
+        },
+        "dsh": {
+          "hash": "3885ade13fd13e72ed998b573638ba0d6466d0084e07739543ed6a1af5cf39ab",
+          "files": 71
+        }
+      }
+    },
+    {
+      "name": "nature-image2ppt",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "364e1b5541b74bfa3cb1ab6a3c3a94c6490ecb571e53862a0feb811247d25b62",
+          "files": 91
+        },
+        "claude": {
+          "hash": "364e1b5541b74bfa3cb1ab6a3c3a94c6490ecb571e53862a0feb811247d25b62",
+          "files": 91
+        },
+        "ccswitch": {
+          "hash": "364e1b5541b74bfa3cb1ab6a3c3a94c6490ecb571e53862a0feb811247d25b62",
+          "files": 91
+        },
+        "dsh": {
+          "hash": "364e1b5541b74bfa3cb1ab6a3c3a94c6490ecb571e53862a0feb811247d25b62",
+          "files": 91
+        }
+      }
+    },
+    {
+      "name": "nature-literature-pipeline",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "417ec9c8214c7f0ca09ed05f03f95c308931cf7dd74846f2c58a046d7656e8fa",
+          "files": 12
+        },
+        "claude": {
+          "hash": "417ec9c8214c7f0ca09ed05f03f95c308931cf7dd74846f2c58a046d7656e8fa",
+          "files": 12
+        },
+        "ccswitch": {
+          "hash": "417ec9c8214c7f0ca09ed05f03f95c308931cf7dd74846f2c58a046d7656e8fa",
+          "files": 12
+        },
+        "dsh": {
+          "hash": "417ec9c8214c7f0ca09ed05f03f95c308931cf7dd74846f2c58a046d7656e8fa",
+          "files": 12
+        }
+      }
+    },
+    {
+      "name": "nature-paper-card",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "30763b5c7b78283e5956c3ac11ca9b2d83e2ddadfd678c128ffeee45978012a5",
+          "files": 22
+        },
+        "claude": {
+          "hash": "30763b5c7b78283e5956c3ac11ca9b2d83e2ddadfd678c128ffeee45978012a5",
+          "files": 22
+        },
+        "ccswitch": {
+          "hash": "30763b5c7b78283e5956c3ac11ca9b2d83e2ddadfd678c128ffeee45978012a5",
+          "files": 22
+        },
+        "dsh": {
+          "hash": "30763b5c7b78283e5956c3ac11ca9b2d83e2ddadfd678c128ffeee45978012a5",
+          "files": 22
+        }
+      }
+    },
+    {
+      "name": "nature-paper-trans",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "ecb298bf777112eaf6455ca357a6dd66e2adb5d7114ecda6d69bc20af6f925fb",
+          "files": 13
+        },
+        "claude": {
+          "hash": "ecb298bf777112eaf6455ca357a6dd66e2adb5d7114ecda6d69bc20af6f925fb",
+          "files": 13
+        },
+        "ccswitch": {
+          "hash": "ecb298bf777112eaf6455ca357a6dd66e2adb5d7114ecda6d69bc20af6f925fb",
+          "files": 13
+        },
+        "dsh": {
+          "hash": "ecb298bf777112eaf6455ca357a6dd66e2adb5d7114ecda6d69bc20af6f925fb",
+          "files": 13
+        }
+      }
+    },
+    {
+      "name": "nature-paper-xray",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "75711bc188dfe3ba1d16639bd62911c6a4d978681fc073d2365f0b8f0dde5dc4",
+          "files": 7
+        },
+        "claude": {
+          "hash": "75711bc188dfe3ba1d16639bd62911c6a4d978681fc073d2365f0b8f0dde5dc4",
+          "files": 7
+        },
+        "ccswitch": {
+          "hash": "75711bc188dfe3ba1d16639bd62911c6a4d978681fc073d2365f0b8f0dde5dc4",
+          "files": 7
+        },
+        "dsh": {
+          "hash": "75711bc188dfe3ba1d16639bd62911c6a4d978681fc073d2365f0b8f0dde5dc4",
+          "files": 7
+        }
+      }
+    },
+    {
+      "name": "nature-paper2word",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "135bf0dc139b55e779cb90701c05ea5f625d960277a678eaf93575894fd6579f",
+          "files": 10
+        },
+        "claude": {
+          "hash": "135bf0dc139b55e779cb90701c05ea5f625d960277a678eaf93575894fd6579f",
+          "files": 10
+        },
+        "ccswitch": {
+          "hash": "135bf0dc139b55e779cb90701c05ea5f625d960277a678eaf93575894fd6579f",
+          "files": 10
+        },
+        "dsh": {
+          "hash": "135bf0dc139b55e779cb90701c05ea5f625d960277a678eaf93575894fd6579f",
+          "files": 10
+        }
+      }
+    },
+    {
+      "name": "nature-proposal-writer",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "2a43e1f180afda722edef35c3ba9e39b743e6a31e399494840c3f95f30632a8c",
+          "files": 36
+        },
+        "claude": {
+          "hash": "2a43e1f180afda722edef35c3ba9e39b743e6a31e399494840c3f95f30632a8c",
+          "files": 36
+        },
+        "ccswitch": {
+          "hash": "2a43e1f180afda722edef35c3ba9e39b743e6a31e399494840c3f95f30632a8c",
+          "files": 36
+        },
+        "dsh": {
+          "hash": "2a43e1f180afda722edef35c3ba9e39b743e6a31e399494840c3f95f30632a8c",
+          "files": 36
+        }
+      }
+    },
+    {
+      "name": "nature-ref-verifier",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0ed7d3c736ef8f00e54c7d15ff56e13811e78b73b5345cb7ef7acc08970b6f38",
+          "files": 6
+        },
+        "claude": {
+          "hash": "0ed7d3c736ef8f00e54c7d15ff56e13811e78b73b5345cb7ef7acc08970b6f38",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "0ed7d3c736ef8f00e54c7d15ff56e13811e78b73b5345cb7ef7acc08970b6f38",
+          "files": 6
+        },
+        "dsh": {
+          "hash": "0ed7d3c736ef8f00e54c7d15ff56e13811e78b73b5345cb7ef7acc08970b6f38",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "nature-shared",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "90c388b4781bee18040a94f437db6a438bb8023b0c63b090eba6a846ab33bccf",
+          "files": 21
+        },
+        "claude": {
+          "hash": "90c388b4781bee18040a94f437db6a438bb8023b0c63b090eba6a846ab33bccf",
+          "files": 21
+        },
+        "ccswitch": {
+          "hash": "90c388b4781bee18040a94f437db6a438bb8023b0c63b090eba6a846ab33bccf",
+          "files": 21
+        },
+        "dsh": {
+          "hash": "90c388b4781bee18040a94f437db6a438bb8023b0c63b090eba6a846ab33bccf",
+          "files": 21
+        }
+      }
+    },
+    {
+      "name": "nature-skills-nature-polishing",
+      "status": "single",
+      "entries": {}
+    },
+    {
+      "name": "nature-skills-nature-writing",
+      "status": "single",
+      "entries": {}
+    },
+    {
+      "name": "nature-statistics",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "7e2887ecf76142ca346cfadc83cb83c6beedd4be9f6666f3527a61f41ce7a642",
+          "files": 11
+        },
+        "claude": {
+          "hash": "7e2887ecf76142ca346cfadc83cb83c6beedd4be9f6666f3527a61f41ce7a642",
+          "files": 11
+        },
+        "ccswitch": {
+          "hash": "7e2887ecf76142ca346cfadc83cb83c6beedd4be9f6666f3527a61f41ce7a642",
+          "files": 11
+        },
+        "dsh": {
+          "hash": "7e2887ecf76142ca346cfadc83cb83c6beedd4be9f6666f3527a61f41ce7a642",
+          "files": 11
+        }
+      }
+    },
+    {
+      "name": "neat-freak",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "13ed097a6efabdf5114a7f2ee713e3efc989e39c6f847b1f326e44b9378c7f92",
+          "files": 3
+        },
+        "claude": {
+          "hash": "8dc5b6681f2f93c8108b48f42c38d4384b42a00f015aea8402ec9441dd89fbed",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "8dc5b6681f2f93c8108b48f42c38d4384b42a00f015aea8402ec9441dd89fbed",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "netlify-deploy",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "7f1424b9248a4b97c0ce34babf518ac076f3207616dabe20cb76154911559ba9",
+          "files": 8
+        },
+        "claude": {
+          "hash": "7f1424b9248a4b97c0ce34babf518ac076f3207616dabe20cb76154911559ba9",
+          "files": 8
+        },
+        "ccswitch": {
+          "hash": "7f1424b9248a4b97c0ce34babf518ac076f3207616dabe20cb76154911559ba9",
+          "files": 8
+        }
+      }
+    },
+    {
+      "name": "nocobase",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0f1ee20f8139aa3cb2abebd645206c1a0a9c0defe290aa4ec6c4b3cead0a4fdc",
+          "files": 1
+        },
+        "claude": {
+          "hash": "0f1ee20f8139aa3cb2abebd645206c1a0a9c0defe290aa4ec6c4b3cead0a4fdc",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "0f1ee20f8139aa3cb2abebd645206c1a0a9c0defe290aa4ec6c4b3cead0a4fdc",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "notion-knowledge-capture",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "c6177bb74d36c44dd184200e67b84bac25f5f1a33fea46864ef83249b92e54a7",
+          "files": 18
+        },
+        "claude": {
+          "hash": "c6177bb74d36c44dd184200e67b84bac25f5f1a33fea46864ef83249b92e54a7",
+          "files": 18
+        },
+        "ccswitch": {
+          "hash": "c6177bb74d36c44dd184200e67b84bac25f5f1a33fea46864ef83249b92e54a7",
+          "files": 18
+        }
+      }
+    },
+    {
+      "name": "notion-meeting-intelligence",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "7188aef7910995beadbbcc38de0a1dd026bab99e9de2e68408a70ef5e0c65204",
+          "files": 19
+        },
+        "claude": {
+          "hash": "7188aef7910995beadbbcc38de0a1dd026bab99e9de2e68408a70ef5e0c65204",
+          "files": 19
+        },
+        "ccswitch": {
+          "hash": "7188aef7910995beadbbcc38de0a1dd026bab99e9de2e68408a70ef5e0c65204",
+          "files": 19
+        }
+      }
+    },
+    {
+      "name": "notion-research-documentation",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "973413f344ccea9a87ae668f33a2703fff432a5311d46618b628ba768cc99da8",
+          "files": 23
+        },
+        "claude": {
+          "hash": "973413f344ccea9a87ae668f33a2703fff432a5311d46618b628ba768cc99da8",
+          "files": 23
+        },
+        "ccswitch": {
+          "hash": "973413f344ccea9a87ae668f33a2703fff432a5311d46618b628ba768cc99da8",
+          "files": 23
+        }
+      }
+    },
+    {
+      "name": "notion-spec-to-implementation",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "4af5e61501e60063e2cdda4bdc1e463b203407f28a4537388049ee4be780ae72",
+          "files": 19
+        },
+        "claude": {
+          "hash": "4af5e61501e60063e2cdda4bdc1e463b203407f28a4537388049ee4be780ae72",
+          "files": 19
+        },
+        "ccswitch": {
+          "hash": "4af5e61501e60063e2cdda4bdc1e463b203407f28a4537388049ee4be780ae72",
+          "files": 19
+        }
+      }
+    },
+    {
+      "name": "obsidian",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "c43249aaae0536f93390b9019889a6f898d0ea216a2efa0aa813a21881138987",
+          "files": 3
+        },
+        "claude": {
+          "hash": "c43249aaae0536f93390b9019889a6f898d0ea216a2efa0aa813a21881138987",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "obsidian-bases",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "7d530099ccdfc2e84a7995591abc46915d7cbb8b48645cb4ce32ca5e96055448",
+          "files": 2
+        },
+        "claude": {
+          "hash": "9eae46783d1e580806ee804550a748c3cd07032e6cddb013f58ce3d227610af4",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "7d530099ccdfc2e84a7995591abc46915d7cbb8b48645cb4ce32ca5e96055448",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "obsidian-cli",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "1b0cc284418ffbf4c3dea1b850c31eba08b662c68a3747c485ac97cd2d3cc4bd",
+          "files": 1
+        },
+        "claude": {
+          "hash": "a3652604fe96963fa107938df2e45e9e0cf33e65ab488e45a558083311ca272c",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "1b0cc284418ffbf4c3dea1b850c31eba08b662c68a3747c485ac97cd2d3cc4bd",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "obsidian-headless",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "6de94ac7754a7fe92cfa04cb78ec8c184d28275de092c84b177121249a0c022e",
+          "files": 1
+        },
+        "claude": {
+          "hash": "6de94ac7754a7fe92cfa04cb78ec8c184d28275de092c84b177121249a0c022e",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "6de94ac7754a7fe92cfa04cb78ec8c184d28275de092c84b177121249a0c022e",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "6de94ac7754a7fe92cfa04cb78ec8c184d28275de092c84b177121249a0c022e",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "obsidian-markdown",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "b2651037df4007aedb13eded0bb301fa039beacc0b2e9cdeea1b26801315ddea",
+          "files": 4
+        },
+        "claude": {
+          "hash": "b0122af3a68a08f824c1d04a33e2b114440974d0bfcc89a302974b769f284c7e",
+          "files": 4
+        },
+        "ccswitch": {
+          "hash": "b2651037df4007aedb13eded0bb301fa039beacc0b2e9cdeea1b26801315ddea",
+          "files": 4
+        }
+      }
+    },
+    {
+      "name": "officecli",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "87c983daece49ecbc4778ca558506c2b941023b63d2e8183dd62f52e15f7cd34",
+          "files": 1
+        },
+        "claude": {
+          "hash": "87c983daece49ecbc4778ca558506c2b941023b63d2e8183dd62f52e15f7cd34",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "87c983daece49ecbc4778ca558506c2b941023b63d2e8183dd62f52e15f7cd34",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-academic-paper",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "756b38cf394c613daa8cf9d8e280dda019f31bb433c2edc12bb9f84e2fc1f288",
+          "files": 1
+        },
+        "claude": {
+          "hash": "756b38cf394c613daa8cf9d8e280dda019f31bb433c2edc12bb9f84e2fc1f288",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "b4eec68def7e88305fbff53aaa1690a451b10213303d1e61f7f55efc45a5375e",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-data-dashboard",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "897de682bf22d44242059520c25065341d888fd3a0baf3f44d524a5cd2b2606c",
+          "files": 1
+        },
+        "claude": {
+          "hash": "897de682bf22d44242059520c25065341d888fd3a0baf3f44d524a5cd2b2606c",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "87e1e0e04569c24567a278db433005fe6a11f6937d4d8fd8ee6c3a9d3a0b91bd",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-docx",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "f22ae2179c947b6c8aeea7d209f30332ef24c520ff943c0f0c630a127fac025b",
+          "files": 1
+        },
+        "claude": {
+          "hash": "f22ae2179c947b6c8aeea7d209f30332ef24c520ff943c0f0c630a127fac025b",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "1b4632b5a8d2be1b2182f40d5c1fcbc2350364998a828a751b6733555a60c07b",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-financial-model",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "a088c0c11368b232d38671aeb20852105a98c9d25f618d5df53cdd97f8538cd2",
+          "files": 1
+        },
+        "claude": {
+          "hash": "a088c0c11368b232d38671aeb20852105a98c9d25f618d5df53cdd97f8538cd2",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "3cbff4371bfd67782bb515ee28333adc4db8191cd8a01b46d9e0f2202d322b4a",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-pitch-deck",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "87279a0fe7815abae781099a7709ee3041ea5f05bc77230c5c602d514c822ff0",
+          "files": 1
+        },
+        "claude": {
+          "hash": "87279a0fe7815abae781099a7709ee3041ea5f05bc77230c5c602d514c822ff0",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "4867d3b363932bba7f3f28d734c0ecfa3f4c363da5a6f13b3a9de3f34cdcad80",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-pptx",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "6541a6f1d6852299444099374aded8a5ff7406fb4cfa593dd598521bb13a9672",
+          "files": 1
+        },
+        "claude": {
+          "hash": "6541a6f1d6852299444099374aded8a5ff7406fb4cfa593dd598521bb13a9672",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "731c1add92202a8def9a654b5d7f421c482882794d1aba0c779e792226891fd6",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-word-form",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "da89ff708fd8bf95e37f2d40547aebe90a28ea01e066dc16653daaa1ed0ed576",
+          "files": 1
+        },
+        "claude": {
+          "hash": "da89ff708fd8bf95e37f2d40547aebe90a28ea01e066dc16653daaa1ed0ed576",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "81ccac8d9b0284cd84b5fd6ec2d40ab23fb11f82e1034a4b0767c065673c19a0",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "officecli-xlsx",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "fc248888efd9890699b5f5681d986c5e76fe439cebbcbc5db9e403a1ee17389c",
+          "files": 1
+        },
+        "claude": {
+          "hash": "fc248888efd9890699b5f5681d986c5e76fe439cebbcbc5db9e403a1ee17389c",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "a2b22c43684c5618eec96a896155eefdf216180b146f7bef0b37de9e58a4b34a",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "openai-docs",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "359553898876b68f81b0bc28a9b15353bf33c9b89d746a8d4588c736596b3154",
+          "files": 10
+        },
+        "claude": {
+          "hash": "359553898876b68f81b0bc28a9b15353bf33c9b89d746a8d4588c736596b3154",
+          "files": 10
+        },
+        "ccswitch": {
+          "hash": "359553898876b68f81b0bc28a9b15353bf33c9b89d746a8d4588c736596b3154",
+          "files": 10
+        }
+      }
+    },
+    {
+      "name": "openviking",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "44e08308f4168a8ab43532535ba7a708838214c6607591d03df8b3d7af77af7b",
+          "files": 1
+        },
+        "claude": {
+          "hash": "44e08308f4168a8ab43532535ba7a708838214c6607591d03df8b3d7af77af7b",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "44e08308f4168a8ab43532535ba7a708838214c6607591d03df8b3d7af77af7b",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "paper-figure-mining",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0790c8b1bae5ecba1da550f18f824bd80dfb186298415e615da9f29124364059",
+          "files": 1
+        },
+        "claude": {
+          "hash": "0790c8b1bae5ecba1da550f18f824bd80dfb186298415e615da9f29124364059",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "0790c8b1bae5ecba1da550f18f824bd80dfb186298415e615da9f29124364059",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "paper-spine",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "522745acce22f9fb9383958aa7456a84fd47f93a9f30d5933a9479b96739ee91",
+          "files": 82
+        },
+        "claude": {
+          "hash": "d210f909fb1d8e25b481c95b01623e786cc35cd934c436fbe1c151436c6142dc",
+          "files": 82
+        },
+        "ccswitch": {
+          "hash": "d210f909fb1d8e25b481c95b01623e786cc35cd934c436fbe1c151436c6142dc",
+          "files": 82
+        }
+      }
+    },
+    {
+      "name": "pdf",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "ede11705fc7f1492873c22856ddee2af76a05111a1b4772a3d9d95c9f2a4d305",
+          "files": 3
+        },
+        "claude": {
+          "hash": "ede11705fc7f1492873c22856ddee2af76a05111a1b4772a3d9d95c9f2a4d305",
+          "files": 3
+        },
+        "ccswitch": {
+          "hash": "ede11705fc7f1492873c22856ddee2af76a05111a1b4772a3d9d95c9f2a4d305",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "pdf-image-text-extractor",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a3cba7f3277da36cd0df736240a66eb7e8157df08b269734f9d39ecccd9b9da4",
+          "files": 6
+        },
+        "claude": {
+          "hash": "a3cba7f3277da36cd0df736240a66eb7e8157df08b269734f9d39ecccd9b9da4",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "picgo-upload",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "9e4d9ee7d992bb30dfbc7e0405f34439b257f31bd16f4807148e8372bfc79409",
+          "files": 1
+        },
+        "claude": {
+          "hash": "9e4d9ee7d992bb30dfbc7e0405f34439b257f31bd16f4807148e8372bfc79409",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "9e4d9ee7d992bb30dfbc7e0405f34439b257f31bd16f4807148e8372bfc79409",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "plan-execute",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "de9fe75c2d19fb3a321eed2bce22a7222630d763f8d366a82c06e5fd65f7176b",
+          "files": 6
+        },
+        "claude": {
+          "hash": "de9fe75c2d19fb3a321eed2bce22a7222630d763f8d366a82c06e5fd65f7176b",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "de9fe75c2d19fb3a321eed2bce22a7222630d763f8d366a82c06e5fd65f7176b",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "playwright",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "93de4d013b6a41fa029b69870e2f2deb4245039f55e7ab50c13ff1fd47dd797c",
+          "files": 3189
+        },
+        "claude": {
+          "hash": "93de4d013b6a41fa029b69870e2f2deb4245039f55e7ab50c13ff1fd47dd797c",
+          "files": 3189
+        }
+      }
+    },
+    {
+      "name": "playwright-interactive",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "42febcbc82f6c70f324d13c4cfa7b8f65a96f31f134ecb45f8076fb3e76fd555",
+          "files": 6
+        },
+        "claude": {
+          "hash": "42febcbc82f6c70f324d13c4cfa7b8f65a96f31f134ecb45f8076fb3e76fd555",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "42febcbc82f6c70f324d13c4cfa7b8f65a96f31f134ecb45f8076fb3e76fd555",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "ponytail",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a21c27ffdb23438f1a5f459c6495a4cc5212857d7c12869daf21a2c29cce8384",
+          "files": 1
+        },
+        "claude": {
+          "hash": "a21c27ffdb23438f1a5f459c6495a4cc5212857d7c12869daf21a2c29cce8384",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "a21c27ffdb23438f1a5f459c6495a4cc5212857d7c12869daf21a2c29cce8384",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ponytail-audit",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "20d6784654baaf497de9bc9232142efdc75bc9d1b8b5ae96859f1e1997743d78",
+          "files": 1
+        },
+        "claude": {
+          "hash": "20d6784654baaf497de9bc9232142efdc75bc9d1b8b5ae96859f1e1997743d78",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "20d6784654baaf497de9bc9232142efdc75bc9d1b8b5ae96859f1e1997743d78",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ponytail-debt",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "82521be805f586a2a8653b9ab050fa23986c55d82fdb3d4656eef9687f347f2f",
+          "files": 1
+        },
+        "claude": {
+          "hash": "82521be805f586a2a8653b9ab050fa23986c55d82fdb3d4656eef9687f347f2f",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "82521be805f586a2a8653b9ab050fa23986c55d82fdb3d4656eef9687f347f2f",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ponytail-gain",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "b0a939d3d068722e3ac5550f302b4e672f511c5ea1890fe7fc958c5db007ec1e",
+          "files": 1
+        },
+        "claude": {
+          "hash": "b0a939d3d068722e3ac5550f302b4e672f511c5ea1890fe7fc958c5db007ec1e",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "b0a939d3d068722e3ac5550f302b4e672f511c5ea1890fe7fc958c5db007ec1e",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ponytail-help",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "365fb8187cad51fdd431eb49b2a37f3ec8cf44cf910632ecb677f8b9b7fec425",
+          "files": 1
+        },
+        "claude": {
+          "hash": "365fb8187cad51fdd431eb49b2a37f3ec8cf44cf910632ecb677f8b9b7fec425",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "365fb8187cad51fdd431eb49b2a37f3ec8cf44cf910632ecb677f8b9b7fec425",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ponytail-review",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "f0bf499b43ee0e35a628bb3db14cb46e76d8bcabe1d2ed3155c94ad16d814825",
+          "files": 1
+        },
+        "claude": {
+          "hash": "f0bf499b43ee0e35a628bb3db14cb46e76d8bcabe1d2ed3155c94ad16d814825",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "f0bf499b43ee0e35a628bb3db14cb46e76d8bcabe1d2ed3155c94ad16d814825",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ppt-fast-delivery",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "24b7cd711d8a44c488ecc5f2052c4aaa0bef41e6308681f8f029a18a8d3d4f40",
+          "files": 1
+        },
+        "claude": {
+          "hash": "24b7cd711d8a44c488ecc5f2052c4aaa0bef41e6308681f8f029a18a8d3d4f40",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "24b7cd711d8a44c488ecc5f2052c4aaa0bef41e6308681f8f029a18a8d3d4f40",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ppt-master",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ebeb05166abfdfd4e354928027190a3586dbb8a444d80cec4e6e30e4c205cefa",
+          "files": 12231
+        },
+        "claude": {
+          "hash": "ebeb05166abfdfd4e354928027190a3586dbb8a444d80cec4e6e30e4c205cefa",
+          "files": 12231
+        },
+        "ccswitch": {
+          "hash": "38ab597429687523568e41a5b62ea693a045ec409fb05fde013d2291545046e2",
+          "files": 11856
+        }
+      }
+    },
+    {
+      "name": "pptx",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "3553b4ca03a3850b08124a94c9b879fd3e376f3ef753fbfe39389ef5dc18d64d",
+          "files": 67
+        },
+        "claude": {
+          "hash": "cdf9491bca20efe82c44cb11e5a42bad6066c670d102a9b2f4a790346ef68cfc",
+          "files": 81
+        },
+        "ccswitch": {
+          "hash": "3553b4ca03a3850b08124a94c9b879fd3e376f3ef753fbfe39389ef5dc18d64d",
+          "files": 67
+        }
+      }
+    },
+    {
+      "name": "prd",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "22776b4c645fa1a02238eb564594591c7a26cad0985feef2e272d1bb4f1edf0e",
+          "files": 1
+        },
+        "claude": {
+          "hash": "22776b4c645fa1a02238eb564594591c7a26cad0985feef2e272d1bb4f1edf0e",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "22776b4c645fa1a02238eb564594591c7a26cad0985feef2e272d1bb4f1edf0e",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "pre-work-alignment",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "35726e87423aee8f9b36bfdcb5b1eaffabc68de7bde8348269966ef04d6dcb18",
+          "files": 1
+        },
+        "claude": {
+          "hash": "b6a75e4e52d3d2c184da3437d327d966b2f5225c49c52ae8b2a9824ece316fa3",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "35726e87423aee8f9b36bfdcb5b1eaffabc68de7bde8348269966ef04d6dcb18",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "project-conversation",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "files": 2
+        },
+        "library": {
+          "hash": "caf54bcd17efd938dea982ae3b302167ef59f20d20fa99a63911ca615ede7142",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "prompts",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0cbc44c9883e18468c58dd32d1c7b5c8afec1e70e790256f4cc1822d1c9ab850",
+          "files": 1
+        },
+        "claude": {
+          "hash": "0cbc44c9883e18468c58dd32d1c7b5c8afec1e70e790256f4cc1822d1c9ab850",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "proposal-discussion",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ba5e985a11ca6864646001bb4d120143002e281b7017498ea849522079604306",
+          "files": 1
+        },
+        "claude": {
+          "hash": "a196dbb620e6120774c66c1d3b07c1f5a8323b74f96a374ce35a085c5fa5c65a",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "a196dbb620e6120774c66c1d3b07c1f5a8323b74f96a374ce35a085c5fa5c65a",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "a196dbb620e6120774c66c1d3b07c1f5a8323b74f96a374ce35a085c5fa5c65a",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "ralph",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "7d645974139a21065bb775a532d0f2af8e48ce2c07339cac69d0805df0876676",
+          "files": 31
+        },
+        "claude": {
+          "hash": "7d645974139a21065bb775a532d0f2af8e48ce2c07339cac69d0805df0876676",
+          "files": 31
+        }
+      }
+    },
+    {
+      "name": "render-deploy",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "6a1dfa57c1a07b150c5098941088f78be2a13fb26343bdef54449da65dd22232",
+          "files": 21
+        },
+        "claude": {
+          "hash": "6a1dfa57c1a07b150c5098941088f78be2a13fb26343bdef54449da65dd22232",
+          "files": 21
+        },
+        "ccswitch": {
+          "hash": "6a1dfa57c1a07b150c5098941088f78be2a13fb26343bdef54449da65dd22232",
+          "files": 21
+        }
+      }
+    },
+    {
+      "name": "reverse-engineer-anything",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a9e48fd343ceccd4d2f319e7bca66c49ec17ed7af25c7bb8e33aadb77fdd6ab9",
+          "files": 8
+        },
+        "claude": {
+          "hash": "a9e48fd343ceccd4d2f319e7bca66c49ec17ed7af25c7bb8e33aadb77fdd6ab9",
+          "files": 8
+        },
+        "ccswitch": {
+          "hash": "a9e48fd343ceccd4d2f319e7bca66c49ec17ed7af25c7bb8e33aadb77fdd6ab9",
+          "files": 8
+        }
+      }
+    },
+    {
+      "name": "ros-shoot-race-method",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "662d6553ebdac99422f05eb3fc2e489a0d72003dff207e9bf78be48e344b23a2",
+          "files": 2
+        },
+        "claude": {
+          "hash": "662d6553ebdac99422f05eb3fc2e489a0d72003dff207e9bf78be48e344b23a2",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "662d6553ebdac99422f05eb3fc2e489a0d72003dff207e9bf78be48e344b23a2",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "ruflo",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "509065a0047dc98a1251e40fa554dd3a751236078200a61660b3fcbe33c0f2e4",
+          "files": 1
+        },
+        "claude": {
+          "hash": "509065a0047dc98a1251e40fa554dd3a751236078200a61660b3fcbe33c0f2e4",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "509065a0047dc98a1251e40fa554dd3a751236078200a61660b3fcbe33c0f2e4",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "screenshot",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "fef8bab488ed73e5ef55f04f72b9a4218a4d62093f69c64211c2b5981a757eba",
+          "files": 11
+        },
+        "claude": {
+          "hash": "fef8bab488ed73e5ef55f04f72b9a4218a4d62093f69c64211c2b5981a757eba",
+          "files": 11
+        },
+        "ccswitch": {
+          "hash": "fef8bab488ed73e5ef55f04f72b9a4218a4d62093f69c64211c2b5981a757eba",
+          "files": 11
+        }
+      }
+    },
+    {
+      "name": "security-best-practices",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a7b68fef00b7a0c70f08075e679c51ac75ff2d82f69239c11d9cad27987686bf",
+          "files": 13
+        },
+        "claude": {
+          "hash": "a7b68fef00b7a0c70f08075e679c51ac75ff2d82f69239c11d9cad27987686bf",
+          "files": 13
+        },
+        "ccswitch": {
+          "hash": "a7b68fef00b7a0c70f08075e679c51ac75ff2d82f69239c11d9cad27987686bf",
+          "files": 13
+        }
+      }
+    },
+    {
+      "name": "security-ownership-map",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "c73af9243711daa82563a7fe87e87aaff408c6622832be697eca51b39376d9f9",
+          "files": 8
+        },
+        "claude": {
+          "hash": "c73af9243711daa82563a7fe87e87aaff408c6622832be697eca51b39376d9f9",
+          "files": 8
+        },
+        "ccswitch": {
+          "hash": "c73af9243711daa82563a7fe87e87aaff408c6622832be697eca51b39376d9f9",
+          "files": 8
+        }
+      }
+    },
+    {
+      "name": "security-threat-model",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "a141926f73e102c3fbbad7b8816c821e576bd43bb7cfcc78b625408bde77b597",
+          "files": 5
+        },
+        "claude": {
+          "hash": "a141926f73e102c3fbbad7b8816c821e576bd43bb7cfcc78b625408bde77b597",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "a141926f73e102c3fbbad7b8816c821e576bd43bb7cfcc78b625408bde77b597",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "sentry",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "fe103ecdbe746c946a173a50c196c00554cb37c2d619689559affc5801d5fe31",
+          "files": 5
+        },
+        "claude": {
+          "hash": "fe103ecdbe746c946a173a50c196c00554cb37c2d619689559affc5801d5fe31",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "fe103ecdbe746c946a173a50c196c00554cb37c2d619689559affc5801d5fe31",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "simulating-simulink-models",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "df67b88c4a13998e6aa6bf2db72d8c00d45fd36873c15a8f445fca2ab5fce5d5",
+          "files": 2
+        },
+        "claude": {
+          "hash": "df67b88c4a13998e6aa6bf2db72d8c00d45fd36873c15a8f445fca2ab5fce5d5",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "df67b88c4a13998e6aa6bf2db72d8c00d45fd36873c15a8f445fca2ab5fce5d5",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "simulink-debug-commandline",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "b7620d865f88ca57a4afa47547a8d65be27d8f152733baf84c16ee8dfdab732d",
+          "files": 1
+        },
+        "claude": {
+          "hash": "b7620d865f88ca57a4afa47547a8d65be27d8f152733baf84c16ee8dfdab732d",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "b7620d865f88ca57a4afa47547a8d65be27d8f152733baf84c16ee8dfdab732d",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "simulink-interactions",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "27159e0f98bfab853198a9e518c1a7e4d289217dca24ff3153eb551eb0a4c9e0",
+          "files": 1
+        },
+        "claude": {
+          "hash": "27159e0f98bfab853198a9e518c1a7e4d289217dca24ff3153eb551eb0a4c9e0",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "27159e0f98bfab853198a9e518c1a7e4d289217dca24ff3153eb551eb0a4c9e0",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "simulink-profile-initialization",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "05930be1c420645e91608345df5e42f0711f28e44e809dde28a6616aa2f51e68",
+          "files": 15
+        },
+        "claude": {
+          "hash": "05930be1c420645e91608345df5e42f0711f28e44e809dde28a6616aa2f51e68",
+          "files": 15
+        },
+        "ccswitch": {
+          "hash": "05930be1c420645e91608345df5e42f0711f28e44e809dde28a6616aa2f51e68",
+          "files": 15
+        }
+      }
+    },
+    {
+      "name": "simulink-profiler-analyzer",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "6b12f90f96267e603ea05ca2ea341741eb19a65974d58e129b6ba7f2d7a1d105",
+          "files": 11
+        },
+        "claude": {
+          "hash": "6b12f90f96267e603ea05ca2ea341741eb19a65974d58e129b6ba7f2d7a1d105",
+          "files": 11
+        },
+        "ccswitch": {
+          "hash": "6b12f90f96267e603ea05ca2ea341741eb19a65974d58e129b6ba7f2d7a1d105",
+          "files": 11
+        }
+      }
+    },
+    {
+      "name": "simulink-solver-profiler-analyzer",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "2136e22b72035e1f5d6f17c67683184bd8c47fe4a2711e6e26c7ef57317c9d89",
+          "files": 20
+        },
+        "claude": {
+          "hash": "2136e22b72035e1f5d6f17c67683184bd8c47fe4a2711e6e26c7ef57317c9d89",
+          "files": 20
+        },
+        "ccswitch": {
+          "hash": "2136e22b72035e1f5d6f17c67683184bd8c47fe4a2711e6e26c7ef57317c9d89",
+          "files": 20
+        }
+      }
+    },
+    {
+      "name": "skill-comply",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ea1c6115414705cc4d2ddf297f4db5ca48ce9f6c9d54d0da9ef43fb32e65666f",
+          "files": 24
+        },
+        "claude": {
+          "hash": "cf522d01ee02a14a887369fbca6d5ac5de626c3b36eacaa70bbe6a4d71b57c0c",
+          "files": 24
+        },
+        "ccswitch": {
+          "hash": "cf522d01ee02a14a887369fbca6d5ac5de626c3b36eacaa70bbe6a4d71b57c0c",
+          "files": 24
+        },
+        "dsh": {
+          "hash": "3f69aa88695f1ec02cdbb0a8b26d62fd4e320226115b9eddce0ab0f597fcbff6",
+          "files": 96
+        }
+      }
+    },
+    {
+      "name": "skill-creator",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "e206874d92d63d030d50356c98a2a1287b47329f9d150e93ed3498d6d2aed403",
+          "files": 20
+        },
+        "claude": {
+          "hash": "eac1826bb9814587303699a6013c5b5ad056914f4ba611072f1c35c2dea032ad",
+          "files": 19
+        },
+        "ccswitch": {
+          "hash": "93649137e75b59d5a34ed58f55fb1a4f10e5f4d5503e2f8ba81884de97326caa",
+          "files": 19
+        }
+      }
+    },
+    {
+      "name": "skill-issue",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "a00f25952d106c97afe6e6194d1774facab5d7c7e6effe0258bb553d6d8bfe7d",
+          "files": 1
+        },
+        "claude": {
+          "hash": "757f5af841c7f83d61526ba47ee9b7b7e68a97b18527f2f812e286dbf6098cc9",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "757f5af841c7f83d61526ba47ee9b7b7e68a97b18527f2f812e286dbf6098cc9",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "757f5af841c7f83d61526ba47ee9b7b7e68a97b18527f2f812e286dbf6098cc9",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "skill-list-docx",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "b509ee54bed245eb5451394390b8d97791d053381fce7390d41ebd213eb01940",
+          "files": 3
+        },
+        "claude": {
+          "hash": "34854085b8d246e1f4b91debc03da20103b584ab578e4ac5402f4e7f8de12b32",
+          "files": 3
+        },
+        "dsh": {
+          "hash": "b509ee54bed245eb5451394390b8d97791d053381fce7390d41ebd213eb01940",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "skill-optimizer",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "6a31cd9016e71092194e1c3b430936c0e07fc547e345d385163373cee6d58017",
+          "files": 1
+        },
+        "claude": {
+          "hash": "cf83a466bed0256f864c8cd6ef3c85163cca0f74fb7a21f48f24cc29e179a9a5",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "cf83a466bed0256f864c8cd6ef3c85163cca0f74fb7a21f48f24cc29e179a9a5",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "cf83a466bed0256f864c8cd6ef3c85163cca0f74fb7a21f48f24cc29e179a9a5",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "skill-router",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "bed266e56107a23fe8dc72c1cdc7a6c389fb261d26cd5bcb7b71f6a86f9a9080",
+          "files": 1
+        },
+        "claude": {
+          "hash": "05b5ba8a4f528b1968bfa3a1d6a0d8f89df71c01f50a7ad37d25f666766727e1",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "82f21bc35ee2defc24937d6e55cd9f70387a86e48bd26c1db742c25efa01399b",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "82f21bc35ee2defc24937d6e55cd9f70387a86e48bd26c1db742c25efa01399b",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "skill-security-audit",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "c0a40af9e0312fe78dc3132acbfeb2af16fb48ff1248de487961c14fbbe0d141",
+          "files": 1
+        },
+        "claude": {
+          "hash": "d787177467a324ae1297022e991348ba91454e1f9f4072dfdd2b4a137ca7cf53",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "d787177467a324ae1297022e991348ba91454e1f9f4072dfdd2b4a137ca7cf53",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "d787177467a324ae1297022e991348ba91454e1f9f4072dfdd2b4a137ca7cf53",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "skill-selection",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "files": 2
+        },
+        "library": {
+          "hash": "b59dbb2f908136baa5e296d8a6fa730d00d2db2e465eef37b51811742924e612",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "source-command-menu",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "ef1a1d3d5ecb79544a8f0a24e959da9b1b27b43c38650e558c5b89dcc3e18904",
+          "files": 1
+        },
+        "claude": {
+          "hash": "ef1a1d3d5ecb79544a8f0a24e959da9b1b27b43c38650e558c5b89dcc3e18904",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "ef1a1d3d5ecb79544a8f0a24e959da9b1b27b43c38650e558c5b89dcc3e18904",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "special-language-weak",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "cc5ec2fbfd272bedf241939d9b5a5927939f654bd5db4140eea51d7a12e91431",
+          "files": 9
+        },
+        "claude": {
+          "hash": "cc5ec2fbfd272bedf241939d9b5a5927939f654bd5db4140eea51d7a12e91431",
+          "files": 9
+        }
+      }
+    },
+    {
+      "name": "specifying-mbd-algorithms",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "16412cbaabf034b207c519794d6e77b6633b46f16326c77d6667a08ee02a552e",
+          "files": 10
+        },
+        "claude": {
+          "hash": "16412cbaabf034b207c519794d6e77b6633b46f16326c77d6667a08ee02a552e",
+          "files": 10
+        },
+        "ccswitch": {
+          "hash": "16412cbaabf034b207c519794d6e77b6633b46f16326c77d6667a08ee02a552e",
+          "files": 10
+        }
+      }
+    },
+    {
+      "name": "specifying-plant-models",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "28861600aef92a303ebb5a41b2ee1f749283a85cea53b0c891230c8c9db0dae5",
+          "files": 7
+        },
+        "claude": {
+          "hash": "28861600aef92a303ebb5a41b2ee1f749283a85cea53b0c891230c8c9db0dae5",
+          "files": 7
+        },
+        "ccswitch": {
+          "hash": "28861600aef92a303ebb5a41b2ee1f749283a85cea53b0c891230c8c9db0dae5",
+          "files": 7
+        }
+      }
+    },
+    {
+      "name": "speech",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "8e8ad30f43b56f659842a1dafd37999a46a6264d04e117f5a7389385906eb41b",
+          "files": 16
+        },
+        "claude": {
+          "hash": "8e8ad30f43b56f659842a1dafd37999a46a6264d04e117f5a7389385906eb41b",
+          "files": 16
+        },
+        "ccswitch": {
+          "hash": "8e8ad30f43b56f659842a1dafd37999a46a6264d04e117f5a7389385906eb41b",
+          "files": 16
+        }
+      }
+    },
+    {
+      "name": "superpowers",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "ae0940dab37a77d8cb9911a5293fdc9b969939ee8a956f9308ebe1d867ba9199",
+          "files": 189
+        },
+        "claude": {
+          "hash": "95cf53dd87ccb3f05e9bab764b7d4e4cc4a3957f8b3a5ad63caea49f4eaa9131",
+          "files": 262
+        }
+      }
+    },
+    {
+      "name": "superpowers-v5.1.0-backup-20260804-154619",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "494afd9901e0c8b4703ad0ddbab9dd25ada3ac15eb44e5d6d14b47365eacd2ef",
+          "files": 159
+        },
+        "claude": {
+          "hash": "0afb992ce2e77db277d90522ff2648911e77e70c0a685412890da080104497d6",
+          "files": 147
+        }
+      }
+    },
+    {
+      "name": "systematic-debugging",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "5ade6179e17b8d3c726ff88c442f04ed76b21edc412b97fb9a7fdb5415548501",
+          "files": 11
+        },
+        "claude": {
+          "hash": "e2cc7e77aa6d58e6be43fec1a621870facbc8788b3b290722689e9a202cc62c7",
+          "files": 11
+        },
+        "ccswitch": {
+          "hash": "363e429200da2aeb0a9bcdf6e04837642b2f1dc3fee1446cf953e9b6a1a173a9",
+          "files": 11
+        }
+      }
+    },
+    {
+      "name": "test-driven-development",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "23df60f703b76bf5e7a6d9dd8d33f8aeb30400a03689b333b8b2d457076b6c69",
+          "files": 2
+        },
+        "claude": {
+          "hash": "faeac77803947ffcc2d4b402d836d2a7ae8e77cce0cf06ad9149bfb95648f0c0",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "074ca5ba1760b5af7973b930435746531ab1a48219e8a188478cd23871b4057e",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "testing-simulink-models",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "f217eca0272e706a8c789e7a66810d2e7459ea6e48b4b4d9c967d592fd46918c",
+          "files": 2
+        },
+        "claude": {
+          "hash": "f217eca0272e706a8c789e7a66810d2e7459ea6e48b4b4d9c967d592fd46918c",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "f217eca0272e706a8c789e7a66810d2e7459ea6e48b4b4d9c967d592fd46918c",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "trae-learning-prompts",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "1fad16852b430ea1cf553b5e02585b3c3d38ce606bf23fabbe48bb00c32c6a56",
+          "files": 1
+        },
+        "claude": {
+          "hash": "1fad16852b430ea1cf553b5e02585b3c3d38ce606bf23fabbe48bb00c32c6a56",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "1fad16852b430ea1cf553b5e02585b3c3d38ce606bf23fabbe48bb00c32c6a56",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "transcribe",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "f3751772b87c6ceaa74136f379773ae80bf926fd9df8eb53b29b1a084b3d5206",
+          "files": 7
+        },
+        "claude": {
+          "hash": "f3751772b87c6ceaa74136f379773ae80bf926fd9df8eb53b29b1a084b3d5206",
+          "files": 7
+        },
+        "ccswitch": {
+          "hash": "f3751772b87c6ceaa74136f379773ae80bf926fd9df8eb53b29b1a084b3d5206",
+          "files": 7
+        }
+      }
+    },
+    {
+      "name": "user-speaking-style",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "dce20b6edfa47fe67e1afb656dd782aa88ff749fff3dfdb9e3e53a66d27dcec9",
+          "files": 5
+        },
+        "claude": {
+          "hash": "dce20b6edfa47fe67e1afb656dd782aa88ff749fff3dfdb9e3e53a66d27dcec9",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "dce20b6edfa47fe67e1afb656dd782aa88ff749fff3dfdb9e3e53a66d27dcec9",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "using-git-worktrees",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "503de022336cbbe7a4d8233bcdbcf94dae801bbc16a59e0876974283d98f4b01",
+          "files": 1
+        },
+        "claude": {
+          "hash": "f142a5c8b0264a60038352b2b837789c3474f0ca3c8d0d3ef9c46a1c4b191810",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "c26d93154ab4beb1cfbd20ac13dc49b18cceaa7c7662679ea53796aebdc666e4",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "using-skills",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "files": 2
+        },
+        "claude": {
+          "hash": "aabf30146c99312622d9d49de53a55d76ede0d4108e3dce8122446a63f01bdfc",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "files": 2
+        },
+        "library": {
+          "hash": "9e00d6bafb4abebadad159930cfd2f38453f394e765ca9765b1b57cf2b19d012",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "using-superpowers",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "f650ec4a256ec4dd78b46b3d57935e0cb341e149cb16698161fdc1579f0dea91",
+          "files": 4
+        },
+        "claude": {
+          "hash": "58c601a1a56feed5a3412b8248df1cdf0063a9e7e6118fce944a585b5489e4a7",
+          "files": 7
+        },
+        "ccswitch": {
+          "hash": "3863318a7f3de4acba06f38678f56eb365abdd7f30aa4b4bb4b1c623fdedd0d7",
+          "files": 7
+        }
+      }
+    },
+    {
+      "name": "vercel-deploy",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "da1378ff7911667d4b4a47b482c48f52e656bd78cd7b09b060352e94e9a60f5f",
+          "files": 6
+        },
+        "claude": {
+          "hash": "da1378ff7911667d4b4a47b482c48f52e656bd78cd7b09b060352e94e9a60f5f",
+          "files": 6
+        },
+        "ccswitch": {
+          "hash": "da1378ff7911667d4b4a47b482c48f52e656bd78cd7b09b060352e94e9a60f5f",
+          "files": 6
+        }
+      }
+    },
+    {
+      "name": "verification-before-completion",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "360eac4f2bbad54794c489cf9597d36a1a90695bd5ff89cb552572f3e9850a7f",
+          "files": 1
+        },
+        "claude": {
+          "hash": "360eac4f2bbad54794c489cf9597d36a1a90695bd5ff89cb552572f3e9850a7f",
+          "files": 1
+        },
+        "ccswitch": {
+          "hash": "360eac4f2bbad54794c489cf9597d36a1a90695bd5ff89cb552572f3e9850a7f",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "weread-skills",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "d1660a28191ae8c9cff4ec4b928470cfa701c3b782562d8075ba18fef6afebe3",
+          "files": 9
+        },
+        "claude": {
+          "hash": "d1660a28191ae8c9cff4ec4b928470cfa701c3b782562d8075ba18fef6afebe3",
+          "files": 9
+        },
+        "ccswitch": {
+          "hash": "eaef65cfcd5b3e0bf54fdf7bf37f28a281aaa42f516427b1c76f21f77ccad717",
+          "files": 9
+        }
+      }
+    },
+    {
+      "name": "winui-app",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "96c48a54a35ad163166441c43461bd5fe4b68b9aefa3b3cf9b23a02ff81e5ff0",
+          "files": 21
+        },
+        "claude": {
+          "hash": "96c48a54a35ad163166441c43461bd5fe4b68b9aefa3b3cf9b23a02ff81e5ff0",
+          "files": 21
+        },
+        "ccswitch": {
+          "hash": "96c48a54a35ad163166441c43461bd5fe4b68b9aefa3b3cf9b23a02ff81e5ff0",
+          "files": 21
+        }
+      }
+    },
+    {
+      "name": "workflow-guidance",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "cb27b4cab309c6dbe49c3c4d2135bf7edbf95f3335197070d9d7ee6f8b6d3ccf",
+          "files": 7
+        },
+        "claude": {
+          "hash": "4c841873c1545716b44f4e2a58825415b32609d100b093fa31d5e17101230896",
+          "files": 7
+        },
+        "ccswitch": {
+          "hash": "4c841873c1545716b44f4e2a58825415b32609d100b093fa31d5e17101230896",
+          "files": 7
+        }
+      }
+    },
+    {
+      "name": "wps-office-suite__skillhub",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "bff25addefba11bd85d51b65c182d8b313a32a32aa2e0f23595280914d2b4695",
+          "files": 58
+        },
+        "claude": {
+          "hash": "bff25addefba11bd85d51b65c182d8b313a32a32aa2e0f23595280914d2b4695",
+          "files": 58
+        }
+      }
+    },
+    {
+      "name": "writing-skills",
+      "status": "different",
+      "entries": {
+        "agents": {
+          "hash": "57856fed4bdd00a8fbcdeb12e62fdd707b819091ecc82ba003f1682f3dc76351",
+          "files": 7
+        },
+        "claude": {
+          "hash": "d832a145e6fc626b1756e7166a7d58ca33910b0033be88c23c4676087ad6d49e",
+          "files": 7
+        },
+        "ccswitch": {
+          "hash": "45a903c9174ec3eb4f9c7e3c0333cd2c760f7199f645e9bec7d857eeb6f04504",
+          "files": 7
+        }
+      }
+    },
+    {
+      "name": "xiaoe-entitlement-query",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "d916c9b72d3a846cf967d1143b7afce3eb8fa8fe98aaf4f3a308e7541c7d3ada",
+          "files": 3
+        },
+        "claude": {
+          "hash": "d916c9b72d3a846cf967d1143b7afce3eb8fa8fe98aaf4f3a308e7541c7d3ada",
+          "files": 3
+        }
+      }
+    },
+    {
+      "name": "xlsx",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "0b2a4841ad994303c08ac38498bfb7af7ba656b7b669bed58a214d22f5ba20bd",
+          "files": 2
+        },
+        "claude": {
+          "hash": "0b2a4841ad994303c08ac38498bfb7af7ba656b7b669bed58a214d22f5ba20bd",
+          "files": 2
+        },
+        "ccswitch": {
+          "hash": "0b2a4841ad994303c08ac38498bfb7af7ba656b7b669bed58a214d22f5ba20bd",
+          "files": 2
+        }
+      }
+    },
+    {
+      "name": "yao-engine",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "95109f26aa40faea2529d51fbe29c08138560884b3ee96dbccb61254a089693d",
+          "files": 1
+        },
+        "claude": {
+          "hash": "95109f26aa40faea2529d51fbe29c08138560884b3ee96dbccb61254a089693d",
+          "files": 1
+        },
+        "dsh": {
+          "hash": "95109f26aa40faea2529d51fbe29c08138560884b3ee96dbccb61254a089693d",
+          "files": 1
+        }
+      }
+    },
+    {
+      "name": "yeet",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "9ea9f3dba07421d4c230d14f249eeca0353f55b9c57bc279538d48aa29711eac",
+          "files": 5
+        },
+        "claude": {
+          "hash": "9ea9f3dba07421d4c230d14f249eeca0353f55b9c57bc279538d48aa29711eac",
+          "files": 5
+        },
+        "ccswitch": {
+          "hash": "9ea9f3dba07421d4c230d14f249eeca0353f55b9c57bc279538d48aa29711eac",
+          "files": 5
+        }
+      }
+    },
+    {
+      "name": "zhengxi-views",
+      "status": "same",
+      "entries": {
+        "agents": {
+          "hash": "40c57efb8b9ff25b45bd358d8699f043a6f195afff53bb8d0f452301c5912a4a",
+          "files": 141
+        },
+        "claude": {
+          "hash": "40c57efb8b9ff25b45bd358d8699f043a6f195afff53bb8d0f452301c5912a4a",
+          "files": 141
+        },
+        "ccswitch": {
+          "hash": "40c57efb8b9ff25b45bd358d8699f043a6f195afff53bb8d0f452301c5912a4a",
+          "files": 141
+        }
+      }
+    }
+  ]
+}

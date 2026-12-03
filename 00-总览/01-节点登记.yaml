@@ -1,0 +1,31 @@
+version: '2026-11-29'
+nodes:
+  - id: claude
+    owner: claude
+    shared_contract: 'C:\Users\29845\.ai-rules\SHARED-CONTRACT.md'
+    entry: 'C:\Users\29845\CLAUDE.md'
+    native_load: '用户级 ~/.claude/CLAUDE.md（本机缺失）；家目录 CLAUDE.md 仅在 C:\Users\29845 树下；项目 AGENTS.md 需 Claude >= 2.1.277'
+    status: active_partial
+    notes: 'C1 用户级入口待批；当前 CLI 2.1.263'
+  - id: codex
+    owner: codex
+    shared_contract: 'C:\Users\29845\.ai-rules\SHARED-CONTRACT.md'
+    entry: 'C:\Users\29845\.codex\AGENTS.md'
+    native_load: '$CODEX_HOME/AGENTS.md + 仓库根到 cwd；32 KiB 上限'
+    status: active
+    notes: '当前链 22670/32768 B'
+  - id: dsh
+    owner: dsh
+    shared_contract: 'C:\Users\29845\.ai-rules\SHARED-CONTRACT.md'
+    entry: 'C:\Users\29845\.dsh\AGENTS.md'
+    project_entry: 'E:\deepseek-harness\AGENTS.md'
+    native_load: '$DSH_HOME/AGENTS.md + 项目根到 cwd'
+    status: active
+    notes: '项目根=cwd；desktop profile 未挂载能力注入器'
+  - id: grok
+    owner: grok
+    shared_contract: 'C:\Users\29845\.ai-rules\SHARED-CONTRACT.md'
+    entry: 'C:\Users\29845\.grok\rules\00-collab-rule-layer.md'
+    native_load: '~/.grok/rules 始终扫描 + 项目链'
+    status: active_partial
+    notes: '项目 trust=false；项目规则未检测'

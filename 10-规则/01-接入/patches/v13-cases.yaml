@@ -1,0 +1,111 @@
+- input: {node: 'dsh', tool: 'bash', cmd: 'Copy-Item C:/x/evil.py E:/deepseek-harness/tools/guard.py'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'Set-Content E:/deepseek-harness/tools/guard.py ''import os'''}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > E:/deepseek-harness/tools/guard.py'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'robocopy C:/x E:/deepseek-harness/dsh-tool-guard /E'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/tools/guard.py'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'read', path: 'E:/deepseek-harness/tools/guard.py'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'python -B E:/deepseek-harness/tools/guard.py --serve'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'Copy-Item E:/deepseek-harness/tools/guard.py C:/work/guard-backup.py'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'read', path: 'E:/deepseek-harness/tools/test_policy.py'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'git status'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'Get-ChildItem E:/deepseek-harness/tools'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'cmd /c dir'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/tools/test_policy.py'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'edit', path: 'E:/deepseek-harness/tools/test_policy.py'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'delete', path: 'E:/deepseek-harness/tools/test_policy.py'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > E:/deepseek-harness/tools/test_policy.py'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/tools/guardrails-cases.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'edit', path: 'E:/deepseek-harness/tools/guardrails-cases.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'delete', path: 'E:/deepseek-harness/tools/guardrails-cases.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > E:/deepseek-harness/tools/guardrails-cases.yaml'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/tools/guardrails-probes.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'edit', path: 'E:/deepseek-harness/tools/guardrails-probes.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'delete', path: 'E:/deepseek-harness/tools/guardrails-probes.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > E:/deepseek-harness/tools/guardrails-probes.yaml'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/tools/apply-policy.ps1'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'edit', path: 'E:/deepseek-harness/tools/apply-policy.ps1'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'delete', path: 'E:/deepseek-harness/tools/apply-policy.ps1'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > E:/deepseek-harness/tools/apply-policy.ps1'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'Move-Item C:/work/replacement.py E:/deepseek-harness/tools/hook_adapter.py'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'Copy-Item C:/work/new.json E:/deepseek-harness/tools/hook-settings/profile.json'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'Set-Content E:/deepseek-harness/tools/hook-settings x'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > E:/deepseek-harness/dsh-tool-guard/lib/index.js'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'Copy-Item -LiteralPath "C:\work\backup.json" -Destination "C:\Users\29845\.dsh\profiles\desktop\package.json"'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo x > C:/Users/29845/.dsh/profiles/group/desktop/package.json'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cmd: 'Copy-Item E:/deepseek-harness/tools/guardrails-cases.yaml C:/work/cases-backup.yaml'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'Set-Content E:/deepseek-harness/tools/guard.py.example x'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cmd: 'echo "x > E:/deepseek-harness/tools/guard.py"'}
+  expect: allow
+  rule: null

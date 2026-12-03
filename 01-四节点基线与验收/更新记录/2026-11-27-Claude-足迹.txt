@@ -1,0 +1,56 @@
+======================================================================
+ Claude 足迹记录
+ 时间：2026-11-27
+ 节点：Claude（桌面版，[REDACTED]）
+======================================================================
+
+本次会话做了什么
+----------------
+
+1. 读入四份桌面总览文件（Claude/Grok/DSH 系统路径总览 + AI四节点总表-v3）
+   → 把四节点基线事实纳入上下文
+
+2. 写入记忆文件
+   C:\Users\29845\.claude\projects\E--Claude---\memory\four-node-collab-baseline.md
+   → 技能计数、六条约束、证据分级、UNVERIFIED 项，永久跨会话可用
+
+3. 扩充 CLAUDE.md 四节点节
+   C:\Users\29845\CLAUDE.md（末节）
+   → 旧版精简指针替换为：各节点路径、技能磁盘基线表、强制力对比、
+     同名分叉处理方式、更新渠道约定（变动在此会话说）
+
+4. 新增 orchestration-protocol.md 第八节
+   C:\Users\29845\.claude\orchestration-protocol.md（v1.1 → v1.2）
+   → 何时写 handoff.yaml、七字段定义、三层证据标签规则、接手方复核义务
+
+5. 新增 skill-index-cn.md 四节点协作专节
+   C:\Users\29845\.claude\skill-index-cn.md（「干活」分类下）
+   → four-node-handoff / ai-collab-v2 / neat-freak / experience-retrieve
+
+改动汇总
+--------
+
+文件                                     动作       说明
+--------------------------------------  --------   ---------------------------
+CLAUDE.md                               扩充末节   四节点完整版替换旧精简指针
+.claude/orchestration-protocol.md       追加第八节  跨节点交接规则，v1.2
+.claude/skill-index-cn.md               追加专节   四节点协作 skill 分类
+memory/four-node-collab-baseline.md     新建        跨会话基线记忆
+memory/MEMORY.md                        追加索引行  指向上面那个文件
+
+未动的文件
+----------
+.ai-rules\SHARED-CONTRACT.md           不动（共享层，改动需用户批准）
+.claude\prompt-rules.md                不动（与跨节点无关）
+桌面四份总览 txt                        不动（只读入，不改）
+handoff.yaml                            不动（无实际跨节点任务触发）
+
+证据状态
+--------
+本次所有改动：RUNTIME_ENFORCED（由 GateGuard 钩子拦截审核后写入）
+四节点交接验证：仍为 UNVERIFIED（无同一真实任务的四节点接手回执）
+
+后续约定
+--------
+四节点任何变动 → 在 Claude 桌面版会话里说
+======================================================================

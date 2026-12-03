@@ -1,0 +1,17 @@
+{
+  "_comment": "Merge into ~/.codex/hooks.json. Codex 没有 ask，只认 allow/deny；非托管钩子必须先 /hooks 审查并标记信任，否则根本不跑（静默不生效）。",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"C:/Users/29845/AppData/Local/Programs/DeepSeek Harness/resources/runtime/primary-runtime/dependencies/python/python.exe\" -B \"E:/deepseek-harness/tools/hook_adapter.py\" --node codex",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

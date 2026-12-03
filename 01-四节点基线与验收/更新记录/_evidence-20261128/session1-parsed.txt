@@ -1,0 +1,18 @@
+TOOL Skill: project-conversation
+TEXT 工作区在 `C:\Users\29845\Documents\Codex\2026-11-27\1-2`，先看目录内容和是否有交接文件。
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents\Codex\2026-11-27\1-2" -Force | Select-Object Mode, LastWriteTime, Length, Name |
+TOOL Glob: **/*.md
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents\Codex\2026-11-27\1-2\outputs" -Force | Select-Object Mode, LastWriteTime, Length
+TEXT 交接正文已读到。接下来核对验收要点：先读桌面上的中文索引草案，确认能沿索引找到候选 Skill。
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TOOL PowerShell: Test-Path "C:\Users\29845\.agents\skills\project-conversation\SKILL.md"; Test-Path "C:\Users\29845\.agents\skills\projec
+TEXT 读了 `handoff-verification.md` 交接正文（PROMPT_LOADED），以及桌面中文索引草案（PROMPT_LOADED）。  **接手报告**  读了哪份交接：`1-2/handoff-verification.md`，task `skill-library-verification`，state: in-progress。  影响这一步的已确认决定： > 当人工修正字段与 CrossRef 返回值不同时，**必须走路径 A**（直接写入 RIS），不能用 `format-converter.py`（路径 B 重新取源会覆盖修正值）。证据：RUNTIME_ENFOR
+
+=== RESULT ===
+{
+ "subtype": "success",
+ "num_turns": 9,
+ "is_error": false,
+ "result": "读了 `handoff-verification.md` 交接正文（PROMPT_LOADED），以及桌面中文索引草案（PROMPT_LOADED）。\n\n**接手报告**\n\n读了哪份交接：`1-2/handoff-verification.md`，task `skill-library-verification`，state: in-progress。\n\n影响这一步的已确认决定：\n> 当人工修正字段与 CrossRef 返回值不同时，**必须走路径 A**（直接写入 RIS），不能用 `format-converter.py`（路径 B 重新取源会覆盖修正值）。证据：RUNTIME_ENFORCED，本轮实跑 `EP=590` 写入成功。\n\n---\n\n**验收测试 1（now）的结果**\n\nhandoff 的 `next[0]` 是「用『继续这个项目』触发，检查 AI 是否读交接正文、回报关键决定、通过索引找候选」。\n\n| 检查项 | 结果 |\n|--------|------|\n| 读交接**正文**（非文件名/摘要）| ✅ PROMPT_LOADED |\n| 回报关键确认决定（路径 A vs B）| ✅ 已回报（上方）|\n| 沿索引找候选 Skill | ✅ 防误选速查表可用；`nature-ref-verifier` / `academic-search` wf4 / 路径 A Python 脚本 均有条目 |\n\n验收测试 1 **通过**。\n\n`.agents/skills/` 四份文件的 FILE_EXISTS 核对因目录在本次允许范围外无法命令行核实，沿用上轮交接记录（FILE_EXISTS，本轮写入）。\n\n---\n\n**下一步：验收测试 2**\n\nhandoff `next[1]`：「只有 DOI 重新取源时，检查选择器是否识别修正字段丢失风险」。\n\n索引里的选路径逻辑已在草案中写明：\n```\n修正值来自 CrossRef 实时返回且已正确？→ 路径 B\n修正值来自人工核对，或 CrossRef 有误？  → 必须路径 A\n```\n\n这个逻辑是静态规则，不需要运行时工具——只要选择器在「只有 DOI」的场景下走到这段判断，风险就会被识别。\n\n**现在想怎么继续？** 有几个方向：\n\n1. **模拟「只有 DOI」场景**：给我一条只有 DOI 的引用，我走选择器，看路径判断是否正确触发风险提示。\n2. **把验收结果写回交接文件**：把测试 1 结果更新进 `handoff-verification.md`，state 改为 done 或推进到下一阶段。\n3. **处理 four-node-handoff Claude 侧 FILE_NOT_FOUND**：索引记录该 skill 在 Claude 侧找不到，可以着手补装。\n\n你想从哪个开始？"
+}

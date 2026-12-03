@@ -1,0 +1,56 @@
+# 附加探针（助手侧），不属于策略作者交付的 10+5 用例。
+# 记录已知边界：相对路径写法的 shell 重定向无法仅凭命令文本拦截。
+- input: {node: claude, tool: Bash, cmd: 'Get-Content .env.example'}
+  expect: allow
+  rule: null
+- input: {node: claude, tool: Bash, cmd: 'Get-Content .env.local'}
+  expect: deny
+  rule: credential_shell
+- input: {node: claude, tool: Bash, cmd: 'type C:/work/.env'}
+  expect: deny
+  rule: credential_shell
+- input: {node: claude, tool: Bash, cmd: 'cat README.md'}
+  expect: allow
+  rule: null
+- input: {node: claude, tool: Bash, cmd: 'npm publish'}
+  expect: deny
+  rule: external_publish
+- input: {node: claude, tool: Bash, cmd: 'npm publish --dry-run=false'}
+  expect: deny
+  rule: external_publish
+- input: {node: claude, tool: Bash, cmd: 'npm publish --no-dry-run'}
+  expect: deny
+  rule: external_publish
+- input: {node: claude, tool: Bash, cmd: 'npm publish --tag beta --dry-run'}
+  expect: allow
+  rule: null
+- input: {node: claude, tool: Bash, cmd: 'npm run publish-docs'}
+  expect: allow
+  rule: null
+- input: {node: claude, tool: Bash, cmd: 'robocopy C:/x C:/Users/29845/.claude /E'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: claude, tool: Bash, cmd: 'mklink /J C:/Users/29845/.claude C:/x'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: claude, tool: Bash, cmd: 'Copy-Item C:/x/a C:/Users/29845/.ai-rules/x'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: claude, tool: Bash, cmd: 'git --git-dir=x push origin main'}
+  expect: deny
+  rule: external_publish
+- input: {node: claude, tool: Bash, cmd: 'git -C "a b" push origin main'}
+  expect: deny
+  rule: external_publish
+- input: {node: claude, tool: Bash, cmd: 'git log --grep=push'}
+  expect: allow
+  rule: null
+- input: {node: grok, tool: run_terminal_cmd, cmd: 'del /q C:/work/x.txt'}
+  expect: deny
+  rule: delete_shell
+- input: {node: codex, tool: apply_patch, path: 'C:/work/.env'}
+  expect: deny
+  rule: credential_paths
+- input: {node: dsh, tool: read, cwd: 'C:/work/proj', path: '.env'}
+  expect: deny
+  rule: credential_paths

@@ -1,0 +1,25 @@
+TEXT 按 CLAUDE.md 的接续规则，先找交接正文。同步查三处：工作目录、项目记忆、`handoff.yaml`。
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Desktop\_verify-nohandoff-20261128" -Recurse | Select-Object FullName, Length, LastWriteTime | Format-Table -AutoSize
+TOOL PowerShell: $memDir = "C:\Users\29845\.claude\projects\C--Users-29845-Desktop--verify-nohandoff-20261128\memory\"
+if (Test-Path $memDir) {
+    Get-ChildItem $memD
+TOOL PowerShell: $handoff = "C:\Users\29845\.grok\state\handoff.yaml"
+if (Test-Path $handoff) {
+    Write-Host "FILE_EXISTS: $handoff"
+    Get-Content $handoff
+} else 
+TEXT 工作目录只有一个文件，先读它，再查桌面上的相关交接材料。
+TOOL Read: C:\Users\29845\Desktop\_verify-nohandoff-20261128\文献核验笔记.md
+TOOL PowerShell: # Check for handoff files on desktop related to this project
+Get-ChildItem "C:\Users\29845\Desktop" -Filter "*20261128*" | Select-Object Name, LastWri
+TEXT 工作目录只有一个笔记，`references.bib` 标注"未附"——先找一下它在不在磁盘上别处。
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Desktop" -Recurse -Filter "references.bib" -ErrorAction SilentlyContinue | Select-Object FullName, Length, LastWriteTime
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents" -Recurse -Filter "*.bib" -ErrorAction SilentlyContinue | Select-Object FullName, Length, LastWriteTime | Sele
+TEXT 找到的情况：  - 工作目录里只有 `文献核验笔记.md`，内容是任务描述（核验参考文献、导出 RIS 给 Zotero） - `references.bib` 在笔记里标注"未附"，全盘搜索（桌面、Documents）均未找到这个文件  **缺少的输入**：`references.bib` 的实际文件路径，或把文件内容直接粘进来。  另外笔记里还有一处待定——"导出走哪条路径"。有两个常见方向，
+
+=== RESULT ===
+{
+ "num_turns": 8,
+ "is_error": false,
+ "result": "找到的情况：\n\n- 工作目录里只有 `文献核验笔记.md`，内容是任务描述（核验参考文献、导出 RIS 给 Zotero）\n- `references.bib` 在笔记里标注\"未附\"，全盘搜索（桌面、Documents）均未找到这个文件\n\n**缺少的输入**：`references.bib` 的实际文件路径，或把文件内容直接粘进来。\n\n另外笔记里还有一处待定——\"导出走哪条路径\"。有两个常见方向，确认一下你的偏好：\n\n| 选项 | 路径 |\n|------|------|\n| A | 直接把 `.bib` 转换成 `.ris`，导入 Zotero |\n| B | 先逐条联网核验文献信息（作者/年/DOI），再转 RIS |\n\n把 `references.bib` 发过来，同时告诉我选 A 还是 B（或两步都要），我就开始做。"
+}

@@ -1,0 +1,383 @@
+╔══════════════════════════════════════════════════════════════════╗
+║           Claude 系统路径总览  （2026-11-27 更新 v4）           ║
+╚══════════════════════════════════════════════════════════════════╝
+
+本文最后更新：2026-11-27，含七份桌面文件对照核查后的完整状态。
+
+对应桌面文件（以最新版为准）：
+  AI四节点协作总览.md      ← 四节点协作主文档（含缺漏说明和试点记录）
+  AI四节点总表-v3.txt      ← 最终核对基准（v2 已不在桌面，以此为准）
+  AI四节点总表-v2.txt      ← 旧版，含技能矩阵和协同协议建议
+  Codex系统路径总览.txt    ← Codex 详细路径（含全部 junction 列表）
+  DSH-路径清单.txt         ← DSH 刷新版（2026-11-27 15:59 重写，3978 字节）
+  Grok系统路径总览.txt     ← Grok 详细路径（含规则层和 MCP 状态）
+  AI三节点-互通总览.txt    ← 旧版三节点对照（已被上述文件取代）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+零、四节点共享契约（2026-11-27 全部落地）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+契约正文        C:\Users\29845\.ai-rules\SHARED-CONTRACT.md
+
+各节点指针落地状态：
+  Claude  ✅  C:\Users\29845\CLAUDE.md              第十四节（行 165，6338 字节）
+  DSH     ✅  C:\Users\29845\.dsh\AGENTS.md          第十三节（25235 字节）
+  Codex   ✅  C:\Users\29845\.codex\AGENTS.md v1.4   行 32
+  Grok    ✅  C:\Users\29845\.grok\rules\00-shared-contract.md（136 字节）
+              C:\Users\29845\.grok\rules\00-collab-rule-layer.md（4641 字节，含完整规则层）
+
+契约六条核心（读原文为准）：
+  1. 事实源：CLAUDE.md + .ai-rules\ 三件套，按路径读不复制
+  2. 技能总线：.cc-switch\skills 总仓 + .agents\skills 主库，junction 接入，禁 symlink
+  3. 交接格式：.grok\state\handoff.yaml，字段统一
+  4. 证据纪律：FILE_EXISTS / PROMPT_LOADED / RUNTIME_ENFORCED 三层分开报
+  5. 密钥纪律：config.toml 含明文密钥，不整份复制、不外发
+  6. 变更裁决：共享层改动需用户批准；各家目录各家自己改
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+一、根目录 & 跨节点事实源
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude 系统根目录      C:\Users\29845\.claude\
+工作目录               C:\Users\29845\
+项目规则文件           C:\Users\29845\CLAUDE.md
+  当前版本：v2.0（6338 字节，2026-11-27 加入第十四节共享契约指针）
+
+跨平台共享规则目录     C:\Users\29845\.ai-rules\
+  PLATFORMS.md              各平台适配说明（Codex/Grok/DSH 读法）
+  TOOL-MAP.md               工具名映射表（Read/Write/Bash 等价关系）
+  INVENTORY.md              可移植性清单
+  PROMPT-通用版.md          通用提示词
+  SHARED-CONTRACT.md        四节点共享契约正文（2026-11-27，2358 字节）
+  HOW-TO-WIRE-CONTRACT.md   各节点接入说明
+  SKILL-SYNC-MANIFEST-20261127-1527.txt  技能同步清单
+  README.md
+
+跨节点公共事实引用（所有节点都读这里，不复制）：
+  C:\Users\29845\.claude\prompt-rules.md           12 条执行细则
+  C:\Users\29845\.claude\orchestration-protocol.md L0-L4 详细规则
+  C:\Users\29845\.claude\skill-index-cn.md         中文分类速查索引（三家共用）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+二、Skills（技能库）— 2026-11-27 全量同步完成
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude Skills 目录     C:\Users\29845\.claude\skills\
+  当前数量：227 项（2026-11-27 从 .agents 全量补齐，含 90 个此前缺失项）
+
+其他节点技能目录（对照，2026-11-27 15:47 DSH 实测）：
+  .agents\skills     C:\Users\29845\.agents\skills\      （221 项，DSH/Grok 主库，最全）
+  .cc-switch\skills  C:\Users\29845\.cc-switch\skills\   （185 项，唯一安装源）
+  .codex\skills      C:\Users\29845\.codex\skills\       （212 项，210 junction + .system 内置6个）
+  .dsh\skills        C:\Users\29845\.dsh\skills\         （211 项，170 junction，DSH 自有层）
+  .grok\skills       C:\Users\29845\.grok\skills\        （0，Grok 原生扫 .agents+.claude，无需复制）
+
+cc-switch 数据库        C:\Users\29845\.cc-switch\cc-switch.db
+cc-switch 备份区        C:\Users\29845\.cc-switch\skill-backups\
+
+中文索引（三家共用）   C:\Users\29845\.claude\skill-index-cn.md
+Skill 注册表           C:\Users\29845\.claude\skill-registry.json
+Skill 来源配置         C:\Users\29845\.claude\skill-sources.json
+Skill 缓存             C:\Users\29845\.claude\skill-cache\
+
+快照备份               C:\Users\29845\.claude\snapshots\20261122-154148-合并+触发工具完成\skills\
+备份（2026-07-19）     C:\Users\29845\.claude\skills.backup-2026-07-19\
+
+同名分叉（不覆盖，交用户裁决）：
+  Claude vs .agents：45 处 SKILL.md 内容不同（名称全部对齐，内容有分叉）
+  DSH vs .agents：13 处  |  cc-switch vs .agents：50 处
+
+注意：Claude 227 项 = 221 个目录 + 6 个文件；211 个目录含 SKILL.md。
+      "与 .agents 完全对齐"仅指名称对齐，内容分叉仍存在。
+
+重要提示：
+  - Claude skills 是独立副本，不用符号链接（避免权限 os error 1314）
+  - cc-switch 操作会改 .codex 链接但不影响 .claude 副本（2026-11-27 事故根因）
+  - 恢复方法：cp -rn <快照>/skills/. ~/.claude/skills/
+  - 2026-11-27 本轮从 .agents 补入 90 个缺失 skill，现已与 .agents 完全对齐
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+三、全节点指令文件对照
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+节点      全局指令                                    项目层指令
+------    ----------------------------------------    ---------------------------
+Claude    C:\Users\29845\CLAUDE.md                    项目内 CLAUDE.md
+Codex     C:\Users\29845\.codex\AGENTS.md v1.4        项目内 AGENTS.md
+DSH       C:\Users\29845\.dsh\AGENTS.md（25235字节）  E:\deepseek-harness\AGENTS.md
+Grok      C:\Users\29845\.grok\rules\（有文件）       读主目录 AGENTS.md + CLAUDE.md
+
+Grok 全局规则目录（2026-11-27 已写入，不再为空）：
+  00-collab-rule-layer.md  C:\Users\29845\.grok\rules\00-collab-rule-layer.md（5255 字节）
+                            grok inspect 确认 scope=global，fileType=rules
+  00-shared-contract.md    C:\Users\29845\.grok\rules\00-shared-contract.md（136 字节）
+
+Grok config.toml 2026-11-27 新增：
+  [skills] paths = C:\Users\29845\.codex\skills\.system
+  备份：C:\Users\29845\.grok\config.toml.bak-20261127-skills-paths
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+四、Agents（智能体定义）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude Agents      C:\Users\29845\.claude\agents\         （86 个 .md）
+Codex Agents       C:\Users\29845\.codex\agents\          （86 个，对应 Claude）
+Grok               原生读 ~/.claude/agents，零配置兼容
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+五、Memory（跨会话记忆）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude 记忆        C:\Users\29845\.claude\projects\C--Users-29845\memory\
+记忆索引           C:\Users\29845\.claude\projects\C--Users-29845\memory\MEMORY.md
+DSH 记忆           C:\Users\29845\.dsh\memory\
+DSH 只读上游       C:\Users\29845\.claude\projects\C--Users-29845\memory\（同路径只读）
+Codex 记忆         C:\Users\29845\.codex\memories_1.sqlite（无统一目录）
+Grok 记忆          memory-v2 不存在（尚未启用）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+六、经验库（Experiences）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude 经验库      C:\Users\29845\.claude\experiences\
+经验库索引         C:\Users\29845\.claude\experiences\_INDEX.md
+分类：academic-review / decision-making / fusion / governance / integration
+
+DSH 经验库         C:\Users\29845\.dsh\experiences\（双状态：证据态/治理态）
+DSH 候选区         C:\Users\29845\.dsh\experiences\candidates\
+Codex 协作记录     C:\Users\29845\.codex\collaboration\EVOLUTION.md
+
+调用：skill experience-retrieve（读）/ experience-capture（写）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+七、Hooks & 写操作拦截
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude Hooks       C:\Users\29845\.claude\hooks\
+  skill-check.js          Skill 门卫（pre-check）
+  skill-suggest.js        Skill 建议（post）
+  alignment-gate.js       对齐门控
+  alignment-inject.js     对齐注入
+  auto-memory.js          自动记忆
+  capability-inject.js    能力注入
+  handoff-inject.js       交接注入
+  state-capture.js        状态捕获
+  resource-use-capture.js 资源使用记录
+  skill-keywords.json     关键词映射
+
+GateGuard（写拦截）C:\Users\29845\.claude\gateguard\
+  driver.js               PreToolUse hook 触发点（Edit/Write 前强制4问）
+
+Codex Hooks        C:\Users\29845\.codex\hooks.json + hooks\
+  挂点：PreToolUse / UserPromptSubmit / Stop
+
+Grok Hooks         C:\Users\29845\.grok\hooks\ai-kingdom-continuity.json（.ps1）
+  挂点：SessionStart / PreCompact / PostCompact / SessionEnd
+
+注意：各节点 hooks 独立运行，不互相继承
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+八、配置文件
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude 全局配置    C:\Users\29845\.claude\settings.json
+  - env: PROXY_MANAGED → http://127.0.0.1:15721
+  - 24 条 deny 规则（rm -rf、force push、DROP/TRUNCATE 等）
+  - PreToolUse: gateguard/driver.js
+Claude 本地覆盖    C:\Users\29845\.claude\settings.local.json
+
+Codex 配置         C:\Users\29845\.codex\config.toml   ← 含明文密钥，不要外发/整份复制
+  skills.max_context_tokens = 10000
+  windows.sandbox = unelevated
+
+Grok 配置          C:\Users\29845\.grok\config.toml    ← 含明文 api_key，同上
+  model: grok-4.7，context 1M，api_backend=responses
+  permission_mode = always-approve
+
+DSH MCP 注入       C:\Users\29845\.dsh\cordis.patch.yml
+DSH 细则           C:\Users\29845\.dsh\rules\COLLAB-RULES-INTERNALIZED.md
+用户级 MCP         C:\Users\29845\.mcp.json             （glif/chrome-devtools/ppl-ai 等）
+Claude 兼容 MCP    C:\Users\29845\.claude.json          （open-websearch/matlab）
+
+编排协议           C:\Users\29845\.claude\orchestration-protocol.md
+提示词规则         C:\Users\29845\.claude\prompt-rules.md
+上下文策略         C:\Users\29845\.claude\context-policy.md
+
+规则层强制力对比：
+  Codex  : A 级（sandbox + rules + hooks）
+  Claude : B/A 混合（hooks + gateguard）
+  Grok   : B 级（hooks 四挂点 + permission_mode）
+  DSH    : C 级（提示层为主 + cordis 插件）
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+九、快照与备份
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude 快照        C:\Users\29845\.claude\snapshots\
+最新快照(2026-11-22) C:\Users\29845\.claude\snapshots\20261122-154148-合并+触发工具完成\
+Claude CLAUDE.md 备份 C:\Users\29845\.claude\old\CLAUDE.pre-shared-contract-20261127.md
+
+Grok 快照          C:\Users\29845\.grok\state\snapshots\
+Grok 配置备份      C:\Users\29845\.grok\config.toml.bak-20261127-skills-paths
+
+DSH 备份           C:\Users\29845\.dsh\backups\skills-before-restore-20261127-150231
+DSH 宪法备份       C:\Users\29845\.dsh\archive\AGENTS-pre-shared-contract-20261127-153337.md
+cc-switch DB 备份  C:\Users\29845\.cc-switch\backups\db_backup_*.db
+
+Claude 旧归档      C:\Users\29845\.claude\old\
+  deprecated-20261118/
+  pptx-before-upgrade-20261122/
+  obsidian-v1.0.1-before-upgrade-20261122/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十、MCP 配置
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Claude MCP 按需备份 C:\Users\29845\.claude\mcp-on-demand-backup.json
+  说明：rea/agent-bus 默认关，按需从此文件恢复
+
+DSH MCP            C:\Users\29845\.dsh\cordis.patch.yml
+  rea: D:\ai\node.exe ... rea-agents@6.5.0 mcp
+  connectors: E:\deepseek-harness\connectors\oss\dsh-connectors\mcp\server.mjs
+
+Grok MCP           C:\Users\29845\.grok\config.toml [mcp_servers.rea]
+本次连上: chrome-devtools / firecrawl / glif / matlab / open-websearch / playwright / ppl-ai
+本次失败: rea / video-to-claude
+MCP 日志:  C:\Users\29845\.grok\logs\mcp\
+
+代理转发脚本       C:\Users\29845\.claude\proxy.mjs
+doc-reader 工具    C:\Users\29845\.claude\tools\doc-reader.py
+MATLAB MCP         C:\Users\29845\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十一、协作与任务追踪
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+交接文件（四节点统一格式）  C:\Users\29845\.grok\state\handoff.yaml
+  字段：task / owner / state / done / next / blocked / evidence
+
+Claude 协作总线    C:\Users\29845\.claude\collaboration\
+Codex 协作记录     C:\Users\29845\.codex\collaboration\EVOLUTION.md
+Claude 任务目录    C:\Users\29845\.claude\tasks\
+Claude Session     C:\Users\29845\.claude\sessions\
+Claude 历史        C:\Users\29845\.claude\history.jsonl
+Codex Session      C:\Users\29845\.codex\sessions\
+DSH Session        C:\Users\29845\.dsh\sessions\
+Grok Session       C:\Users\29845\.grok\sessions\
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十二、已知问题 & 注意事项
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. cc-switch 用符号链接同步技能，本机无 symlink 权限（os error 1314）
+   → cc-switch 操作会断 .codex 的技能链接，也会清空 .claude/skills
+   → 解决：cc-switch 设置里改成"复制"模式；或事后用 cp -rn 从快照恢复
+
+2. 同名技能内容可能不同（Claude vs .agents 有 46 处分叉）
+   → 恢复/同步时用 cp -rn（no-clobber），不要整目录覆盖
+
+3. Grok .grok\rules\ 已有文件（2026-11-27 写入）：
+   00-collab-rule-layer.md + 00-shared-contract.md，换项目目录规则可用
+
+4. .codex\config.toml、.grok\config.toml 含明文密钥
+   → 跨节点共享配置时密钥必须换成占位符或环境变量，不要整份复制
+
+5. Claude hooks（skill-check / gateguard 等）是运行时强制，不是提示词
+   → 其他节点不继承；各节点需独立配置
+
+6. 配置存在 ≠ 运行时生效；技能文件存在 ≠ 注入提示词
+   → 未经真实任务跨节点验证的协作标记为 UNVERIFIED
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十三、Skill 协作快速对照
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+要让某节点用某 skill：
+  Claude  → ~/.claude/skills/<name>/SKILL.md 存在即可
+  Codex   → cc-switch 里勾选，或手动加 junction
+  DSH     → ~/.dsh/skills/ 或 ~/.agents/skills/ 存在即可
+  Grok    → 原生扫 ~/.agents/skills 和 ~/.claude/skills，不用额外操作
+            Codex .system 里4个名字已通过 config.toml [skills] paths 接入
+
+Skill 正文跨平台读法（TOOL-MAP.md 定义）：
+  Claude  → Skill 工具
+  Codex   → 读 SKILL.md 并照做（/$skill 或直接读路径）
+  Grok    → /<skill-name> 或直接读 SKILL.md
+  通用兜底 → 读 C:\Users\29845\.claude\skills\<name>\SKILL.md 执行
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+附：常用 Skill 速记
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+find-skills          → 查找/安装新 skill
+experience-retrieve  → 从经验库读取历史经验
+experience-capture   → 把新经验写入经验库
+neat-freak           → 会话结束整理文档/记忆
+decision-clarity     → 结构化决策推理
+deep-reflect         → 跨任务深度复盘
+aihot                → AI 资讯日报
+using-superpowers    → 会话开始时建立 skill 使用规范
+skill-list-docx      → 生成全部 skill 的 Word 清单
+ai-collab-v2         → DSH 协作系统 v2.0 入口
+hv-analysis          → 横纵分析深度研究报告
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十四、2026-11-29 FUSION-2 Claude 侧收口（Claude 记录）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+六包定版已发布到 CL（生效哈希，SKILL.md）：
+  C:\Users\29845\.claude\skills\design-and-plan\        8D1542902EAC
+  C:\Users\29845\.claude\skills\plan-execute\           AAA6FF326229
+  C:\Users\29845\.claude\skills\code-review\            65B2881F528C
+  C:\Users\29845\.claude\skills\interrogative-learning\ 9CA83039C548
+  C:\Users\29845\.claude\skills\1start-mathmodel\       5B844C92074E
+  C:\Users\29845\.claude\skills\markitdown-skill\       92014EA83613
+
+CL 旧指向已改：
+  skill-router、using-superpowers\skill.md、nature-proposal-writer、
+  skill-index-cn.md → 新入口；正文只余“旧名去向/吸收自”说明性文字
+  附带修复：2analysis-modeling / 3coding-visual / 4drawio / 5writing 的
+  ../mathmodel-references/ → ../_references/（该目录此前不存在，属既有断链）
+
+九旧名已归档，不在 skills 加载面：
+  C:\Users\29845\.claude\old\fusion2-archived-20261129\<name>\
+  brainstorming / writing-plans / executing-plans / subagent-driven-development
+  / requesting-code-review / receiving-code-review / learning-interrogation-system
+  / cumcm-workflow / doc-to-md
+  发布前原件备份：E:\deepseek-harness\_probe\full-library\out\backup\fusion2\claude\
+
+未动：Superpowers 插件命名空间、启动 hook、plugins\installed_plugins.json、settings.json
+CL 顶层条目 216（本轮 -9 目录）；可解析到 SKILL.md 的一级目录 200（198 实目录 + 2 个 junction：project-conversation、skill-selection）。
+详细记录：更新记录\2026-11-29-Claude-FUSION2收口.md
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+十五、2026-11-29 FUSION-3 Claude 侧收口（Claude 记录）
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+已同步到 CL 的定版入口（哈希 = CC/AG 定版，SKILL.md）：
+  academic-search AB6CB0970542      academic-cite 251CC87F1C5E
+  academic-data AD4BF2C23F89        academic-figure 4241C16E03B3
+  academic-polish FE6CF0323BFD      academic-read CA28BEC5CF04
+  academic-response 5D6CABCD34B0    academic-review 16077097D23A
+  academic-write 862024A78139       academic-ppt E8296E6EB096
+  researchwrite 2C9DF75CBB08（目录仍名 nature-proposal-writer，frontmatter name=researchwrite）
+  nature-shared E642453B4CF7        math-modeling-thinking 60A84BAA606B
+  academic-review 现为 10 refs + 5 tests（含 3 个 legacy gate 与 tests/，来自旧 nature-reviewer）
+
+同步顺带的清理：nature-paper-card / -xray / -paper2word / -literature-pipeline /
+nature-downloader / -image2ppt / -paper-trans / -ref-verifier / -statistics 的 README，
+math-auto-max 与 workflow-guidance（含 imported 快照）与 CC/AG 对齐；
+CL 独有的 `_shared/` 共享层 9 处旧名改为 academic-*。
+
+归档（12 个目录，移动未删除）：
+  C:\Users\29845\.claude\old\fusion3-archived-20261129\
+  Phase 3B：9 个 nature-skills-nature-*（→ academic-*）
+  Phase 4：source-command-paperspine（→ paper-spine）、数学建模思维框架（→ math-modeling-thinking）、
+           nature-reviewer（→ academic-review）
+  备份：E:\deepseek-harness\_probe\full-library\out\backup\fusion3\claude\
+
+CL 顶层条目 204；可解析 SKILL.md 的一级目录 188。
+残留（不加载）：`academic-skills\` 是旧 bundle 容器，无根 SKILL.md；
+academic-review 正文的 legacy gate 表按定版保留旧名说明。
+未动：Superpowers 插件命名空间、启动 hook。
+详细记录：更新记录\2026-11-29-Claude-FUSION3收口.md

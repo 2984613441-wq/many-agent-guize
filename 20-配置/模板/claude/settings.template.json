@@ -1,0 +1,89 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "${ANTHROPIC_AUTH_TOKEN}",
+    "ANTHROPIC_BASE_URL": "https://market.frostfox.ai",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-haiku-5-5[1m]",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5[1m]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5[1m]",
+    "ANTHROPIC_MODEL": "claude-sonnet-5-5[1m]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL_NAME": "claude-sonnet-5-5",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL_NAME": "claude-opus-5-5",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "claude-fable-5-2[1m]",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL_NAME": "claude-fable-5-2",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL_NAME": "claude-haiku-5-5",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "claude-sonnet-5-5[1m]"
+  },
+  "permissions": {
+    "deny": [
+      "Bash(rm -rf ~/.claude:*)",
+      "Bash(rm -rf ~/.claude)",
+      "Bash(rm -rf $HOME/.claude:*)",
+      "Bash(rm -rf /:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(git clean -fdx:*)",
+      "Bash(mysql *DROP*)",
+      "Bash(mysql *drop*)",
+      "Bash(mysql *TRUNCATE*)",
+      "Bash(mysql *truncate*)",
+      "Bash(psql *DROP*)",
+      "Bash(psql *drop*)",
+      "Bash(psql *TRUNCATE*)",
+      "Bash(psql *truncate*)",
+      "Bash(sqlite3 *DROP*)",
+      "Bash(sqlite3 *drop*)",
+      "Bash(sqlite3 *TRUNCATE*)",
+      "Bash(sqlite3 *truncate*)",
+      "Bash(sqlcmd *DROP*)",
+      "Bash(sqlcmd *drop*)",
+      "Bash(sqlcmd *TRUNCATE*)",
+      "Bash(sqlcmd *truncate*)"
+    ]
+  },
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"C:/Users/29845/.claude/hooks/skill-suggest.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"C:/Users/29845/.claude/hooks/skill-check.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"C:/Users/29845/.claude/gateguard/driver.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "modelSettings": {
+    "claude-sonnet-5-5": {
+      "effortLevel": "medium"
+    },
+    "deepseek-v4-pro": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "model": "sonnet"
+}

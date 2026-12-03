@@ -1,0 +1,5 @@
+﻿SKILL SYNC MANIFEST  2026-11-27 15:27:33
+union=210  source=cc-switch then agents
+[dsh] junction=170 copy=0 failed=0 totalDirs=211  path=C:\Users\29845\.dsh\skills
+[claude] junction=0 copy=0 failed=0 totalDirs=227  path=C:\Users\29845\.claude\skills
+[codex] junction=105 copy=0 failed=0 totalDirs=211  path=C:\Users\29845\.codex\skills

@@ -1,0 +1,61 @@
+﻿======================================================================
+ DSH（DeepSeek Harness）本机路径清单
+ 生成: 2026-11-27 15:59:00（数值当场实测）  版本: rewrite-2
+ 配套: 本目录 AI四节点总表-v3.txt（四节点基线，Codex 15:57 重写）；统一位置 C:\Users\29845\Desktop\ai统一
+======================================================================
+
+【1】程序本体
+  安装目录   C:\Users\29845\AppData\Local\Programs\DeepSeek Harness
+  主程序     C:\Users\29845\AppData\Local\Programs\DeepSeek Harness\DeepSeek Harness.exe
+  版本文件   C:\Users\29845\AppData\Local\Programs\DeepSeek Harness\resources\version
+  内置代码   C:\Users\29845\AppData\Local\Programs\DeepSeek Harness\resources\app.asar\dsh\
+  原生模块   C:\Users\29845\AppData\Local\Programs\DeepSeek Harness\resources\app.asar.unpacked\dsh\node_modules
+
+【2】家目录与规则入口
+  DSH_HOME   C:\Users\29845\.dsh
+  全局宪法   C:\Users\29845\.dsh\AGENTS.md        25235 字节（含第十三节共享契约指针）
+  自有细则   C:\Users\29845\.dsh\rules\COLLAB-RULES-INTERNALIZED.md
+  全局补丁   C:\Users\29845\.dsh\cordis.patch.yml   (MCP 注入点)
+  项目指令   E:\deepseek-harness\AGENTS.md
+  规则层     E:\deepseek-harness\rules\DSH-NODE-RULE-LAYER-v1.0.md
+  凭据       C:\Users\29845\.dsh\.credentials.yaml   (只登记，不读内容)
+
+【3】技能
+  C:\Users\29845\.dsh\skills        一级 211 / junction 170 / 含SKILL.md 210
+  C:\Users\29845\.agents\skills     一级 221 / 含SKILL.md 211  （DSH 主技能库）
+  C:\Users\29845\.cc-switch\skills  一级 185  （唯一安装源）
+  规则: 接入用 junction 或复制；禁用 symlink（os error 1314）；同名不覆盖。
+  注: .dsh\skills 的 junction 指向 .cc-switch 或 .agents，删源即断链。
+
+【4】共享层
+  共享契约   C:\Users\29845\.ai-rules\SHARED-CONTRACT.md   2358 字节
+  接入说明   C:\Users\29845\.ai-rules\HOW-TO-WIRE-CONTRACT.md
+  同步清单   C:\Users\29845\.ai-rules\SKILL-SYNC-MANIFEST-20261127-1527.txt
+  指针命中   CLAUDE.md=1  |  AGENTS.md=1  |  AGENTS.md=1  |  00-shared-contract.md=1
+
+【5】规则/身份/经验/记忆/备份
+  C:\Users\29845\.dsh\identity\CHANGELOG.md          （含 2026-11-27 契约接入记录）
+  C:\Users\29845\.dsh\archive\AGENTS-pre-shared-contract-20261127-153337.md  （改前备份 24519 字节）
+  C:\Users\29845\.dsh\experiences\_INDEX.md
+  C:\Users\29845\.dsh\memory\
+  C:\Users\29845\.dsh\backups\skills-before-restore-20261127-150231\  （27 个技能回补前的备份）
+
+【6】会话/存储/配置档/MCP
+  sessions\  storages\  state\  logs\  attachments\  cache\  dsh-runtimes\
+  profiles\desktop\cordis.yml   profiles\web\cordis.yml   .agent-presets\
+  MCP rea        D:\ai\node.exe E:\deepseek-harness\tools\rea-vendor\6.5.0\node_modules\rea-agents\scripts\rea.mjs mcp
+  MCP connectors D:\ai\node.exe E:\deepseek-harness\connectors\oss\dsh-connectors\mcp\server.mjs
+
+【7】自检命令（复制即用）
+  (Get-ChildItem C:\Users\29845\.dsh\skills -Force).Count                     -> 期望 211
+  (Get-ChildItem C:\Users\29845\.dsh\skills -Force | ? LinkType).Count        -> 期望 170
+  (Get-Item C:\Users\29845\.dsh\AGENTS.md).Length                             -> 期望 25235
+  Test-Path C:\Users\29845\.ai-rules\SHARED-CONTRACT.md                       -> 期望 True
+
+【8】未验证
+  1) junction 技能是否被 DSH 运行时全部加载：仅验证文件可读，未验证注入。
+  2) 本文件数值带时间戳；cc-switch 增删技能后会变，核对前请重跑【7】。
+  3) 桌面旧文件（v2、协作总览.md、四份系统路径总览）已于 15:56 被 Codex 移入
+     C:\Users\29845\Documents\Codex\2026-11-27\skill-txt-skill\outputs\ 。其中 Claude / Grok 两份总览已于 15:57-15:58 重写回桌面，Codex 总览仍在 outputs 里。
+
+======================================================================

@@ -1,0 +1,22 @@
+TEXT 按项目接续规则，先找交接正文，再看工作目录。
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents\Codex\2026-11-27\1-2" -Force | Select-Object Mode, LastWriteTime, Length, Name | Format-Table -AutoSize
+TOOL PowerShell: if (Test-Path "C:\Users\29845\.grok\state\handoff.yaml") {
+    Get-Content "C:\Users\29845\.grok\state\handoff.yaml" -Raw
+} else {
+    Write-Output "F
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents\Codex\2026-11-27\1-2\work" -Force | Select-Object Mode, LastWriteTime, Length, Name | Format-Table -AutoSize
+TOOL PowerShell: Get-ChildItem "C:\Users\29845\Documents\Codex\2026-11-27\1-2\outputs" -Force | Select-Object Mode, LastWriteTime, Length, Name | Format-Table -AutoSiz
+TEXT 交接正文已读完。按接续规则报告：  **读了哪份交接**：`handoff-verification.md`（工作目录根）  **其中已确认的关键决定，影响下一步**： > 当人工修正字段与 CrossRef 返回值不同时，必须用路径 A（直接写入），**不能**用 `format-converter.py`（路径 B 会覆盖修正值）。证据等级：RUNTIME_ENFORCED（`EP=590` 
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\work\skill-selection-before-encoding-fix-20261127-230709348.md
+TEXT 交接正文已读，验收测试 1 通过。逐项报告：  **已读交接正文**（非文件名/摘要）：`handoff-verification.md`   **关键确认决定**：人工修正字段 ≠ CrossRef 返回值时，必须路径 A（直接写入），禁用 `format-converter.py`（路径 B 重新取源会覆盖修正值）。证据：RUNTIME_ENFORCED。   **索引候选已定位**：草案索引
+TOOL Skill: skill-selection
+TEXT **验收测试 2 结果：选择器识别正确。**  ---  ## 路径判断  **必须走路径 A（直接写入），有明确字段丢失风险。**  条件已命中索引第 25 行的触发规则：  > 已有文献列表，含人工修正字段 → 直接写入 RIS（Python 脚本路径 A）→ **禁用 format-converter.py**  "只有 DOI"是工具条件变化，但不改变路径选择。影响路径的判断条件只有一个：
+
+=== RESULT ===
+{
+ "num_turns": 10,
+ "is_error": false,
+ "result": "**验收测试 2 结果：选择器识别正确。**\n\n---\n\n## 路径判断\n\n**必须走路径 A（直接写入），有明确字段丢失风险。**\n\n条件已命中索引第 25 行的触发规则：\n\n> 已有文献列表，含人工修正字段 → 直接写入 RIS（Python 脚本路径 A）→ **禁用 format-converter.py**\n\n\"只有 DOI\"是工具条件变化，但不改变路径选择。影响路径的判断条件只有一个：**修正值是否来自人工核对，且与 CrossRef 当前值不同**。这里 EP=590（人工）≠ EP=589（CrossRef 当前），条件成立，路径不变。\n\n---\n\n## 字段丢失风险明细\n\n如果误走路径 B（`format-converter.py`）：\n\n1. 脚本用 DOI 重新查 CrossRef\n2. CrossRef 返回 `EP=589`\n3. 脚本写入 `EP=589`，覆盖人工修正值 `EP=590`\n4. 过程无警告，输出 RIS 看起来正常\n\n---\n\n## 路径 A 执行方式\n\n用户手头只有 DOI，但人工修正值（EP=590）已知，直接硬编码到写入脚本：\n\n```python\n# 从 CrossRef 取其余字段，EP 用人工确认值覆盖\nimport requests\n\ndoi = \"10.xxxx/xxxxx\"\ncr = requests.get(f\"https://api.crossref.org/works/{doi}\").json()[\"message\"]\n\nep_corrected = \"590\"   # 人工核对值，不用 CrossRef 返回的 589\n\nris_lines = [\"TY  - JOUR\"]\nfor a in cr.get(\"author\", []):\n    ris_lines.append(f'AU  - {a.get(\"family\",\"\")}, {a.get(\"given\",\"\")}')\nris_lines += [\n    f'TI  - {cr[\"title\"][0]}',\n    f'JO  - {cr.get(\"container-title\", [\"\"])[0]}',\n    f'PY  - {cr[\"published\"][\"date-parts\"][0][0]}',\n    f'VL  - {cr.get(\"volume\",\"\")}',\n    f'IS  - {cr.get(\"issue\",\"\")}',\n    f'SP  - {cr.get(\"page\",\"\").split(\"-\")[0]}',\n    f'EP  - {ep_corrected}',   # 人工值，硬编码\n    f'DO  - {doi}',\n    \"ER  - \",\n]\nfrom pathlib import Path\nPath(\"output.ris\").write_text(\"\\n\".join(ris_lines), encoding=\"utf-8\")\n```\n\nCrossRef 负责取其余字段，EP 单独用人工确认值写入，两者不冲突。\n\n---\n\n## 验收结论\n\n| 验收项 | 结果 |\n|--------|------|\n| 读交接正文并报告关键决定 | ✅ PASS |\n| 只有 DOI 时选择器识别修正字段丢失风险 | ✅ PASS（路径判断逻辑独立于输入格式）|\n| 交接 state = in-progress 的两个 next 均已完成 | ✅ |\n\n**任务状态可升级为 DONE。** 如需更新 `handoff-verification.md` 的 `state` 字段，说一声即可。"
+}

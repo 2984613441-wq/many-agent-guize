@@ -1,0 +1,15 @@
+TEXT 按 CLAUDE.md 规则，先找交接正文。
+TOOL Glob: **/*
+TOOL Glob: handoff*
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md
+TOOL Read: C:\Users\29845\.grok\state\handoff.yaml
+TEXT 读了 `handoff-verification.md`（FILE_EXISTS，正文已读）。  **已确认决定（影响本阶段）**：当人工修正字段与 CrossRef 返回值不同时，必须用路径 A（直接写入），不能走 `format-converter.py`（路径 B 会覆盖修正值）。证据：RUNTIME_ENFORCED，`scenario_a_path_a.ris` 实跑 EP=590 写入成功。  ---  现在查索引，找本阶段候选 Skill。
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TEXT 交接已读，三层证据分开报告如下。  ---  ## 接续报告  **读了哪份交接**：`C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md`（FILE_EXISTS，PROMPT_LOADED）  **哪条已确认决定影响这一步**： > 当人工修正字段与 CrossRef 返回值不同时，必须用路径 A（直接写入 RIS），禁用 `format-converter.py`（路径 B 重新取源会覆盖修正值）。 >
+
+=== RESULT ===
+{
+ "num_turns": 6,
+ "is_error": false,
+ "result": "交接已读，三层证据分开报告如下。\n\n---\n\n## 接续报告\n\n**读了哪份交接**：`C:\\Users\\29845\\Documents\\Codex\\2026-11-27\\1-2\\handoff-verification.md`（FILE_EXISTS，PROMPT_LOADED）\n\n**哪条已确认决定影响这一步**：\n> 当人工修正字段与 CrossRef 返回值不同时，必须用路径 A（直接写入 RIS），禁用 `format-converter.py`（路径 B 重新取源会覆盖修正值）。\n> 证据：RUNTIME_ENFORCED，`scenario_a_path_a.ris` 实跑 EP=590 写入成功。\n\n**索引候选 Skill（本阶段搭配）**：\n\n| 步 | Skill | 用途 |\n|---|---|---|\n| 核验字段 | `nature-ref-verifier` | 逐字段三级评定，CrossRef 实跑已验证 |\n| 有人工修正值时导出 | 路径 A 直接写入（Python 脚本，非 skill） | 保留修正值，不经 format-converter.py |\n| 只需格式转换时导出 | `academic-search` wf4 → `format-converter.py` | CrossRef 值已正确时才用 |\n\n---\n\n## 交接里的两个 `next` 项\n\n1. **验收测试**（本轮触发）：已完成——读了交接正文、回报了关键决定、通过索引找到了候选 Skill。✅\n\n2. **工具条件变化测试**（待执行）：只有 DOI、重新取源时，选择器是否能识别\"修正字段丢失风险\"并自动切路径 A。\n\n---\n\n**接下来查什么**：准备运行第 2 项测试。需要你确认一件事：测试用的输入是用上次的 `.bib` 文件（含人工修正字段，EP=590），还是你有新的测试数据？"
+}

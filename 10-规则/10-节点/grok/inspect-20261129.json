@@ -1,0 +1,19 @@
+{
+  "version": "1.0.92",
+  "projectTrusted": false,
+  "projectRoot": null,
+  "projectInstructions": [
+    {
+      "path": "C:\\Users\\29845\\.grok\\rules\\00-collab-rule-layer.md",
+      "scope": "global",
+      "fileType": "rules",
+      "sizeBytes": 6153
+    },
+    {
+      "path": "C:\\Users\\29845\\.grok\\rules\\00-shared-contract.md",
+      "scope": "global",
+      "fileType": "rules",
+      "sizeBytes": 136
+    }
+  ]
+}

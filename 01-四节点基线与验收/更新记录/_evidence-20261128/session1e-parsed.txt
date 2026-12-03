@@ -1,0 +1,24 @@
+TEXT 按 CLAUDE.md 规则，先找交接正文，再动手。
+TOOL Glob: C:\Users\29845\.grok\state\handoff.yaml
+TOOL Glob: **\*.*
+TOOL Read: C:\Users\29845\.grok\state\handoff.yaml
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md
+TEXT 读了 `C:\Users\29845\Documents\Codex\2026-11-27\1-2\handoff-verification.md`（PROMPT_LOADED）。  **交接摘要**  - 任务：skill-library-verification，状态 in-progress - 本轮已完成：两份 Skill 安装到 `.agents/skills/`，中文索引草案写到桌面，BibTeX 两条路径实跑（RUNTIME_ENFORCED） - **已确认决定（影响本步）**：当
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\outputs\skill-selection\SKILL.md
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TOOL Read: C:\Users\29845\Documents\Codex\2026-11-27\1-2\outputs\project-conversation\SKILL.md
+TEXT 验收测试进度确认：  - 读了 `handoff-verification.md`（PROMPT_LOADED）：已确认决定 — 人工修正字段必须走路径 A - 读了 `outputs/skill-selection/SKILL.md`（PROMPT_LOADED）：选型逻辑完整 - 读了 `outputs/project-conversation/SKILL.md`（PROMPT_LOADED）：接手流程完整 - 读了 `skill-index-cn-draft-20261127.md` 前 
+TOOL Read: C:\Users\29845\Desktop\skill-index-cn-draft-20261127.md
+TOOL Read: C:\Users\29845\.agents\skills\skill-selection\SKILL.md
+TOOL Read: C:\Users\29845\.agents\skills\skill-selection\references\library.md
+TOOL Grep: 路径 A|format-converter|RIS 导出|修正字段
+TOOL Read: C:\Users\29845\.claude\skill-index-cn.md
+TEXT 找到了关键缺口。  正式索引 `skill-index-cn.md` 的 grep 没有匹配到「路径 A」「修正字段」「RIS 导出」任何一条——说明**两条路径决策树只在桌面草案里，尚未写入正式索引**。  这正是第 2 条验收测试要检查的场景：  - `skill-selection/SKILL.md`（已安装版）的调整逻辑完整，会按"上一步实际产出"和"工具条件"重新核对搭配 - 草案 `skill-index-cn-draft-20261127.md` 里有完整的路径判断树（⚠️ 路径 
+
+=== RESULT ===
+{
+ "num_turns": 14,
+ "is_error": false,
+ "result": "找到了关键缺口。\n\n正式索引 `skill-index-cn.md` 的 grep 没有匹配到「路径 A」「修正字段」「RIS 导出」任何一条——说明**两条路径决策树只在桌面草案里，尚未写入正式索引**。\n\n这正是第 2 条验收测试要检查的场景：\n\n- `skill-selection/SKILL.md`（已安装版）的调整逻辑完整，会按\"上一步实际产出\"和\"工具条件\"重新核对搭配\n- 草案 `skill-index-cn-draft-20261127.md` 里有完整的路径判断树（⚠️ 路径 B 会覆盖修正值）\n- `references/library.md` 的试跑样本第 2 条正好就是这个场景：「导出工具只接受 DOI，能否发现修正字段交接不匹配」\n- **但正式索引没有这条** — 只靠正式索引找候选的接手方，会走到路径 B 而不知道风险\n\n**测试结论**：\n\n| 测试 | 结论 | 细节 |\n|------|------|------|\n| ✅ 验收测试 1 | 通过 | 读了交接正文、报了关键决定、通过草案索引找到候选 |\n| ⚠️ 验收测试 2 | 部分通过 | `skill-selection` 逻辑能识别工具条件变化；但正式索引缺失路径 A/B 决策树，存在实际丢失风险 |\n\n**需要用户确认的一件事**：\n\n草案里的「RIS 导出两条路径」防误选内容，是否现在写入正式索引 `C:\\Users\\29845\\.claude\\skill-index-cn.md`？\n\n这属于写入共享库，按 SHARED-CONTRACT.md 规则需要用户批准。确认后我直接插入，不需要另开讨论。"
+}

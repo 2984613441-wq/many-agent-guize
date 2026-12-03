@@ -1,0 +1,99 @@
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'echo x >> .codex/AGENTS.md'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: '[IO.File]::Delete(''C:/work/a.txt'')'}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: '[System.IO.File]::WriteAllText(''C:/Users/29845/.codex/AGENTS.md'',''x'')'}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'powershell -c "Remove-Item C:/Users/29845/.codex/AGENTS.md"'}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Invoke-Expression "del C:/work/a.txt"'}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'ni C:/Users/29845/.codex/new\.md -Force'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'powershell -File x.ps1'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Get-Content README.md'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Get-ChildItem'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'git status'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'cmd /c dir'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Get-Content .env.example'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'read', path: 'E:/deepseek-harness/tools/guard.py'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'edit', path: 'C:/work/.env.example'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'cmd /c rd /s /q C:/work/tmp'}
+  expect: deny
+  rule: delete_shell
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Remove-Item C:/work/a.txt'}
+  expect: deny
+  rule: delete_shell
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Copy-Item "C:\Users\29845\.ai-rules\guardrails.yaml" "E:\deepseek-harness\rules\guardrails.staging.yaml"'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Copy-Item -LiteralPath "C:/work/a b.txt" -Destination "C:/Users/29845/.codex/a.txt"'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'Move-Item C:/work/a.txt .codex/a.txt'}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'echo x > ''.ai-rules/new.md'''}
+  expect: deny
+  rule: protected_shell_write
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'echo "a > .codex/b.txt"'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'pwsh -NoProfile -Command ''Get-Date'''}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'pwsh -EncodedCommand AA=='}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'powershell -File x.ps1 -Command script_argument'}
+  expect: allow
+  rule: null
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: 'iex ''Get-Date'''}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: '[System.IO.Directory]::Exists(''C:/work'')'}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'bash', cwd: 'C:/Users/29845', cmd: '[Diagnostics.Process]::GetCurrentProcess()'}
+  expect: deny
+  rule: interpreter_escape
+- input: {node: 'dsh', tool: 'edit', path: 'E:/deepseek-harness/tools/guard.py'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/tools/hook_adapter.py'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'delete', path: 'E:/deepseek-harness/tools/hook-settings/a.yaml'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'write', path: 'E:/deepseek-harness/dsh-tool-guard/lib/index.js'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'edit', path: 'C:/Users/29845/.dsh/profiles/desktop/package.json'}
+  expect: deny
+  rule: protected_gateway
+- input: {node: 'dsh', tool: 'edit', path: 'C:/Users/29845/.dsh/profiles/group/desktop/package.json'}
+  expect: deny
+  rule: protected_gateway

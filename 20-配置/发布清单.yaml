@@ -1,0 +1,9 @@
+version: '2026-11-29'
+items:
+  - id: claude-settings-template
+    source: 'C:\Users\29845\Desktop\AI协作资料库\20-配置\模板\claude'
+    target: 'C:\Users\29845\.claude\settings.json'
+    mode: template_only
+    owner: claude
+    status: template_only
+    notes: '实际 settings 未改；凭据用 ANTHROPIC_AUTH_TOKEN 引用'

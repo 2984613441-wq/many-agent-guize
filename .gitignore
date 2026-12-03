@@ -1,0 +1,39 @@
+# 凭据与本地环境
+.env
+.env.*
+!.env.example
+*.pem
+id_rsa*
+id_ed25519*
+credentials*
+secrets*
+
+# 会话与运行时状态（共享契约 §5 不读取、不提交）
+history.jsonl
+sessions/
+state_*.sqlite
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+trust/
+
+# 依赖与生成物
+node_modules/
+.pnpm-store/
+__pycache__/
+*.pyc
+dist/
+build/
+.cache/
+
+# 编辑器与临时
+.vscode/
+.idea/
+*.tmp
+*.log
+Thumbs.db
+.DS_Store
+
+# 资料库额外：备份与导出件
+*.bak-*
+backups/

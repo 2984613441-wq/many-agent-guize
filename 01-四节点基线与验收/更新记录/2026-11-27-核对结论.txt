@@ -1,0 +1,40 @@
+四节点统一之后的更新记在这个目录。
+用户 2026-11-27：有更新需要到这里来说。
+本条是第一次记录。没有改契约，没有改四份桌面清单。
+
+【现行入口】
+最终核对用  C:\Users\29845\Desktop\AI四节点总表-v3.txt
+契约正文    C:\Users\29845\.ai-rules\SHARED-CONTRACT.md
+经验        C:\Users\29845\.claude\experiences\governance\four-node-inventory-20261127.md
+索引        exp-governance-006
+
+四家规则都指向同一份契约：
+  C:\Users\29845\CLAUDE.md
+  C:\Users\29845\AGENTS.md
+  C:\Users\29845\.dsh\AGENTS.md
+  C:\Users\29845\.codex\AGENTS.md
+  C:\Users\29845\.grok\rules\00-shared-contract.md
+
+【2026-11-27 当场核对，仍有效的数字】
+目录                    一级条目  一级目录  junction  一级 Skill
+.cc-switch\skills          185       185         0        185
+.agents\skills             221       221         0        211
+.claude\skills             227       221         0        211
+.codex\skills              212       212       210        211
+.dsh\skills                211       211       170        210
+.grok\skills                 0         0         0          0
+
+Codex 的 210 个 junction、DSH 的 170 个 junction 当时都能读到 SKILL.md。
+Claude 与 .agents 的 211 个一级技能名称完全一致。
+只比 SKILL.md 的 SHA-256：166 份相同，45 份不同。附属脚本没比。
+Claude 的 227 是一级条目，其中 6 个是文件，不是技能目录。
+
+【不要再用的路径】
+契约第 12 行仍写着 C:\Users\29845\Desktop\AI四节点总表-v2.txt
+桌面上这个文件已经不在。打开 v3。
+v2、Codex 长清单、协作总览在：
+  C:\Users\29845\Documents\Codex\2026-11-27\skill-txt-skill\outputs\
+
+【还没验证】
+文件在、引用在、技能可读，只是 FILE_EXISTS。
+真实四节点交接没有回执，仍是 UNVERIFIED。

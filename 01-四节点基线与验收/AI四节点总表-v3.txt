@@ -1,0 +1,54 @@
+﻿AI 四节点总表 v3
+最终核对入口｜2026-11-27 15:57 北京时间
+
+本 TXT 接替 v2。各节点的路径清单用于查找本地细节。共享规则以契约正文为准。协作不限于 Skill，可按任务使用项目代码、本机工具、MCP 和节点原生能力。
+
+一、共享入口
+契约正文       C:\Users\29845\.ai-rules\SHARED-CONTRACT.md
+共享安装源     C:\Users\29845\.cc-switch\skills
+共享 Skill 库  C:\Users\29845\.agents\skills
+交接文件       C:\Users\29845\.grok\state\handoff.yaml
+交接字段       task / owner / state / done / next / blocked / evidence
+
+共享 Skill 用目录联接 junction 或复制接入。同名版本有分歧时，记录实际来源并提交用户裁决。每块写入范围指定一个负责人，接手方复核证据并给回执。
+
+二、节点规则入口
+DSH    契约引用已核对  C:\Users\29845\.dsh\AGENTS.md
+Claude 契约引用已核对  C:\Users\29845\CLAUDE.md
+Codex  契约引用已核对  C:\Users\29845\.codex\AGENTS.md
+Grok   契约引用已核对  C:\Users\29845\.grok\rules\00-shared-contract.md
+
+Codex 交接 Skill  C:\Users\29845\.codex\skills\four-node-handoff\SKILL.md
+Codex 的 v1.4 契约引用已进入本次会话规则。DSH 报告其会话已加载对应条款。Claude、Grok 的本表证据为规则文件中的引用。
+Grok 的 00-collab-rule-layer.md 也引用同一契约。
+
+FILE_EXISTS       文件或引用已在磁盘核对。
+PROMPT_LOADED     节点确认规则已进入会话。
+RUNTIME_ENFORCED  具体限制由对应的运行机制执行，按单项证据记录。
+真实四节点交接    UNVERIFIED。现有资料没有同一真实任务的四节点接手回执。
+
+三、Skill 磁盘基线
+一级条目含文件与目录。一级 Skill 指直接含 SKILL.md 的一级子目录。嵌套、内置、插件和当次会话发现数另计。
+
+目录                   一级条目  一级目录  junction  一级 Skill
+.cc-switch\skills       185      185          0        185
+.agents\skills          221      221          0        211
+.claude\skills          227      221          0        211
+.codex\skills           212      212        210        211
+.dsh\skills             211      211        170        210
+.grok\skills              0        0          0          0
+
+.codex\skills 的 210 个 junction 中，210 个能读到 SKILL.md。
+.dsh\skills 的 170 个 junction 中，170 个能读到 SKILL.md。
+Codex 的 .system 是内置层，未计入一级 Skill。Grok 自有目录为空，仍可通过原生扫描范围和配置发现 Skill。
+
+2026-11-29 附注（Claude）：.claude\skills 本轮 -9 目录；现一级条目 216（含 6 个文件），
+可解析到 SKILL.md 的一级目录 200（198 实目录 + 2 junction）。六包定版哈希、九个旧名归档位置与回滚见
+01-四节点基线与验收\更新记录\2026-11-29-Claude-FUSION2收口.md。
+
+2026-11-29 附注二（Claude，FUSION-3）：再 -12 目录（9 个 nature-skills-nature-* + 3 个 Phase 4 旧目录），
+现一级条目 204、可解析 SKILL.md 的一级目录 188；academic-* 十件与 researchwrite 已按定版同步。
+详见 01-四节点基线与验收\更新记录\2026-11-29-Claude-FUSION3收口.md。
+
+四、最后核对
+各节点核对自己的契约引用、实际使用的 Skill 来源和当前证据状态。遇到真实跨节点任务时，按七个字段记录交接，并由接手方给回执。此前资料里的 v2 文件名属于历史引用，本轮以本 TXT 为总表。

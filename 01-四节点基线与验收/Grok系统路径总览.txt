@@ -1,0 +1,167 @@
+======================================================================
+ Grok Build 本机路径总览
+ 重写时间 : 2026-11-27
+ 生成者   : Grok
+ 口径     : 本轮当场数的一级目录。junction 用 ReparsePoint。
+            「含 SKILL.md」只数该一级目录里面直接有 SKILL.md 的，不含更深层嵌套。
+ 版本     : C:\Users\29845\.grok\version.json -> 1.0.92
+            checked_at 2026-11-27T07:10:20Z
+ 对照     : C:\Users\29845\Desktop\AI四节点总表-v3.txt
+            C:\Users\29845\Desktop\DSH-路径清单.txt
+            C:\Users\29845\Desktop\AI四节点协作总览.md
+ 旧句作废 : 本文件以前写过「rules 为空」「没配 [skills] paths」
+            「还缺 4 个 Codex 技能」「.dsh 只有 41 个」。那些句子作废。
+======================================================================
+
+【0】现在的状态
+  家目录     C:\Users\29845\.grok
+  程序       C:\Users\29845\.grok\bin\grok.exe
+  全局规则   C:\Users\29845\.grok\rules\ 里有两份，换项目也会加载
+             00-shared-contract.md      136 字节
+             00-collab-rule-layer.md    5255 字节
+  技能       C:\Users\29845\.grok\skills 是空的，这是故意的
+             共享技能靠原生扫描 .agents\skills 和 .claude\skills
+             另加 [skills] paths = C:\Users\29845\.codex\skills\.system
+  契约       按路径读 C:\Users\29845\.ai-rules\SHARED-CONTRACT.md
+             不抄全文。我们不限于已有 Skill。
+  证据       两份规则文件此前被 grok inspect 列为 global。
+             5255 这个新字节数是后来追加契约阅读顺序之后的文件大小，
+             这次没有再跑 inspect。所以规则是 FILE_EXISTS。
+             本轮对话开头的系统提示不能写成 PROMPT_LOADED。
+
+【1】程序与说明
+  家目录       C:\Users\29845\.grok
+  grok.exe     C:\Users\29845\.grok\bin\grok.exe
+  同目录       agent.exe / grok.exe.old / grove.exe
+               grove-credential.exe / grove-fsmonitor.exe
+  安装包缓存   C:\Users\29845\.grok\downloads\
+  自带 ripgrep C:\Users\29845\.grok\vendor\rg-15.0.0-override
+  说明         C:\Users\29845\.grok\README.md
+  用户指南     C:\Users\29845\.grok\docs\user-guide\ （28 个 md）
+    技能       08-skills.md
+    项目规则   12-project-rules.md
+    配置字段   26-config-reference.md
+  补全         C:\Users\29845\.grok\completions\powershell\grok.ps1
+               另有 bash\ 与 zsh\
+
+【2】规则：Grok 实际会读的文件
+  [2.1] 全局，所有项目
+        C:\Users\29845\.grok\rules\00-shared-contract.md
+        C:\Users\29845\.grok\rules\00-collab-rule-layer.md
+        契约原文 C:\Users\29845\.ai-rules\SHARED-CONTRACT.md （2358 字节）
+  [2.2] 工作区在用户主目录时还会读
+        C:\Users\29845\AGENTS.md          1539 字节，含契约指针 1 处
+        C:\Users\29845\CLAUDE.md          6338 字节，含契约指针 1 处
+  [2.3] 其他三家入口（各家自己的文件，本轮只核对指针存在）
+        DSH    C:\Users\29845\.dsh\AGENTS.md     25235 字节，命中 1
+        Codex  C:\Users\29845\.codex\AGENTS.md   5442 字节，命中 1
+  [2.4] 按任务再读，不抄进 .grok
+        C:\Users\29845\.claude\prompt-rules.md
+        C:\Users\29845\.claude\orchestration-protocol.md
+        C:\Users\29845\.claude\skill-index-cn.md
+        C:\Users\29845\.ai-rules\PLATFORMS.md
+        C:\Users\29845\.ai-rules\TOOL-MAP.md
+        C:\Users\29845\.ai-rules\INVENTORY.md
+  [2.5] 旧文件，不要当现行规则
+        C:\Users\29845\.grok\rules-held-out\
+        C:\Users\29845\.grok\portable-core-adapter\
+
+【3】配置（只写键，不写密钥）
+  主配置   C:\Users\29845\.grok\config.toml
+  备份     C:\Users\29845\.grok\config.toml.bak-20261127-skills-paths
+           C:\Users\29845\.grok\config.toml.rea.backup
+  受信目录 C:\Users\29845\.grok\trusted_folders.toml
+  非密钥项:
+    [models] default = grok-4.5
+    [model."grok-4.5"] model = grok-4.7
+                       base_url = https://api.morecode.top/v1
+                       api_backend = responses
+                       context_window = 1000000
+                       api_key = 有明文，本清单不抄
+    [ui] permission_mode = always-approve
+         fork_secondary_model = grok-4.6
+    [skills] paths = C:\Users\29845\.codex\skills\.system
+    [mcp_servers.rea] 本会话握手失败。配置在，不等于连上了。
+  不存在:
+    C:\Users\29845\.grok\auth.json
+    C:\Users\29845\.grok\memory-v2
+    C:\Users\29845\.grok\plugins
+    C:\Users\29845\.grok\agents
+    C:\Users\29845\.cursor\skills
+
+【4】技能（2026-11-27 本轮重数）
+  发现顺序见 08-skills.md：当前目录与上级的
+  .grok / .agents / .claude / .cursor，然后主目录同名目录，
+  然后 [skills] paths。同名去重，不合并目录。
+
+  目录                              一级   junction   一级含 SKILL.md
+  --------------------------------  -----  ---------  ---------------
+  C:\Users\29845\.grok\skills           0          0                0
+  C:\Users\29845\.agents\skills       221          0              211
+  C:\Users\29845\.claude\skills       227          0              211
+  C:\Users\29845\.cc-switch\skills    185          0              185
+  C:\Users\29845\.codex\skills        212        210              211
+  C:\Users\29845\.dsh\skills          211        170              210
+
+  Codex 的 210 个 junction：184 个指向 .cc-switch\skills，26 个指向 .agents\skills。
+  DSH 的 170 个 junction：157 个指向 .cc-switch\skills，13 个指向 .agents\skills。
+  .codex\skills\.system 内置 6 个：
+    create-statusline / imagegen / openai-docs
+    review-agent / skill-creator / skill-installer
+  其中 create-statusline、imagegen、review-agent、skill-installer
+  已由 [skills] paths 进入 Grok 发现范围。此前 inspect 见过 create-statusline，
+  source.type = configToml。openai-docs 与 skill-creator 在共享库里已有同名，
+  不覆盖。
+
+  同名不同内容仍然并存，本轮没有比哈希，也没有覆盖任何一份。
+  Codex 插件缓存 C:\Users\29845\.codex\plugins\cache 不加入自动扫描。
+  点名时按对方给出的绝对路径读那一份 SKILL.md。
+  技能目录不是能力边界。没有对应技能就用工具、代码、外部资料或当场步骤。
+
+  交接技能磁盘入口:
+    C:\Users\29845\.codex\skills\four-node-handoff\SKILL.md  （1233 字节）
+  交接字段文件:
+    C:\Users\29845\.grok\state\handoff.yaml  （2858 字节）
+    字段 task / owner / state / done / next / blocked / evidence
+    交接文档不是事实，接手方要自己复核 evidence。
+
+【5】钩子、MCP、会话
+  钩子   C:\Users\29845\.grok\hooks\ai-kingdom-continuity.json
+         C:\Users\29845\.grok\hooks\ai-kingdom-continuity.ps1
+         挂点 SessionStart / PreCompact / PostCompact / SessionEnd
+         Claude 的 hooks 和 GateGuard 不会因此在 Grok 里执行。
+         钩子是否在新会话触发：未验证。
+  MCP    配置点见第 3 节 rea，以及
+         C:\Users\29845\.mcp.json
+         C:\Users\29845\.claude.json
+         本会话连上: chrome-devtools, firecrawl, glif, matlab,
+                     open-websearch, playwright, ppl-ai
+         本会话失败: rea, video-to-claude
+         日志 C:\Users\29845\.grok\logs\mcp\
+  会话   C:\Users\29845\.grok\sessions\
+         索引 C:\Users\29845\.grok\sessions\session_search.sqlite
+  状态   C:\Users\29845\.grok\state\
+         快照 C:\Users\29845\.grok\state\snapshots\
+
+【6】别家桌面清单怎么读
+  现行基线   C:\Users\29845\Desktop\AI四节点总表-v3.txt
+             C:\Users\29845\Desktop\DSH-路径清单.txt
+  协作说明   C:\Users\29845\Desktop\AI四节点协作总览.md
+  旧快照     C:\Users\29845\Desktop\AI四节点总表-v2.txt
+             正文仍有「Grok rules 为空」等旧句，以 v3 和本文件为准。
+             C:\Users\29845\Desktop\Codex系统路径总览.txt
+             只用开头 15:49 那一段；后面 15:17 的长列表是旧快照。
+
+【7】回滚与未验证
+  回滚规则   删除 C:\Users\29845\.grok\rules\ 下两份 md
+  回滚技能路径 去掉 config.toml 的 [skills] 段
+             用 C:\Users\29845\.grok\config.toml.bak-20261127-skills-paths
+  回滚网关   C:\Users\29845\.ai-rules\archive\AGENTS-pre-contract-pointer-20261127.md
+             覆盖回 C:\Users\29845\AGENTS.md
+  未验证
+    1. 本轮系统提示是否已经注入这两份规则
+    2. 钩子脚本是否真的执行
+    3. 四家是否在一次真实任务里按契约交接
+    4. 同名技能的哈希分叉
+    5. rea 握手失败的原因
+======================================================================

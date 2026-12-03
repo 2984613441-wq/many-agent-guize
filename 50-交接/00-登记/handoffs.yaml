@@ -1,0 +1,157 @@
+# 共享契约 §3 七字段；按 project + stage/task 登记；每条只一条 current。
+version: '2026-11-29'
+handoffs:
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'DSH 横幅版本常量修正'
+    owner: dsh
+    state: done_implemented_unverified
+    done:
+      - 'VERSION v2.0-dsh.2 -> v2.0-dsh.3'
+      - 'README/INSTALL/DETAIL 同步版本号'
+    next:
+      - '下一次新 DSH 会话确认横幅显示 v2.0-dsh.3'
+    blocked: []
+    evidence:
+      - 'E:\deepseek-harness\dsh-own-collab\lib\context.js:8'
+      - 'backups/20261129-150000/ 下 4 个 .bak'
+    current: true
+    updated_at: '2026-11-29'
+    snapshot: '50-交接/20-归档/ai-collab-library/20261129-config/19-配置交接.yaml'
+    source_original: 'E:\deepseek-harness\_probe\full-library\out\rule-layer\19-配置交接.yaml'
+    source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'Claude 用户级薄入口评估'
+    owner: claude
+    state: pending_user_decision
+    done:
+      - '评估 @C:\Users\29845\CLAUDE.md 方案、双载与项目 AGENTS.md 影响'
+    next:
+      - '用户批准后新建 C:\Users\29845\.claude\CLAUDE.md（一行 @import）'
+      - '新会话用 /context all 核对用户级入口、被导入正文、项目规则'
+    blocked:
+      - 'Claude 会话 Read/Bash/WebFetch/Write 被 deny；版本/官方页/目标文件无法 live 核实'
+      - 'C1 未落地，未开新 Claude 会话；/context all 加载证据待批准后补'
+    evidence:
+      - '17-Claude配置回执.md'
+      - '18-配置优化结果.md §三'
+    current: true
+    updated_at: '2026-11-29'
+    snapshot: '50-交接/20-归档/ai-collab-library/20261129-config/19-配置交接.yaml'
+    source_original: 'E:\deepseek-harness\_probe\full-library\out\rule-layer\19-配置交接.yaml'
+    source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'Claude settings 明文 token 与 deny 复核'
+    owner: claude
+    state: pending_user_decision
+    done:
+      - 'DSH 直读 settings.json：deny 24 条；env.ANTHROPIC_AUTH_TOKEN 为明文（未输出值）'
+    next:
+      - '把 token 移到环境变量/凭据管理器；逐条复核 deny'
+    blocked:
+      - '需用户批准配置改动；token 值不在交接中出现'
+    evidence:
+      - '18-配置优化结果.md §四'
+    current: true
+    updated_at: '2026-11-29'
+    snapshot: '50-交接/20-归档/ai-collab-library/20261129-config/19-配置交接.yaml'
+    source_original: 'E:\deepseek-harness\_probe\full-library\out\rule-layer\19-配置交接.yaml'
+    source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'Codex AGENTS.md 字节预算'
+    owner: codex
+    state: done_no_change
+    done:
+      - '全局 6597 B + 项目 16073 B = 22670 B / 32768 B = 69.2%'
+    next: []
+    blocked: []
+    evidence:
+      - '18-配置优化结果.md §五'
+    current: true
+    updated_at: '2026-11-29'
+    snapshot: '50-交接/20-归档/ai-collab-library/20261129-config/19-配置交接.yaml'
+    source_original: 'E:\deepseek-harness\_probe\full-library\out\rule-layer\19-配置交接.yaml'
+    source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'Grok 项目 trust / permission'
+    owner: grok
+    state: pending_user_decision
+    done:
+      - 'grok inspect: projectTrusted=false, projectRoot=null, projectInstructions 仅两条 global rules'
+    next:
+      - '对 E:\deepseek-harness 授予 trust；再核对项目 AGENTS.md 是否进入 projectInstructions'
+    blocked:
+      - 'trust 变更需用户批准；grok --help 未列出独立 trust 子命令'
+    evidence:
+      - '18-配置优化结果.md §七'
+    current: true
+    updated_at: '2026-11-29'
+    snapshot: '50-交接/20-归档/ai-collab-library/20261129-config/19-配置交接.yaml'
+    source_original: 'E:\deepseek-harness\_probe\full-library\out\rule-layer\19-配置交接.yaml'
+    source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'DSH 当前 GUI profile 与能力注入器'
+    owner: dsh
+    state: pending_user_decision
+    done:
+      - '当前 GUI PID 34532 指向 profiles/desktop；desktop bundles 无 dsh-capability-injector；web 有且 3080 在听'
+    next:
+      - '按 N-1=web profile 决定是否切换；否则维持 desktop'
+    blocked:
+      - '切换运行面会影响 injector/modlens/genui，需用户确认'
+    evidence:
+      - '18-配置优化结果.md §六'
+    current: true
+    updated_at: '2026-11-29'
+    snapshot: '50-交接/20-归档/ai-collab-library/20261129-config/19-配置交接.yaml'
+    source_original: 'E:\deepseek-harness\_probe\full-library\out\rule-layer\19-配置交接.yaml'
+    source_sha256: '4be37a9d9253a333acf511d10af2878612cfd09c21aac66123e5afe11572741b'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: 'Grok rules junction pilot'
+    owner: grok
+    state: pending_grok
+    done:
+      - '库内副本已建立：10-规则/10-节点/grok/rules（2 个文件，树哈希一致）'
+      - 'grok inspect 仍见原路径两条 global 规则'
+    next:
+      - 'Grok 自己把 .grok/rules 改为 junction；DSH 不代改'
+    blocked:
+      - 'Grok 未接手；原路径原内容保留'
+    evidence:
+      - '10-规则/10-节点/grok/README.md'
+      - '10-规则/10-节点/grok/inspect-20261129.json'
+      - '50-交接/20-归档/ai-collab-library/20261129-grok-rules/GROK-RULES-JUNCTION.md'
+    current: true
+    updated_at: '2026-11-29'
+    source_original: 'C:\Users\29845\.grok\rules'
+
+  - project: ai-collab-library
+    stage: config-optimization-20261129
+    task: '三个共用 Skill 包发布'
+    owner: dsh
+    state: done
+    done:
+      - 'using-skills：Claude/Codex/DSH 均指向 .agents；SKILL.md + references/codex-tools.md 回读匹配'
+      - 'project-conversation / skill-selection：共享/DSH/Claude 入口生效；Codex 无直接入口保持'
+      - '三个包维护状态 ACTIVE_LIBRARY_ORIGINAL，发布 COMPLETE；包级一致记 no_copy_needed'
+    next: []
+    blocked: []
+    evidence:
+      - '30-Skill/00-索引/PUBLISH-MANIFEST-20261129.yaml'
+      - '30-Skill/00-索引/SKILL-STAGING-20261129.md'
+      - '90-归档/发布-20261129/claude-using-skills-original（tree sha256 aabf30146c993126...）'
+    current: true
+    updated_at: '2026-11-29'
+    source_original: 'C:\Users\29845\Desktop\AI协作资料库\30-Skill\10-原件'

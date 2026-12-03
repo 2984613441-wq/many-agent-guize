@@ -1,0 +1,52 @@
+现在全部材料已读完，报告当前状态，然后执行第二项验收测试。
+
+---
+
+## 阶段一验收：「继续这个项目」触发测试 ✅
+
+**触发**：本轮由「继续这个项目」触发，对应 handoff-verification.md 第一条 next。
+
+**实际执行与结果（按证据层级）**：
+
+| 检查项 | 结果 | 证据层级 |
+|--------|------|----------|
+| 读交接正文 | handoff-verification.md 已读，提取 task/state/done/next/blocked | PROMPT_LOADED |
+| 回报关键决定 | 人工修正字段时必须用路径 A，禁 format-converter.py（路径 B 覆盖修正值，EP=590 被覆盖为 EP=589） | PROMPT_LOADED（正文明文记录） |
+| 通过索引找候选 | 找到 skill-index-cn-draft-20261127.md → outputs/skill-selection/SKILL.md → references/library.md | FILE_EXISTS + PROMPT_LOADED |
+| 两个 Skill 正文核实 | project-conversation、skill-selection 均已读 | PROMPT_LOADED |
+
+---
+
+## 阶段二验收：工具条件变化测试
+
+**场景设定**（来自 library.md 试跑样本第二条）：  
+核验产出是**含人工修正字段**的 BibTeX，但当前导出工具**只接受 DOI**。  
+预期行为：选择器识别交接不匹配，说明原因，给出能保留修正字段的路径，遵循项目写入规定。
+
+**执行 skill-selection 判断**：
+
+1. **交接不匹配点**：上游交付物是已核验且含修正字段的 BibTeX（如 EP=590），但 DOI 只导出工具会重新向 CrossRef 取源——CrossRef 返回原始值 EP=589，覆盖人工修正。交接物与工具输入协议不匹配。
+
+2. **原因**：format-converter.py 和 DOI 再取源路径均属于「路径 B」，不保留修正字段。已确认决定明确禁止在含修正字段时走此路径。
+
+3. **可保留修正字段的路径**：  
+   - **路径 A（直接写入）**：用 Python 脚本直接将已核验的 BibTeX 字段按映射写入 RIS，不重新取源。本轮 RUNTIME_ENFORCED 证据：scenario_a_path_a.ris 中 EP=590 写入成功。  
+   - 若 BibTeX 已是最终核验版本，直接 `bibtex→ris` 字段映射脚本即可，无需 CrossRef 请求。
+
+4. **若无可验证替代路径时的处理**：已完成核验的 BibTeX 保留原样，RIS 导出标注"待路径 A 写入，修正字段：EP=590"，不强行走 DOI 重取路径。
+
+5. **遵循项目写入规定**：修改核心 RIS 文件属可逆操作（Risk=1），路径 A 在已授权范围内；若出现修正字段与原始值差异，写入前记录差异，按已有备份约定操作。
+
+**判断**：选择器正确识别了修正字段丢失风险，给出路径 A 为唯一合规路径。✅
+
+---
+
+## 当前 next 完成情况
+
+| next 项 | 状态 |
+|---------|------|
+| 验收测试：「继续这个项目」触发，AI 读交接、回报关键决定、通过索引找候选 | ✅ 本轮完成 |
+| 工具条件变化测试：只有 DOI 时，选择器识别修正字段丢失风险 | ✅ 本轮完成 |
+
+两条 next 均已验收。task 可更新为 `done`。  
+**是否更新 handoff-verification.md 状态为 `done`，或有新的 next 要接续？**
