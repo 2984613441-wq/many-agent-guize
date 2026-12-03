@@ -45,7 +45,8 @@ function Install-Node {
       [ordered]@{ matcher = "*"; hooks = @($entry) }
     ) } }
     if ($DryRun) { Write-Host "  [dry] 将新建文件并写入 hooks.PreToolUse"; return }
-    ($obj | ConvertTo-Json -Depth 8) | Set-Content -Path $Path -Encoding UTF8
+    $json = ($obj | ConvertTo-Json -Depth 8)
+    [System.IO.File]::WriteAllText($Path, $json, (New-Object System.Text.UTF8Encoding($false)))
     Write-Host "  已新建"
   } else {
     Copy-Item $Path (Join-Path $BackupDir ("{0}.{1}.bak-{2}" -f (Split-Path $Path -Leaf), $Name, $stamp)) -Force
@@ -68,7 +69,8 @@ function Install-Node {
     $j.hooks.PreToolUse = @($j.hooks.PreToolUse) + @([pscustomobject]@{ matcher = "*"; hooks = @($entry) })
 
     if ($DryRun) { Write-Host "  [dry] 将合并 1 个 PreToolUse 条目"; return }
-    ($j | ConvertTo-Json -Depth 10) | Set-Content -Path $Path -Encoding UTF8
+    $json = ($j | ConvertTo-Json -Depth 10)
+    [System.IO.File]::WriteAllText($Path, $json, (New-Object System.Text.UTF8Encoding($false)))
     Write-Host "  已合并"
   }
 
