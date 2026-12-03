@@ -77,7 +77,8 @@
       "hook": "PreToolUse（须 /hooks 信任）",
       "config": "hooks/codex.hooks.json",
       "installed_at": "2026-12-03T15:28:14+08:00",
-      "runtime": "UNVERIFIED（未信任前钩子静默不生效）"
+      "runtime": "VERIFIED：Codex v0.172.0 已信任并实测拦截，审计日志 2026-12-03T13:16:39Z node=codex rule=external_publish verdict=deny",
+      "note": "Codex 输出的 Hook failed / invalid stop hook JSON 来自另一条既有钩子 gateguard（Claude 侧 driver，以 exit 1 作为拒绝方式），与本钩子无关；本钩子 exit 0 并返回 permissionDecision"
     },
     "grok": {
       "status": "config_installed",
