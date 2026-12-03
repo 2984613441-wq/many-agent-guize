@@ -69,7 +69,7 @@
       "hook": "PreToolUse",
       "config": "hooks/claude.settings.json",
       "installed_at": "2026-12-03T15:28:14+08:00",
-      "runtime": "UNVERIFIED（需在 Claude 会话里跑 git push 自检）",
+      "runtime": "VERIFIED：Claude Code v2.1.334 实测被拒，自报 blocked by your PreToolUse hook (external_publish)",
       "note": "该文件原已有一条 gateguard 钩子（Edit|Write|MultiEdit|NotebookEdit），本次为追加 matcher=\"*\"，未覆盖"
     },
     "codex": {
@@ -113,6 +113,17 @@
     ],
     "hook_verified": "正例 exit 0（103/103 + 插件 6/6）；负例 exit 1（用例路径错误时被拒并给出原因）",
     "note": "推送由用户执行：agent 侧 git push 被 external_publish 规则拒绝（设计本意）"
+  },
+  "node_config_bom_fix": {
+    "at": "2026-12-03T16:21:50+08:00",
+    "why": "PowerShell 5.1 的 Set-Content -Encoding UTF8 会写 UTF-8 BOM；JSON 规范不允许 BOM，Codex 可能整份跳过 hooks.json",
+    "results": [
+      ".claude/settings.json 7502 B → 7499 B，BOM 已去除，JSON 合法",
+      ".codex/hooks.json 2918 B → 2915 B，BOM 已去除，JSON 合法",
+      ".grok/hooks/guardrails.json 893 B → 890 B，BOM 已去除，JSON 合法"
+    ],
+    "backups": "E:\\deepseek-harness\\rules\\backups\\*.bom-bak-20261203-162150",
+    "root_cause_fixed_in": "apply-node-hooks.ps1 已改用 WriteAllText + UTF8Encoding($false)，重装不再产生 BOM"
   },
   "known_gaps": [
     {
