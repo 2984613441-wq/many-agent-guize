@@ -64,14 +64,37 @@
       "installed_at": "2026-12-03T09:24:49+08:00",
       "verified": "git push denied (external_publish); interpreter_escape 与 protected_shell_write 实测生效"
     },
-    "claude": {"status": "not_installed", "hook": "PreToolUse", "config": "hooks/claude.settings.json"},
-    "codex":  {"status": "not_installed", "hook": "PreToolUse（须 /hooks 信任）", "config": "hooks/codex.hooks.json"},
-    "grok":   {"status": "not_installed", "hook": "PreToolUse", "config": "hooks/grok.hooks.json"}
+    "claude": {
+      "status": "config_installed",
+      "hook": "PreToolUse",
+      "config": "hooks/claude.settings.json",
+      "installed_at": "2026-12-03T15:28:14+08:00",
+      "runtime": "UNVERIFIED（需在 Claude 会话里跑 git push 自检）",
+      "note": "该文件原已有一条 gateguard 钩子（Edit|Write|MultiEdit|NotebookEdit），本次为追加 matcher=\"*\"，未覆盖"
+    },
+    "codex": {
+      "status": "config_installed",
+      "hook": "PreToolUse（须 /hooks 信任）",
+      "config": "hooks/codex.hooks.json",
+      "installed_at": "2026-12-03T15:28:14+08:00",
+      "runtime": "UNVERIFIED（未信任前钩子静默不生效）"
+    },
+    "grok": {
+      "status": "config_installed",
+      "hook": "PreToolUse",
+      "config": "hooks/grok.hooks.json",
+      "installed_at": "2026-12-03T15:28:14+08:00",
+      "path_installed": "C:\\Users\\29845\\.grok\\hooks\\guardrails.json",
+      "runtime": "UNVERIFIED（需在 Grok 会话里跑 git push 自检）"
+    }
   },
   "git": {
     "status": "initialized",
     "installed_at": "2026-12-03T13:10:00+08:00",
     "remote": "https://github.com/2984613441-wq/many-agent-guize.git",
+    "remote_head": "091088e2b8c56f2e710364eaa9f44e6efad30814",
+    "pushed_at": "2026-12-03T15:28:00+08:00",
+    "pushed_by": "用户（§13.7 一次性批准）",
     "repos": [
       {
         "root": "C:\\Users\\29845\\Desktop\\AI协作资料库",
