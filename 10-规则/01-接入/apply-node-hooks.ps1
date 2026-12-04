@@ -22,13 +22,16 @@ $ErrorActionPreference = "Stop"
 if (-not (Test-Path $Python)) { $Python = "python" }
 $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
 
-function New-HookEntry([string]$node) {
-  $cmd = '"{0}" -B "{1}" --node {2}' -f ($Python -replace '\\','/'), $Adapter, $node
-  return @{ type = "command"; command = $cmd; timeout = 10 }
+function New-HookEntry([string]$node, [string]$Script = "hook_adapter.py", [switch]$FailClosed) {
+  $cmd = '"{0}" -B "{1}" --node {2}' -f ($Python -replace '\\','/'), "E:/deepseek-harness/tools/$Script", $node
+  $e = @{ type = "command"; command = $cmd; timeout = 10 }
+  # Grok 的钩子默认 fail-open（崩溃/超时=放行）；作为安全边界必须显式改为 fail-closed
+  if ($FailClosed) { $e["failClosed"] = $true }
+  return $e
 }
 
 function Install-Node {
-  param([string]$Name, [string]$Path, [string]$NodeKey, [switch]$CreateOnly)
+  param([string]$Name, [string]$Path, [string]$NodeKey, [string]$Script = "hook_adapter.py", [switch]$FailClosed, [switch]$CreateOnly)
 
   Write-Host ("`n=== {0} ===" -f $Name)
   Write-Host ("  配置: {0}" -f $Path)
@@ -39,8 +42,13 @@ function Install-Node {
     New-Item -ItemType Directory -Force -Path $dir | Out-Null
   }
 
-  $entry = New-HookEntry $NodeKey
+  $entry = New-HookEntry $NodeKey $Script -FailClosed:$FailClosed
   if ($CreateOnly -or -not (Test-Path $Path)) {
+    if (Test-Path $Path) {
+      $bak0 = Join-Path $BackupDir ("{0}.{1}.bak-{2}" -f (Split-Path $Path -Leaf), $Name, $stamp)
+      Copy-Item $Path $bak0 -Force
+      Write-Host ("  备份: {0}" -f $bak0)
+    }
     $obj = [ordered]@{ hooks = [ordered]@{ PreToolUse = @(
       [ordered]@{ matcher = "*"; hooks = @($entry) }
     ) } }
@@ -84,7 +92,7 @@ New-Item -ItemType Directory -Force -Path $BackupDir | Out-Null
 
 Install-Node -Name "claude" -Path "C:\Users\29845\.claude\settings.json"       -NodeKey "claude"
 Install-Node -Name "codex"  -Path "C:\Users\29845\.codex\hooks.json"            -NodeKey "codex"
-Install-Node -Name "grok"   -Path "C:\Users\29845\.grok\hooks\guardrails.json" -NodeKey "grok"
+Install-Node -Name "grok"   -Path "C:\Users\29845\.grok\hooks\guardrails.json" -NodeKey "grok" -Script "hook_grok.py" -FailClosed -CreateOnly
 
 Write-Host "`n=== 装完后的自检（每个节点各跑一次）==="
 Write-Host "  1) Claude Code: 让它在终端执行 `git push`  —— 应看到「已拦截 [external_publish] …」"
