@@ -4,10 +4,13 @@
   "contract_version": "1.3（§12 时效 / §13 git；13.2 于 2026-12-03 改为受约束的持续授权）",
   "contract": {
     "path": "C:\\Users\\29845\\.ai-rules\\SHARED-CONTRACT.md",
-    "sha256": "6899FB51B9C3812B",
+    "sha256": "6899FB51B9C3812BD9D13C9534AF9983560538BBD7F841341A000096532614DE",
     "bytes": 16037,
     "headings": 14,
-    "sections_appended": ["12. 时效（Freshness）", "13. git 纪律"],
+    "sections_appended": [
+      "12. 时效（Freshness）",
+      "13. git 纪律"
+    ],
     "installed_at": "2026-12-03T12:58:20+08:00",
     "backup": "E:\\deepseek-harness\\rules\\backups\\SHARED-CONTRACT.md.bak-20261203-125820",
     "previous_sha256": "4030E344718FFB19",
@@ -20,13 +23,30 @@
       "evidence": "对话 2026-12-03「我所有东西…我需要提交上去，可以」",
       "node": "dsh",
       "repo": "C:\\Users\\29845\\Desktop\\AI协作资料库",
-      "paths": ["**"],
-      "change_types": ["docs", "rules", "config", "scripts"],
-      "actions": ["git commit"],
-      "excluded": ["git init", "history rewrite", "git push"],
+      "paths": [
+        "**"
+      ],
+      "change_types": [
+        "docs",
+        "rules",
+        "config",
+        "scripts"
+      ],
+      "actions": [
+        "git commit"
+      ],
+      "excluded": [
+        "git init",
+        "history rewrite",
+        "git push"
+      ],
       "granted_at": "2026-12-03T15:10:00+08:00",
       "expires_at": "2027-01-02T15:10:00+08:00",
-      "invalidate_on": ["path scope change", "node change", "user revoke"],
+      "invalidate_on": [
+        "path scope change",
+        "node change",
+        "user revoke"
+      ],
       "revoked": false,
       "note": "仅 dsh 一个节点；其余三节点需各自申请。说明见 AUTHORIZATION.md"
     }
@@ -47,8 +67,8 @@
     "verification_bypass",
     "external_publish"
   ],
-  "updated_at": "2026-12-03T13:05:00+08:00",
-  "updated_by": "用户经受信入口安装契约（apply-contract.ps1）；助理按 §12.1 同轮回写本文件",
+  "updated_at": "2026-12-05T19:25:46",
+  "updated_by": "检修：补全契约哈希、登记判定器哈希、刷新远端基线",
   "regression": {
     "author_cases": "15/15",
     "assistant_probes": "18/18",
@@ -98,7 +118,7 @@
     "status": "initialized",
     "installed_at": "2026-12-03T13:10:00+08:00",
     "remote": "https://github.com/2984613441-wq/many-agent-guize.git",
-    "remote_head": "091088e2b8c56f2e710364eaa9f44e6efad30814",
+    "remote_head": "ff28d18954e0a32a23df51709e2fb6f63f35b15a",
     "pushed_at": "2026-12-03T15:28:00+08:00",
     "pushed_by": "用户（§13.7 一次性批准）",
     "repos": [
@@ -118,7 +138,8 @@
       }
     ],
     "hook_verified": "正例 exit 0（103/103 + 插件 6/6）；负例 exit 1（用例路径错误时被拒并给出原因）",
-    "note": "推送由用户执行：agent 侧 git push 被 external_publish 规则拒绝（设计本意）"
+    "note": "推送由用户执行：agent 侧 git push 被 external_publish 规则拒绝（设计本意）",
+    "remote_checked_at": "2026-12-05T19:25:46"
   },
   "node_config_bom_fix": {
     "at": "2026-12-03T16:21:50+08:00",
@@ -152,5 +173,12 @@
       "desc": "§12/§13 属提示层，没有钩子强制；仅 §13.4 的回归要求可通过 pre-commit 钩子变成硬检查",
       "status": "已知，待决定是否安装 pre-commit"
     }
-  ]
+  ],
+  "engine": {
+    "path": "E:\\deepseek-harness\\tools\\guard.py",
+    "sha256": "90E254A8B8D38889F3708982B2357AA591B056DBCCDBBFE543B13F3A808A194E",
+    "bytes": 16471,
+    "version": "1.4（路径别名归一）",
+    "registered_at": "2026-12-05T19:25:45"
+  }
 }
