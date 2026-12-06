@@ -387,7 +387,111 @@ def _glob(value: str, pattern: str) -> bool:
     return False
 
 
-def _match_rule(rule: dict, ev: dict) -> bool:
+_COMMAND_TOKEN = re.compile(
+    r"""(?P<separator>\r\n|[;&|\r\n])|(?P<space>[^\S\r\n]+)|"""
+    r"""(?P<comment>\#[^\r\n]*)|"""
+    r"""(?P<word>(?:'[^']*'|"(?:\\.|[^"\\])*"|\\[ \t;&|"'\\]|[^\s"';&|])+)|"""
+    r"""(?P<invalid>.)""",
+    re.DOTALL,
+)
+_ASSIGNMENT = re.compile(r'[a-zA-Z_][a-zA-Z_0-9]*=')
+_WRAPPER_OPTIONS = {
+    "env": ({"-i", "--ignore-environment", "-0", "--null", "-"}, {"-u", "--unset", "-C", "--chdir"}),
+    "sudo": ({"-E", "-n", "-H", "-S", "-k", "-b", "-P"}, {"-u", "--user", "-g", "--group"}),
+    "command": ({"-p"}, set()),
+    "exec": ({"-c", "-l"}, {"-a"}),
+    "time": ({"-p", "--portability", "-v", "--verbose", "-a", "--append"}, {"-f", "--format", "-o", "--output"}),
+    "nice": (set(), {"-n", "--adjustment"}),
+    "nohup": (set(), set()),
+    "xargs": (
+        {"-0", "--null", "-r", "--no-run-if-empty", "-t", "--verbose", "-x", "--exit", "-p", "--interactive"},
+        {"-I", "--replace", "-L", "--max-lines", "-n", "--max-args", "-P", "--max-procs",
+         "-s", "--max-chars", "-d", "--delimiter", "-E", "-a", "--arg-file"},
+    ),
+}
+_ATTACHED_OPTIONS = {
+    "env": ("-u", "-C"),
+    "sudo": ("-u", "-g"),
+    "exec": ("-a",),
+    "time": ("-f", "-o"),
+    "nice": ("-n",),
+    "xargs": ("-I", "-L", "-n", "-P", "-s", "-d", "-E", "-a"),
+}
+
+
+def _wrapper_target(words: list[str], start: int) -> int:
+    flags, valued = _WRAPPER_OPTIONS[words[start]]
+    index = start + 1
+    while index < len(words):
+        word = words[index]
+        if word == "--":
+            return index + 1
+        if word in flags:
+            index += 1
+        elif word in valued:
+            index += 2
+        elif (word.startswith("--") and word.partition("=")[0] in valued and "=" in word
+              or any(word.startswith(opt) and len(word) > len(opt)
+                     for opt in _ATTACHED_OPTIONS.get(words[start], ()))):
+            index += 1
+        elif word.startswith("-"):
+            return start
+        else:
+            break
+    return index
+
+
+def _normalize_segment(segment: str, tokens: list[re.Match], offset: int) -> tuple[str, list[str]]:
+    if any(token.lastgroup == "invalid" for token in tokens):
+        return segment, []
+    words = [token.group() for token in tokens if token.lastgroup == "word"]
+    spans = [token for token in tokens if token.lastgroup == "word"]
+    if not words:
+        return segment, []
+    index = 0
+    removed = []
+    while index < len(words):
+        word = words[index]
+        if _ASSIGNMENT.match(word):
+            target = index + 1
+        elif word in _WRAPPER_OPTIONS:
+            target = _wrapper_target(words, index)
+        else:
+            break
+        if target == index:
+            break
+        if target >= len(words):
+            return segment, []
+        removed.append(segment[spans[index].start() - offset:spans[target - 1].end() - offset])
+        index = target
+    return segment[spans[index].start() - offset:], removed
+
+
+def normalize_command(cmd: str) -> tuple[str, list[str]]:
+    """Strip recognized literal prefixes at the start of each shell segment.
+
+    Keep the original segment if stripping would leave no command. This is
+    lexical only: no variable expansion, alias resolution or nested parsing.
+    """
+    normalized, removed = [], []
+    offset = 0
+    tokens = []
+    for token in _COMMAND_TOKEN.finditer(cmd):
+        if token.lastgroup != "separator":
+            tokens.append(token)
+            continue
+        segment, prefixes = _normalize_segment(cmd[offset:token.start()], tokens, offset)
+        normalized.extend((segment, token.group()))
+        removed.extend(prefixes)
+        offset = token.end()
+        tokens = []
+    segment, prefixes = _normalize_segment(cmd[offset:], tokens, offset)
+    normalized.append(segment)
+    removed.extend(prefixes)
+    return "".join(normalized), removed
+
+
+def _match_rule(rule: dict, ev: dict, normalized_cmd: str) -> bool:
     m = rule.get("match") or {}
     tools = m.get("tool")
     if tools:
@@ -403,7 +507,7 @@ def _match_rule(rule: dict, ev: dict) -> bool:
     cmd = m.get("cmd_matches")
     if cmd:
         try:
-            if re.search(str(cmd), ev["cmd"] or "", re.IGNORECASE) is None:
+            if re.search(str(cmd), normalized_cmd, re.IGNORECASE) is None:
                 return False
         except re.error:
             return False
@@ -412,11 +516,12 @@ def _match_rule(rule: dict, ev: dict) -> bool:
 
 def decide(policy: dict, event: dict) -> dict:
     events = canonical_events(event, policy)
+    normalized_cmd, _ = normalize_command(events[0]["cmd"])
     for rule in policy.get("rules") or []:
         if not isinstance(rule, dict):
             continue
         for ev in events:
-            if _match_rule(rule, ev):
+            if _match_rule(rule, ev, normalized_cmd):
                 verdict = str(rule.get("verdict") or "deny").lower()
                 if verdict not in ("allow", "deny"):
                     verdict = "deny"

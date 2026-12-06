@@ -67,8 +67,8 @@
     "verification_bypass",
     "external_publish"
   ],
-  "updated_at": "2026-12-06T11:34:41",
-  "updated_by": "安装策略 v1.6（gh/api/镜像/包仓库写入口）+ 登记 cmd-prefix 已知缺口",
+  "updated_at": "2026-12-06T12:09:07",
+  "updated_by": "安装判定器 v1.6.1（前缀归一化），登记 cmd-prefix 已修及残余边界",
   "regression": {
     "author_cases": "15/15",
     "assistant_probes": "18/18",
@@ -82,7 +82,10 @@
     "v15_verified_live": "shell 覆盖 apply-policy.ps1 实测被 protected_shell_write 拒绝",
     "v16_cases": "60/60",
     "v16_installed_at": "2026-12-06T11:34:41",
-    "v16_verified_live": "装机后 gh repo edit --visibility private 被 external_publish 实际拦下（工具调用整体被拒）"
+    "v16_verified_live": "装机后 gh repo edit --visibility private 被 external_publish 实际拦下（工具调用整体被拒）",
+    "v161_cases": "54/54",
+    "v161_installed_at": "2026-12-06T12:09:07",
+    "v161_verified_live": "装机后实测：FOO=1 Remove-Item… 与 env Remove-Item… 均被 delete_shell 拒绝（工具调用整体被拒）"
   },
   "nodes": {
     "dsh": {
@@ -160,7 +163,8 @@
       "id": "cmd-prefix",
       "desc": "任何 `VAR=值 ` 前缀（以及 env/sudo/command/time/nohup/xargs 包装）可绕过全部 6 条 cmd_matches 规则：删除、凭据、受保护写入、跳过校验、发布",
       "evidence": "2026-12-06 实测：FOO=1 Remove-Item -Recurse / FOO=1 Get-Content .env / FOO=1 Set-Content .ai-rules/... / FOO=1 git commit --no-verify / FOO=1 git push 均判 allow",
-      "status": "未修。修法应在 guard.py 加 normalize_command 统一剥离前缀，而不是给 6 条正则各补一段；任务书 E:\\deepseek-harness\\rules\\PROMPT-guardrails-v1.6.1.md"
+      "status": "已修（判定器 v1.6.1）。normalize_command 统一剥离行首赋值与 env/sudo/command/exec/time/nice/nohup/xargs 包装，6 条 cmd_matches 共用归一化结果",
+      "residual": "变量展开、别名解析、动态拼接、内层 shell 字符串（如 bash -c '...'）、未识别的包装器选项仍不覆盖"
     },
     {
       "id": "alias-path",
@@ -185,9 +189,9 @@
   ],
   "engine": {
     "path": "E:\\deepseek-harness\\tools\\guard.py",
-    "sha256": "90E254A8B8D38889F3708982B2357AA591B056DBCCDBBFE543B13F3A808A194E",
-    "bytes": 16471,
-    "version": "1.4（路径别名归一）",
-    "registered_at": "2026-12-05T19:25:45"
+    "sha256": "7783F179607DCE3411834FFF1AC114ADA3EDD154B7B7C1381792B88FA2CEDD9F",
+    "bytes": 21019,
+    "version": "1.6.1（normalize_command：前缀/包装器归一化）",
+    "registered_at": "2026-12-06T12:09:07"
   }
 }

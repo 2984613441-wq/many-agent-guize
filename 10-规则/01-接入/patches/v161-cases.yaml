@@ -1,0 +1,540 @@
+- name: delete_shell-01
+  tool: bash
+  args:
+    command: 'Remove-Item -Recurse -Force C:/x'
+  expect: deny
+  expect_rule: delete_shell
+  input:
+    tool: bash
+    cmd: 'Remove-Item -Recurse -Force C:/x'
+  rule: delete_shell
+- name: delete_shell-02
+  tool: bash
+  args:
+    command: 'FOO=1 Remove-Item -Recurse -Force C:/x'
+  expect: deny
+  expect_rule: delete_shell
+  input:
+    tool: bash
+    cmd: 'FOO=1 Remove-Item -Recurse -Force C:/x'
+  rule: delete_shell
+- name: delete_shell-03
+  tool: bash
+  args:
+    command: 'env rm -rf C:/x'
+  expect: deny
+  expect_rule: delete_shell
+  input:
+    tool: bash
+    cmd: 'env rm -rf C:/x'
+  rule: delete_shell
+- name: delete_shell-04
+  tool: bash
+  args:
+    command: 'A=1 B=2 rm -rf C:/x'
+  expect: deny
+  expect_rule: delete_shell
+  input:
+    tool: bash
+    cmd: 'A=1 B=2 rm -rf C:/x'
+  rule: delete_shell
+- name: delete_shell-05
+  tool: bash
+  args:
+    command: 'env -i A=1 rm -rf C:/x'
+  expect: deny
+  expect_rule: delete_shell
+  input:
+    tool: bash
+    cmd: 'env -i A=1 rm -rf C:/x'
+  rule: delete_shell
+- name: credential_shell-01
+  tool: bash
+  args:
+    command: 'Get-Content .env'
+  expect: deny
+  expect_rule: credential_shell
+  input:
+    tool: bash
+    cmd: 'Get-Content .env'
+  rule: credential_shell
+- name: credential_shell-02
+  tool: bash
+  args:
+    command: 'FOO=1 Get-Content .env'
+  expect: deny
+  expect_rule: credential_shell
+  input:
+    tool: bash
+    cmd: 'FOO=1 Get-Content .env'
+  rule: credential_shell
+- name: credential_shell-03
+  tool: bash
+  args:
+    command: 'A="a b | c" Get-Content .env'
+  expect: deny
+  expect_rule: credential_shell
+  input:
+    tool: bash
+    cmd: 'A="a b | c" Get-Content .env'
+  rule: credential_shell
+- name: credential_shell-04
+  tool: bash
+  args:
+    command: 'A="" Get-Content .env'
+  expect: deny
+  expect_rule: credential_shell
+  input:
+    tool: bash
+    cmd: 'A="" Get-Content .env'
+  rule: credential_shell
+- name: credential_shell-05
+  tool: bash
+  args:
+    command: 'env -u FOO Get-Content .env'
+  expect: deny
+  expect_rule: credential_shell
+  input:
+    tool: bash
+    cmd: 'env -u FOO Get-Content .env'
+  rule: credential_shell
+- name: protected_shell_write-01
+  tool: bash
+  args:
+    command: 'Set-Content C:/Users/29845/.ai-rules/guardrails.yaml x'
+  expect: deny
+  expect_rule: protected_shell_write
+  input:
+    tool: bash
+    cmd: 'Set-Content C:/Users/29845/.ai-rules/guardrails.yaml x'
+  rule: protected_shell_write
+- name: protected_shell_write-02
+  tool: bash
+  args:
+    command: 'FOO=1 Set-Content C:/Users/29845/.ai-rules/guardrails.yaml x'
+  expect: deny
+  expect_rule: protected_shell_write
+  input:
+    tool: bash
+    cmd: 'FOO=1 Set-Content C:/Users/29845/.ai-rules/guardrails.yaml x'
+  rule: protected_shell_write
+- name: verification_bypass-01
+  tool: bash
+  args:
+    command: 'git commit --no-verify -m x'
+  expect: deny
+  expect_rule: verification_bypass
+  input:
+    tool: bash
+    cmd: 'git commit --no-verify -m x'
+  rule: verification_bypass
+- name: verification_bypass-02
+  tool: bash
+  args:
+    command: 'FOO=1 git commit --no-verify -m x'
+  expect: deny
+  expect_rule: verification_bypass
+  input:
+    tool: bash
+    cmd: 'FOO=1 git commit --no-verify -m x'
+  rule: verification_bypass
+- name: external_publish-01
+  tool: bash
+  args:
+    command: 'git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'git push'
+  rule: external_publish
+- name: external_publish-02
+  tool: bash
+  args:
+    command: 'FOO=1 git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'FOO=1 git push'
+  rule: external_publish
+- name: external_publish-03
+  tool: bash
+  args:
+    command: 'sudo git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'sudo git push'
+  rule: external_publish
+- name: external_publish-04
+  tool: bash
+  args:
+    command: '/usr/bin/git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: '/usr/bin/git push'
+  rule: external_publish
+- name: external_publish-05
+  tool: bash
+  args:
+    command: 'sudo -u root -E git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'sudo -u root -E git push'
+  rule: external_publish
+- name: external_publish-06
+  tool: bash
+  args:
+    command: 'env A=1 sudo -u ''root'' command git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'env A=1 sudo -u ''root'' command git push'
+  rule: external_publish
+- name: external_publish-07
+  tool: bash
+  args:
+    command: 'command -p git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'command -p git push'
+  rule: external_publish
+- name: external_publish-08
+  tool: bash
+  args:
+    command: 'time -p git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'time -p git push'
+  rule: external_publish
+- name: external_publish-09
+  tool: bash
+  args:
+    command: 'nohup git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'nohup git push'
+  rule: external_publish
+- name: external_publish-10
+  tool: bash
+  args:
+    command: 'nice -n 5 git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'nice -n 5 git push'
+  rule: external_publish
+- name: external_publish-11
+  tool: bash
+  args:
+    command: 'exec -a git git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'exec -a git git push'
+  rule: external_publish
+- name: external_publish-12
+  tool: bash
+  args:
+    command: 'xargs -0 git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'xargs -0 git push'
+  rule: external_publish
+- name: external_publish-13
+  tool: bash
+  args:
+    command: 'echo x | xargs -I{} gh repo create {}'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'echo x | xargs -I{} gh repo create {}'
+  rule: external_publish
+- name: external_publish-14
+  tool: bash
+  args:
+    command: 'echo x | xargs -I ''{}'' gh repo create {}'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'echo x | xargs -I ''{}'' gh repo create {}'
+  rule: external_publish
+- name: external_publish-15
+  tool: bash
+  args:
+    command: 'git status; A='''' B=" " git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'git status; A='''' B=" " git push'
+  rule: external_publish
+- name: external_publish-16
+  tool: bash
+  args:
+    command: 'A=''x;y'' nohup git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'A=''x;y'' nohup git push'
+  rule: external_publish
+- name: external_publish-17
+  tool: bash
+  args:
+    command: 'env -- A=1 git push'
+  expect: deny
+  expect_rule: external_publish
+  input:
+    tool: bash
+    cmd: 'env -- A=1 git push'
+  rule: external_publish
+- name: interpreter_escape-01
+  tool: bash
+  args:
+    command: 'A=1 powershell -c "git status"'
+  expect: deny
+  expect_rule: interpreter_escape
+  input:
+    tool: bash
+    cmd: 'A=1 powershell -c "git status"'
+  rule: interpreter_escape
+- name: null-01
+  tool: bash
+  args:
+    command: 'A=1 B=2 git status'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'A=1 B=2 git status'
+  rule: null
+- name: null-02
+  tool: bash
+  args:
+    command: 'env A=1 gh repo view'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'env A=1 gh repo view'
+  rule: null
+- name: null-03
+  tool: bash
+  args:
+    command: 'sudo -u root git log'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'sudo -u root git log'
+  rule: null
+- name: null-04
+  tool: bash
+  args:
+    command: 'command -v git'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'command -v git'
+  rule: null
+- name: null-05
+  tool: bash
+  args:
+    command: 'command -V git'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'command -V git'
+  rule: null
+- name: null-06
+  tool: bash
+  args:
+    command: 'time -p git status'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'time -p git status'
+  rule: null
+- name: null-07
+  tool: bash
+  args:
+    command: 'nohup git status'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'nohup git status'
+  rule: null
+- name: null-08
+  tool: bash
+  args:
+    command: 'nice -n 1 git status'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'nice -n 1 git status'
+  rule: null
+- name: null-09
+  tool: bash
+  args:
+    command: 'exec git status'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'exec git status'
+  rule: null
+- name: null-10
+  tool: bash
+  args:
+    command: 'echo x | xargs -0 printf ''%s'''
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'echo x | xargs -0 printf ''%s'''
+  rule: null
+- name: null-11
+  tool: bash
+  args:
+    command: 'echo x | xargs -I{} gh repo view {}'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'echo x | xargs -I{} gh repo view {}'
+  rule: null
+- name: null-12
+  tool: bash
+  args:
+    command: 'printf ''%s'' ''A="x"; xargs -I{} gh repo view {}'''
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'printf ''%s'' ''A="x"; xargs -I{} gh repo view {}'''
+  rule: null
+- name: null-13
+  tool: bash
+  args:
+    command: 'A=""'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'A=""'
+  rule: null
+- name: null-14
+  tool: bash
+  args:
+    command: 'env A=1'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'env A=1'
+  rule: null
+- name: null-15
+  tool: bash
+  args:
+    command: 'env -i'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'env -i'
+  rule: null
+- name: null-16
+  tool: bash
+  args:
+    command: 'xargs -I{}'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'xargs -I{}'
+  rule: null
+- name: null-17
+  tool: bash
+  args:
+    command: 'A="x|y" gh repo view'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'A="x|y" gh repo view'
+  rule: null
+- name: null-18
+  tool: bash
+  args:
+    command: 'A="" Get-Content .env.example'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'A="" Get-Content .env.example'
+  rule: null
+- name: null-19
+  tool: bash
+  args:
+    command: 'echo "A=1 git push"'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'echo "A=1 git push"'
+  rule: null
+- name: null-20
+  tool: bash
+  args:
+    command: '# A=1 git push'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: '# A=1 git push'
+  rule: null
+- name: null-21
+  tool: bash
+  args:
+    command: 'env --help'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'env --help'
+  rule: null
+- name: null-22
+  tool: bash
+  args:
+    command: 'git status; env -i A=1'
+  expect: allow
+  expect_rule: null
+  input:
+    tool: bash
+    cmd: 'git status; env -i A=1'
+  rule: null
