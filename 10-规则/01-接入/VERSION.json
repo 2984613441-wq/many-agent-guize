@@ -67,8 +67,8 @@
     "verification_bypass",
     "external_publish"
   ],
-  "updated_at": "2026-12-06T12:26:47",
-  "updated_by": "安装判定器 v1.6.1（前缀归一化），登记 cmd-prefix 已修及残余边界",
+  "updated_at": "2026-12-06T15:53:15",
+  "updated_by": "补 MCP 登记 + README 状态刷新到 v1.6/v1.6.1",
   "regression": {
     "author_cases": "15/15",
     "assistant_probes": "18/18",
@@ -207,5 +207,58 @@
       }
     ],
     "note": "改规则的出稿任务书与结果一起留档，便于回溯每条规则是怎么来的"
+  },
+  "mcp": {
+    "doc": "C:\\Users\\29845\\Desktop\\AI协作资料库\\10-规则\\01-接入\\MCP.md",
+    "note": "MCP 是工具层，AI 可以不用；钩子是执行层，绕不过。两层分开记。",
+    "servers": [
+      {
+        "name": "capability-broker / skill-broker",
+        "owner": "自建",
+        "server": "E:\\deepseek-harness\\skill-library\\broker\\server.py",
+        "tools": [
+          "advise",
+          "pick_skill",
+          "search_capability",
+          "check_overlap",
+          "plan_task",
+          "load_skill",
+          "registry_status"
+        ],
+        "readonly": "除 load_skill 外全部只读",
+        "registered": {
+          "dsh": "cordis.patch.yml",
+          "claude": ".claude.json",
+          "codex": "config.toml",
+          "grok": "config.toml"
+        }
+      },
+      {
+        "name": "connectors",
+        "owner": "自建",
+        "server": "E:\\deepseek-harness\\connectors\\oss\\dsh-connectors\\mcp\\server.mjs",
+        "scope": "Obsidian / MATLAB / Office / PDF",
+        "registered": {
+          "dsh": "cordis.patch.yml"
+        }
+      },
+      {
+        "name": "rea",
+        "owner": "第三方",
+        "scope": "逆向工程工具集",
+        "registered": {
+          "dsh": "cordis.patch.yml",
+          "codex": "config.toml",
+          "grok": "config.toml"
+        }
+      }
+    ],
+    "session_note": "MCP 子进程常驻：改 server.py 后需重启 MCP（或新开会话）才会加载新工具",
+    "limits": [
+      "无 embedding，仅词法",
+      "只读且不联网",
+      "advise 依赖 playbooks.json（18 环 72 步）",
+      "四节点各 spawn 一个进程，改代码要各自重启"
+    ]
   }
 }
