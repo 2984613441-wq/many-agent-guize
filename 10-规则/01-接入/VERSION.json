@@ -67,7 +67,7 @@
     "verification_bypass",
     "external_publish"
   ],
-  "updated_at": "2026-12-06T12:09:07",
+  "updated_at": "2026-12-06T12:26:47",
   "updated_by": "安装判定器 v1.6.1（前缀归一化），登记 cmd-prefix 已修及残余边界",
   "regression": {
     "author_cases": "15/15",
@@ -193,5 +193,19 @@
     "bytes": 21019,
     "version": "1.6.1（normalize_command：前缀/包装器归一化）",
     "registered_at": "2026-12-06T12:09:07"
+  },
+  "prompts_archive": {
+    "dir": "C:\\Users\\29845\\Desktop\\AI协作资料库\\10-规则\\01-接入\\prompts",
+    "files": [
+      {
+        "name": "PROMPT-guardrails-v1.6.md",
+        "result": "→ 策略 v1.6（提交 bf34a03）"
+      },
+      {
+        "name": "PROMPT-guardrails-v1.6.1.md",
+        "result": "→ 判定器 v1.6.1（提交 90bf929）"
+      }
+    ],
+    "note": "改规则的出稿任务书与结果一起留档，便于回溯每条规则是怎么来的"
   }
 }
